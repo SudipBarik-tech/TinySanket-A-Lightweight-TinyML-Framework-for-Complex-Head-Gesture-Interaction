@@ -1,5 +1,5 @@
 ﻿# 🧢 HAT: Lightweight TinyML Framework for Intelligent Wearable Interaction
-### *(Simple, Beginner-Friendly Guide with Tables, Visuals & Step-by-Step Instructions)*
+### *(Step-by-Step Instructions)*
 
 [![Target: COMSNETS 2027](https://img.shields.io/badge/Target-COMSNETS%202027-blue.svg)](https://comsnets.org/)
 [![Hardware: ESP32-S3 + BNO085](https://img.shields.io/badge/Hardware-ESP32--S3%20%2B%20BNO085-green.svg)]()
