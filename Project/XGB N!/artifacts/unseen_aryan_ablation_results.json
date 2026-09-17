@@ -1,0 +1,62 @@
+[
+  {
+    "Model": "M0",
+    "Configuration": "Fixed 1.0-s Window + All 62 Physical Descriptors",
+    "Num Features": 62,
+    "Unseen Accuracy": 0.9,
+    "Weighted F1": 0.8923298923298922,
+    "Macro F1": 0.8923298923298923,
+    "Cohen Kappa": 0.8857142857142857,
+    "CW/CCW Confusions": 0,
+    "Yaw L/R Confusions": 0,
+    "Pitch Up/Down Confusions": 0
+  },
+  {
+    "Model": "M1",
+    "Configuration": "Variable-Length FSM + All 62 Physical Descriptors (Full trials)",
+    "Num Features": 62,
+    "Unseen Accuracy": 0.875,
+    "Weighted F1": 0.8556998556998557,
+    "Macro F1": 0.8556998556998556,
+    "Cohen Kappa": 0.8571428571428572,
+    "CW/CCW Confusions": 0,
+    "Yaw L/R Confusions": 4,
+    "Pitch Up/Down Confusions": 0
+  },
+  {
+    "Model": "M2",
+    "Configuration": "M1 + Multi-Scale Augmentation (62 Physical Descriptors)",
+    "Num Features": 62,
+    "Unseen Accuracy": 0.75,
+    "Weighted F1": 0.6666666666666666,
+    "Macro F1": 0.6666666666666666,
+    "Cohen Kappa": 0.7142857142857143,
+    "CW/CCW Confusions": 0,
+    "Yaw L/R Confusions": 5,
+    "Pitch Up/Down Confusions": 5
+  },
+  {
+    "Model": "M3",
+    "Configuration": "Layer 2 IGTC Descriptors Only (65 Features, Multi-Scale)",
+    "Num Features": 65,
+    "Unseen Accuracy": 0.475,
+    "Weighted F1": 0.4239243943191312,
+    "Macro F1": 0.42392439431913115,
+    "Cohen Kappa": 0.4,
+    "CW/CCW Confusions": 5,
+    "Yaw L/R Confusions": 0,
+    "Pitch Up/Down Confusions": 2
+  },
+  {
+    "Model": "M4",
+    "Configuration": "Full TCA-GBM (M2 + All Intra-Gesture Phase History / IGTC, 127 Feats)",
+    "Num Features": 127,
+    "Unseen Accuracy": 0.75,
+    "Weighted F1": 0.6666666666666666,
+    "Macro F1": 0.6666666666666666,
+    "Cohen Kappa": 0.7142857142857143,
+    "CW/CCW Confusions": 0,
+    "Yaw L/R Confusions": 5,
+    "Pitch Up/Down Confusions": 5
+  }
+]

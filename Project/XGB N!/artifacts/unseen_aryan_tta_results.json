@@ -1,0 +1,810 @@
+{
+  "summary": [
+    {
+      "Model / Regime": "Zero-Shot",
+      "Shots": 0,
+      "Calibration Trials": 0,
+      "Test Trials": 40,
+      "Accuracy (%)": 75.0,
+      "Weighted F1": 0.6667,
+      "Cohen Kappa": 0.7143,
+      "Pitch U/D Confusions": 5,
+      "Yaw L/R Confusions": 5,
+      "CW/CCW Confusions": 0
+    },
+    {
+      "Model / Regime": "1-Shot TTA",
+      "Shots": 1,
+      "Calibration Trials": 8,
+      "Test Trials": 32,
+      "Accuracy (%)": 93.75,
+      "Weighted F1": 0.9306,
+      "Cohen Kappa": 0.9286,
+      "Pitch U/D Confusions": 0,
+      "Yaw L/R Confusions": 0,
+      "CW/CCW Confusions": 0
+    },
+    {
+      "Model / Regime": "2-Shot TTA",
+      "Shots": 2,
+      "Calibration Trials": 16,
+      "Test Trials": 24,
+      "Accuracy (%)": 100.0,
+      "Weighted F1": 1.0,
+      "Cohen Kappa": 1.0,
+      "Pitch U/D Confusions": 0,
+      "Yaw L/R Confusions": 0,
+      "CW/CCW Confusions": 0
+    }
+  ],
+  "entropy_analysis": [
+    {
+      "mode": "Zero-Shot",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.6086687246958414,
+      "alpha": 0.0,
+      "max_prob": 0.6623287796974182
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.589751124382019,
+      "alpha": 0.0,
+      "max_prob": 0.6777269244194031
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.606421947479248,
+      "alpha": 0.0,
+      "max_prob": 0.6667078137397766
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.6204651196797689,
+      "alpha": 0.0,
+      "max_prob": 0.6524897217750549
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.5340227286020914,
+      "alpha": 0.0,
+      "max_prob": 0.7225193381309509
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.3533136049906413,
+      "alpha": 0.0,
+      "max_prob": 0.8413066267967224
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2759062647819519,
+      "alpha": 0.0,
+      "max_prob": 0.8847687840461731
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.27185338735580444,
+      "alpha": 0.0,
+      "max_prob": 0.8868635296821594
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2698072592417399,
+      "alpha": 0.0,
+      "max_prob": 0.8879063725471497
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2698072592417399,
+      "alpha": 0.0,
+      "max_prob": 0.8879063725471497
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.4673992395401001,
+      "alpha": 0.0,
+      "max_prob": 0.7695315480232239
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.5263408819834391,
+      "alpha": 0.0,
+      "max_prob": 0.730177640914917
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.6367557048797607,
+      "alpha": 0.0,
+      "max_prob": 0.6447062492370605
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.43298061688741046,
+      "alpha": 0.0,
+      "max_prob": 0.7920399904251099
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.3906615575154622,
+      "alpha": 0.0,
+      "max_prob": 0.8190724849700928
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_UP",
+      "is_correct": false,
+      "entropy": 0.6114148696263632,
+      "alpha": 0.0,
+      "max_prob": 0.6618635058403015
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_UP",
+      "is_correct": false,
+      "entropy": 0.5713232358296713,
+      "alpha": 0.0,
+      "max_prob": 0.6945852041244507
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_UP",
+      "is_correct": false,
+      "entropy": 0.5961512327194214,
+      "alpha": 0.0,
+      "max_prob": 0.67513108253479
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_UP",
+      "is_correct": false,
+      "entropy": 0.6938117345174154,
+      "alpha": 0.0,
+      "max_prob": 0.593123197555542
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "PITCH_UP",
+      "is_correct": false,
+      "entropy": 0.6129520734151205,
+      "alpha": 0.0,
+      "max_prob": 0.6641584634780884
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.7749277750651041,
+      "alpha": 0.0,
+      "max_prob": 0.506186842918396
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.660301685333252,
+      "alpha": 0.0,
+      "max_prob": 0.6234967112541199
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.4912710189819336,
+      "alpha": 0.0,
+      "max_prob": 0.754106342792511
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.8281556765238444,
+      "alpha": 0.0,
+      "max_prob": 0.4527016282081604
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.7189828554789225,
+      "alpha": 0.0,
+      "max_prob": 0.5638083815574646
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.6583958069483439,
+      "alpha": 0.0,
+      "max_prob": 0.5974278450012207
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.7232617537180582,
+      "alpha": 0.0,
+      "max_prob": 0.5446357131004333
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.7844273249308268,
+      "alpha": 0.0,
+      "max_prob": 0.4529809355735779
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.6711979707082113,
+      "alpha": 0.0,
+      "max_prob": 0.589381992816925
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.5832569599151611,
+      "alpha": 0.0,
+      "max_prob": 0.6786611676216125
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_RIGHT",
+      "is_correct": false,
+      "entropy": 0.7504172325134277,
+      "alpha": 0.0,
+      "max_prob": 0.4595307409763336
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_RIGHT",
+      "is_correct": false,
+      "entropy": 0.7541667620340983,
+      "alpha": 0.0,
+      "max_prob": 0.4563642740249634
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_RIGHT",
+      "is_correct": false,
+      "entropy": 0.7559480667114258,
+      "alpha": 0.0,
+      "max_prob": 0.5117533206939697
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_RIGHT",
+      "is_correct": false,
+      "entropy": 0.7314818700154623,
+      "alpha": 0.0,
+      "max_prob": 0.5234377980232239
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "YAW_RIGHT",
+      "is_correct": false,
+      "entropy": 0.7768535614013672,
+      "alpha": 0.0,
+      "max_prob": 0.4970605671405792
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9495770136515299,
+      "alpha": 0.0,
+      "max_prob": 0.2837568521499634
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9522410233815511,
+      "alpha": 0.0,
+      "max_prob": 0.2807937264442444
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9477734565734863,
+      "alpha": 0.0,
+      "max_prob": 0.27884942293167114
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9617836475372314,
+      "alpha": 0.0,
+      "max_prob": 0.2548661530017853
+    },
+    {
+      "mode": "Zero-Shot",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9497013886769613,
+      "alpha": 0.0,
+      "max_prob": 0.28187626600265503
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.589751124382019,
+      "alpha": 0.7153880059719087,
+      "max_prob": 0.7520538568496704
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.606421947479248,
+      "alpha": 0.7228898763656617,
+      "max_prob": 0.3654324412345886
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.6204651196797689,
+      "alpha": 0.729209303855896,
+      "max_prob": 0.28305408358573914
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.5340227286020914,
+      "alpha": 0.6903102278709412,
+      "max_prob": 0.49640709161758423
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2759062647819519,
+      "alpha": 0.5741578191518784,
+      "max_prob": 0.7944986820220947
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.27185338735580444,
+      "alpha": 0.572334024310112,
+      "max_prob": 0.5201613903045654
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2698072592417399,
+      "alpha": 0.571413266658783,
+      "max_prob": 0.7992894649505615
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2698072592417399,
+      "alpha": 0.571413266658783,
+      "max_prob": 0.5001585483551025
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.5263408819834391,
+      "alpha": 0.6868533968925477,
+      "max_prob": 0.686349630355835
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.6367557048797607,
+      "alpha": 0.7365400671958924,
+      "max_prob": 0.6784055233001709
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.43298061688741046,
+      "alpha": 0.6448412775993347,
+      "max_prob": 0.39744290709495544
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.3906615575154622,
+      "alpha": 0.625797700881958,
+      "max_prob": 0.712609052658081
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.5713232358296713,
+      "alpha": 0.707095456123352,
+      "max_prob": 0.5106582045555115
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.5961512327194214,
+      "alpha": 0.7182680547237397,
+      "max_prob": 0.5076872706413269
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.6938117345174154,
+      "alpha": 0.7622152805328369,
+      "max_prob": 0.5530652403831482
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.6129520734151205,
+      "alpha": 0.7258284330368042,
+      "max_prob": 0.5145789980888367
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.660301685333252,
+      "alpha": 0.7471357583999634,
+      "max_prob": 0.5952938199043274
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.4912710189819336,
+      "alpha": 0.6710719585418701,
+      "max_prob": 0.49143338203430176
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.8281556765238444,
+      "alpha": 0.8226700544357299,
+      "max_prob": 0.5868696570396423
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.7189828554789225,
+      "alpha": 0.7735422849655151,
+      "max_prob": 0.2840484380722046
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.7232617537180582,
+      "alpha": 0.7754677891731262,
+      "max_prob": 0.5552966594696045
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.7844273249308268,
+      "alpha": 0.802992296218872,
+      "max_prob": 0.5458929538726807
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.6711979707082113,
+      "alpha": 0.752039086818695,
+      "max_prob": 0.5540028214454651
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.5832569599151611,
+      "alpha": 0.7124656319618226,
+      "max_prob": 0.6289092302322388
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7541667620340983,
+      "alpha": 0.7893750429153442,
+      "max_prob": 0.5172358751296997
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7559480667114258,
+      "alpha": 0.7901766300201416,
+      "max_prob": 0.5259546041488647
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7314818700154623,
+      "alpha": 0.779166841506958,
+      "max_prob": 0.5303940176963806
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7768535614013672,
+      "alpha": 0.7995841026306152,
+      "max_prob": 0.5249650478363037
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "Z",
+      "is_correct": false,
+      "entropy": 0.9522410233815511,
+      "alpha": 0.878508460521698,
+      "max_prob": 0.21401281654834747
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "Z",
+      "is_correct": false,
+      "entropy": 0.9477734565734863,
+      "alpha": 0.8764980554580688,
+      "max_prob": 0.3009696900844574
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9617836475372314,
+      "alpha": 0.8828026413917542,
+      "max_prob": 0.6086007952690125
+    },
+    {
+      "mode": "1-Shot TTA",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9497013886769613,
+      "alpha": 0.8773656249046327,
+      "max_prob": 0.1564054936170578
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.606421947479248,
+      "alpha": 0.7228898763656617,
+      "max_prob": 0.3413042426109314
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.6204651196797689,
+      "alpha": 0.729209303855896,
+      "max_prob": 0.28029629588127136
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.5340227286020914,
+      "alpha": 0.6903102278709412,
+      "max_prob": 0.4889601469039917
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.27185338735580444,
+      "alpha": 0.572334024310112,
+      "max_prob": 0.5088732838630676
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2698072592417399,
+      "alpha": 0.571413266658783,
+      "max_prob": 0.8015600442886353
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "CLOCKWISE_CIRCLE",
+      "is_correct": true,
+      "entropy": 0.2698072592417399,
+      "alpha": 0.571413266658783,
+      "max_prob": 0.4927463233470917
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.6367557048797607,
+      "alpha": 0.7365400671958924,
+      "max_prob": 0.6858302354812622
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.43298061688741046,
+      "alpha": 0.6448412775993347,
+      "max_prob": 0.39931386709213257
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "PITCH_DOWN",
+      "is_correct": true,
+      "entropy": 0.3906615575154622,
+      "alpha": 0.625797700881958,
+      "max_prob": 0.7238602638244629
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.5961512327194214,
+      "alpha": 0.7182680547237397,
+      "max_prob": 0.5214613676071167
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.6938117345174154,
+      "alpha": 0.7622152805328369,
+      "max_prob": 0.5515780448913574
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "PITCH_UP",
+      "is_correct": true,
+      "entropy": 0.6129520734151205,
+      "alpha": 0.7258284330368042,
+      "max_prob": 0.5129284262657166
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.4912710189819336,
+      "alpha": 0.6710719585418701,
+      "max_prob": 0.5556183457374573
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.8281556765238444,
+      "alpha": 0.8226700544357299,
+      "max_prob": 0.5791215896606445
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "RIGHT_TICK",
+      "is_correct": true,
+      "entropy": 0.7189828554789225,
+      "alpha": 0.7735422849655151,
+      "max_prob": 0.2954658269882202
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.7844273249308268,
+      "alpha": 0.802992296218872,
+      "max_prob": 0.6040524244308472
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.6711979707082113,
+      "alpha": 0.752039086818695,
+      "max_prob": 0.6088297367095947
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "YAW_LEFT",
+      "is_correct": true,
+      "entropy": 0.5832569599151611,
+      "alpha": 0.7124656319618226,
+      "max_prob": 0.6603989601135254
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7559480667114258,
+      "alpha": 0.7901766300201416,
+      "max_prob": 0.5159586668014526
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7314818700154623,
+      "alpha": 0.779166841506958,
+      "max_prob": 0.5387642979621887
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "YAW_RIGHT",
+      "is_correct": true,
+      "entropy": 0.7768535614013672,
+      "alpha": 0.7995841026306152,
+      "max_prob": 0.5052106976509094
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9477734565734863,
+      "alpha": 0.8764980554580688,
+      "max_prob": 0.38507378101348877
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9617836475372314,
+      "alpha": 0.8828026413917542,
+      "max_prob": 0.4225374758243561
+    },
+    {
+      "mode": "2-Shot TTA",
+      "gesture": "Z",
+      "is_correct": true,
+      "entropy": 0.9497013886769613,
+      "alpha": 0.8773656249046327,
+      "max_prob": 0.1749066859483719
+    }
+  ]
+}

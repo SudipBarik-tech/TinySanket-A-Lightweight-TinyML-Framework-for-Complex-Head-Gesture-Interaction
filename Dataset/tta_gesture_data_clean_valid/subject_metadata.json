@@ -1,0 +1,831 @@
+{
+  "dataset_name": "TTA Gesture Data (Standardized)",
+  "source_folder": "C:\\Users\\DELL\\Downloads\\XGB N!\\TTA data Collection",
+  "total_files": 45,
+  "reference_schema": [
+    "timestamp_sys",
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz",
+    "qi",
+    "qj",
+    "qk",
+    "qw",
+    "sensor_ms"
+  ],
+  "files": {
+    "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__1.csv": {
+      "source_file": "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__1.csv",
+      "raw_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "standardized_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "ANTI_CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:19.955346"
+      }
+    },
+    "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__2.csv": {
+      "source_file": "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__2.csv",
+      "raw_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "standardized_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "ANTI_CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:25.940058"
+      }
+    },
+    "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__3.csv": {
+      "source_file": "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__3.csv",
+      "raw_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "standardized_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "ANTI_CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:33.127116"
+      }
+    },
+    "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__4.csv": {
+      "source_file": "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__4.csv",
+      "raw_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "standardized_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "ANTI_CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:39.620275"
+      }
+    },
+    "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__5.csv": {
+      "source_file": "ANTI_CLOCKWISE_CIRCLE__Aryan_A45__5.csv",
+      "raw_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "standardized_gesture": "ANTI_CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "ANTI_CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:46.116353"
+      }
+    },
+    "CLOCKWISE_CIRCLE__Aryan_A45__1.csv": {
+      "source_file": "CLOCKWISE_CIRCLE__Aryan_A45__1.csv",
+      "raw_gesture": "CLOCKWISE_CIRCLE",
+      "standardized_gesture": "CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:42.412855"
+      }
+    },
+    "CLOCKWISE_CIRCLE__Aryan_A45__2.csv": {
+      "source_file": "CLOCKWISE_CIRCLE__Aryan_A45__2.csv",
+      "raw_gesture": "CLOCKWISE_CIRCLE",
+      "standardized_gesture": "CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:48.464742"
+      }
+    },
+    "CLOCKWISE_CIRCLE__Aryan_A45__3.csv": {
+      "source_file": "CLOCKWISE_CIRCLE__Aryan_A45__3.csv",
+      "raw_gesture": "CLOCKWISE_CIRCLE",
+      "standardized_gesture": "CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:55.011321"
+      }
+    },
+    "CLOCKWISE_CIRCLE__Aryan_A45__4.csv": {
+      "source_file": "CLOCKWISE_CIRCLE__Aryan_A45__4.csv",
+      "raw_gesture": "CLOCKWISE_CIRCLE",
+      "standardized_gesture": "CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:01.552402"
+      }
+    },
+    "CLOCKWISE_CIRCLE__Aryan_A45__5.csv": {
+      "source_file": "CLOCKWISE_CIRCLE__Aryan_A45__5.csv",
+      "raw_gesture": "CLOCKWISE_CIRCLE",
+      "standardized_gesture": "CLOCKWISE_CIRCLE",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "CLOCKWISE_CIRCLE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:07.094872"
+      }
+    },
+    "IDLE_REST__Aryan_A45__1.csv": {
+      "source_file": "IDLE_REST__Aryan_A45__1.csv",
+      "raw_gesture": "IDLE_REST",
+      "standardized_gesture": "RESTING",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "IDLE_REST",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:12.561507"
+      }
+    },
+    "IDLE_REST__Aryan_A45__2.csv": {
+      "source_file": "IDLE_REST__Aryan_A45__2.csv",
+      "raw_gesture": "IDLE_REST",
+      "standardized_gesture": "RESTING",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "IDLE_REST",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:16.557024"
+      }
+    },
+    "IDLE_REST__Aryan_A45__3.csv": {
+      "source_file": "IDLE_REST__Aryan_A45__3.csv",
+      "raw_gesture": "IDLE_REST",
+      "standardized_gesture": "RESTING",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "IDLE_REST",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:20.980316"
+      }
+    },
+    "IDLE_REST__Aryan_A45__4.csv": {
+      "source_file": "IDLE_REST__Aryan_A45__4.csv",
+      "raw_gesture": "IDLE_REST",
+      "standardized_gesture": "RESTING",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "IDLE_REST",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:26.817243"
+      }
+    },
+    "IDLE_REST__Aryan_A45__5.csv": {
+      "source_file": "IDLE_REST__Aryan_A45__5.csv",
+      "raw_gesture": "IDLE_REST",
+      "standardized_gesture": "RESTING",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "IDLE_REST",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:15:33.195999"
+      }
+    },
+    "PITCH_DOWN__Aryan_A45__1.csv": {
+      "source_file": "PITCH_DOWN__Aryan_A45__1.csv",
+      "raw_gesture": "PITCH_DOWN",
+      "standardized_gesture": "PITCH_DOWN",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_DOWN",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:31.785586"
+      }
+    },
+    "PITCH_DOWN__Aryan_A45__2.csv": {
+      "source_file": "PITCH_DOWN__Aryan_A45__2.csv",
+      "raw_gesture": "PITCH_DOWN",
+      "standardized_gesture": "PITCH_DOWN",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_DOWN",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:37.258994"
+      }
+    },
+    "PITCH_DOWN__Aryan_A45__3.csv": {
+      "source_file": "PITCH_DOWN__Aryan_A45__3.csv",
+      "raw_gesture": "PITCH_DOWN",
+      "standardized_gesture": "PITCH_DOWN",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_DOWN",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:42.578397"
+      }
+    },
+    "PITCH_DOWN__Aryan_A45__4.csv": {
+      "source_file": "PITCH_DOWN__Aryan_A45__4.csv",
+      "raw_gesture": "PITCH_DOWN",
+      "standardized_gesture": "PITCH_DOWN",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_DOWN",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:48.168860"
+      }
+    },
+    "PITCH_DOWN__Aryan_A45__5.csv": {
+      "source_file": "PITCH_DOWN__Aryan_A45__5.csv",
+      "raw_gesture": "PITCH_DOWN",
+      "standardized_gesture": "PITCH_DOWN",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_DOWN",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:54.062889"
+      }
+    },
+    "PITCH_UP__Aryan_A45__1.csv": {
+      "source_file": "PITCH_UP__Aryan_A45__1.csv",
+      "raw_gesture": "PITCH_UP",
+      "standardized_gesture": "PITCH_UP",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_UP",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:16:57.015588"
+      }
+    },
+    "PITCH_UP__Aryan_A45__2.csv": {
+      "source_file": "PITCH_UP__Aryan_A45__2.csv",
+      "raw_gesture": "PITCH_UP",
+      "standardized_gesture": "PITCH_UP",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_UP",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:02.384330"
+      }
+    },
+    "PITCH_UP__Aryan_A45__3.csv": {
+      "source_file": "PITCH_UP__Aryan_A45__3.csv",
+      "raw_gesture": "PITCH_UP",
+      "standardized_gesture": "PITCH_UP",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_UP",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:07.382672"
+      }
+    },
+    "PITCH_UP__Aryan_A45__4.csv": {
+      "source_file": "PITCH_UP__Aryan_A45__4.csv",
+      "raw_gesture": "PITCH_UP",
+      "standardized_gesture": "PITCH_UP",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_UP",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:12.646407"
+      }
+    },
+    "PITCH_UP__Aryan_A45__5.csv": {
+      "source_file": "PITCH_UP__Aryan_A45__5.csv",
+      "raw_gesture": "PITCH_UP",
+      "standardized_gesture": "PITCH_UP",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "PITCH_UP",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:17:17.638564"
+      }
+    },
+    "RIGHT_TICK__Aryan_A45__1.csv": {
+      "source_file": "RIGHT_TICK__Aryan_A45__1.csv",
+      "raw_gesture": "RIGHT_TICK",
+      "standardized_gesture": "RIGHT_TICK",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "RIGHT_TICK",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:35.209630"
+      }
+    },
+    "RIGHT_TICK__Aryan_A45__2.csv": {
+      "source_file": "RIGHT_TICK__Aryan_A45__2.csv",
+      "raw_gesture": "RIGHT_TICK",
+      "standardized_gesture": "RIGHT_TICK",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "RIGHT_TICK",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:40.501638"
+      }
+    },
+    "RIGHT_TICK__Aryan_A45__3.csv": {
+      "source_file": "RIGHT_TICK__Aryan_A45__3.csv",
+      "raw_gesture": "RIGHT_TICK",
+      "standardized_gesture": "RIGHT_TICK",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "RIGHT_TICK",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:47.878797"
+      }
+    },
+    "RIGHT_TICK__Aryan_A45__4.csv": {
+      "source_file": "RIGHT_TICK__Aryan_A45__4.csv",
+      "raw_gesture": "RIGHT_TICK",
+      "standardized_gesture": "RIGHT_TICK",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "RIGHT_TICK",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:57.799984"
+      }
+    },
+    "RIGHT_TICK__Aryan_A45__5.csv": {
+      "source_file": "RIGHT_TICK__Aryan_A45__5.csv",
+      "raw_gesture": "RIGHT_TICK",
+      "standardized_gesture": "RIGHT_TICK",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "RIGHT_TICK",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:20:05.297530"
+      }
+    },
+    "YAW_LEFT__Aryan_A45__1.csv": {
+      "source_file": "YAW_LEFT__Aryan_A45__1.csv",
+      "raw_gesture": "YAW_LEFT",
+      "standardized_gesture": "YAW_LEFT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_LEFT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:18:05.537738"
+      }
+    },
+    "YAW_LEFT__Aryan_A45__2.csv": {
+      "source_file": "YAW_LEFT__Aryan_A45__2.csv",
+      "raw_gesture": "YAW_LEFT",
+      "standardized_gesture": "YAW_LEFT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_LEFT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:18:11.071633"
+      }
+    },
+    "YAW_LEFT__Aryan_A45__3.csv": {
+      "source_file": "YAW_LEFT__Aryan_A45__3.csv",
+      "raw_gesture": "YAW_LEFT",
+      "standardized_gesture": "YAW_LEFT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_LEFT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:18:16.565471"
+      }
+    },
+    "YAW_LEFT__Aryan_A45__4.csv": {
+      "source_file": "YAW_LEFT__Aryan_A45__4.csv",
+      "raw_gesture": "YAW_LEFT",
+      "standardized_gesture": "YAW_LEFT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_LEFT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:18:22.400761"
+      }
+    },
+    "YAW_LEFT__Aryan_A45__5.csv": {
+      "source_file": "YAW_LEFT__Aryan_A45__5.csv",
+      "raw_gesture": "YAW_LEFT",
+      "standardized_gesture": "YAW_LEFT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_LEFT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:18:28.963221"
+      }
+    },
+    "YAW_RIGHT__Aryan_A45__1.csv": {
+      "source_file": "YAW_RIGHT__Aryan_A45__1.csv",
+      "raw_gesture": "YAW_RIGHT",
+      "standardized_gesture": "YAW_RIGHT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_RIGHT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:18:59.395653"
+      }
+    },
+    "YAW_RIGHT__Aryan_A45__2.csv": {
+      "source_file": "YAW_RIGHT__Aryan_A45__2.csv",
+      "raw_gesture": "YAW_RIGHT",
+      "standardized_gesture": "YAW_RIGHT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_RIGHT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:04.185803"
+      }
+    },
+    "YAW_RIGHT__Aryan_A45__3.csv": {
+      "source_file": "YAW_RIGHT__Aryan_A45__3.csv",
+      "raw_gesture": "YAW_RIGHT",
+      "standardized_gesture": "YAW_RIGHT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_RIGHT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:09.236587"
+      }
+    },
+    "YAW_RIGHT__Aryan_A45__4.csv": {
+      "source_file": "YAW_RIGHT__Aryan_A45__4.csv",
+      "raw_gesture": "YAW_RIGHT",
+      "standardized_gesture": "YAW_RIGHT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_RIGHT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:14.515745"
+      }
+    },
+    "YAW_RIGHT__Aryan_A45__5.csv": {
+      "source_file": "YAW_RIGHT__Aryan_A45__5.csv",
+      "raw_gesture": "YAW_RIGHT",
+      "standardized_gesture": "YAW_RIGHT",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "YAW_RIGHT",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:19:20.668523"
+      }
+    },
+    "Z_GESTURE__Aryan_A45__1.csv": {
+      "source_file": "Z_GESTURE__Aryan_A45__1.csv",
+      "raw_gesture": "Z_GESTURE",
+      "standardized_gesture": "Z",
+      "subject_id": "Aryan_A45",
+      "trial_index": 1,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "Z_GESTURE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:20:16.508617"
+      }
+    },
+    "Z_GESTURE__Aryan_A45__2.csv": {
+      "source_file": "Z_GESTURE__Aryan_A45__2.csv",
+      "raw_gesture": "Z_GESTURE",
+      "standardized_gesture": "Z",
+      "subject_id": "Aryan_A45",
+      "trial_index": 2,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "Z_GESTURE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:20:22.334121"
+      }
+    },
+    "Z_GESTURE__Aryan_A45__3.csv": {
+      "source_file": "Z_GESTURE__Aryan_A45__3.csv",
+      "raw_gesture": "Z_GESTURE",
+      "standardized_gesture": "Z",
+      "subject_id": "Aryan_A45",
+      "trial_index": 3,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "Z_GESTURE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:20:28.351017"
+      }
+    },
+    "Z_GESTURE__Aryan_A45__4.csv": {
+      "source_file": "Z_GESTURE__Aryan_A45__4.csv",
+      "raw_gesture": "Z_GESTURE",
+      "standardized_gesture": "Z",
+      "subject_id": "Aryan_A45",
+      "trial_index": 4,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "Z_GESTURE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:20:35.101433"
+      }
+    },
+    "Z_GESTURE__Aryan_A45__5.csv": {
+      "source_file": "Z_GESTURE__Aryan_A45__5.csv",
+      "raw_gesture": "Z_GESTURE",
+      "standardized_gesture": "Z",
+      "subject_id": "Aryan_A45",
+      "trial_index": 5,
+      "metadata_header": {
+        "subject_name": "Aryan",
+        "subject_age": "45",
+        "gender": "Male",
+        "occupation": "Nobody",
+        "disability": "None",
+        "remarks": "None",
+        "gesture": "Z_GESTURE",
+        "subject_id": "Aryan_A45",
+        "recorded_at": "2026-09-11T15:20:42.144305"
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+index,timestamp_wall,perf_time_s,class_name,confidence_pct,duration_ms,on_chip_infer_us,on_chip_infer_ms,esp_clock_us,inter_arrival_ms,raw_packet
+1,2026-09-16T13:55:29.342103,42135.0812595,RIGHT_TICK,57.2,3384.0,1794,1.794,780747820,,M:RIGHT_TICK:57.2:3384:1794:780747820

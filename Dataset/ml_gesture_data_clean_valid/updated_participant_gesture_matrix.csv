@@ -1,0 +1,17 @@
+participant_id,user_name,ANTI_CLOCKWISE_CIRCLE,CLOCKWISE_CIRCLE,PITCH_DOWN,PITCH_UP,RESTING,RIGHT_TICK,YAW_LEFT,YAW_RIGHT,Z
+P1,Adeep Participant 1,10,10,9,8,10,10,8,7,10
+P2,Adeep Participant 2,10,10,8,8,10,10,5,7,10
+P3,Adeep Participant 3,10,10,9,9,10,10,7,3,10
+P4,Adeep Participant 4,10,10,8,10,10,10,9,5,10
+P5,AJAY,4,4,3,2,4,4,4,3,4
+P6,Alam Sir,4,4,4,4,4,4,1,2,2
+P7,Anwesha,6,6,4,3,7,6,1,3,6
+P8,Debolina,4,4,2,3,4,4,3,2,4
+P9,Jagan,6,6,1,3,7,6,1,3,4
+P10,Mannvit,4,4,3,4,4,4,4,4,4
+P11,Mr_pk,4,4,3,3,4,4,4,3,4
+P12,Prasenjit,2,2,1,1,2,2,2,2,2
+P13,Radhadipto,4,4,3,1,4,4,2,2,4
+P14,Rupam,6,6,3,5,9,5,6,6,6
+P15,Shivam,4,4,2,3,4,4,4,3,4
+P16,Sujoy Saha,5,5,3,3,4,3,4,3,1

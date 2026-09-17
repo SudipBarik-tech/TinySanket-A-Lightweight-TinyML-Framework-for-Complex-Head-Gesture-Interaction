@@ -1,0 +1,21 @@
+{
+  "session_start": "2026-09-16T14:13:13.606876",
+  "total_gestures_received": 105,
+  "confidence_mean_pct": 77.64,
+  "duration_mean_ms": 4876.14,
+  "duration_p95_ms": 6479.2,
+  "on_chip_inference_mean_ms": 1.619,
+  "on_chip_inference_p95_ms": 1.862,
+  "class_distribution": {
+    "PITCH_UP": 21,
+    "PITCH_DOWN": 18,
+    "ANTI_CLOCKWISE_CIRCLE": 12,
+    "CLOCKWISE_CIRCLE": 12,
+    "RIGHT_TICK": 12,
+    "YAW_RIGHT": 12,
+    "Z": 10,
+    "YAW_LEFT": 8
+  },
+  "stats_events_logged": 666,
+  "bkcla_events_logged": 666
+}

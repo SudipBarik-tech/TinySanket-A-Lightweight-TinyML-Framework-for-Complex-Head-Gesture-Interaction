@@ -1,0 +1,14 @@
+{
+  "session_start": "2026-09-16T13:46:32.339934",
+  "total_gestures_received": 1,
+  "confidence_mean_pct": 57.2,
+  "duration_mean_ms": 3384.0,
+  "duration_p95_ms": 3384.0,
+  "on_chip_inference_mean_ms": 1.794,
+  "on_chip_inference_p95_ms": 1.794,
+  "class_distribution": {
+    "RIGHT_TICK": 1
+  },
+  "stats_events_logged": 488,
+  "bkcla_events_logged": 488
+}

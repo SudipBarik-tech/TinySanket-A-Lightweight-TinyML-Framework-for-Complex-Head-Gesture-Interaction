@@ -1,0 +1,1494 @@
+source_dataset,original_user,assigned_participant,gesture,sample_number,clean_file
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,7,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,8,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,9,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P1,P1,ANTI_CLOCKWISE_CIRCLE,10,ANTI_CLOCKWISE_CIRCLE\P1\ANTI_CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P10,P10,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P10\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P10,P10,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P10\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P10,P10,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P10\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P10,P10,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P10\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P11,P11,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P11\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P11,P11,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P11\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P11,P11,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P11\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P11,P11,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P11\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P12,P12,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P12\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P12,P12,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P12\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P13,P13,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P13\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P13,P13,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P13\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P13,P13,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P13\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P13,P13,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P13\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P14,P14,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P14\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P14,P14,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P14\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P14,P14,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P14\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P14,P14,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P14\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P14,P14,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P14\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P14,P14,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P14\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P15,P15,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P15\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P15,P15,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P15\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P15,P15,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P15\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P15,P15,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P15\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P16,P16,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P16\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P16,P16,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P16\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P16,P16,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P16\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P16,P16,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P16\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P16,P16,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P16\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,7,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,8,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,9,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P2,P2,ANTI_CLOCKWISE_CIRCLE,10,ANTI_CLOCKWISE_CIRCLE\P2\ANTI_CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,7,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,8,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,9,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P3,P3,ANTI_CLOCKWISE_CIRCLE,10,ANTI_CLOCKWISE_CIRCLE\P3\ANTI_CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,7,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,8,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,9,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P4,P4,ANTI_CLOCKWISE_CIRCLE,10,ANTI_CLOCKWISE_CIRCLE\P4\ANTI_CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P5,P5,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P5\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P5,P5,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P5\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P5,P5,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P5\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P5,P5,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P5\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P6,P6,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P6\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P6,P6,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P6\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P6,P6,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P6\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P6,P6,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P6\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P7,P7,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P7\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P7,P7,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P7\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P7,P7,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P7\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P7,P7,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P7\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P7,P7,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P7\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P7,P7,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P7\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P8,P8,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P8\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P8,P8,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P8\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P8,P8,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P8\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P8,P8,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P8\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P9,P9,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P9\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P9,P9,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P9\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P9,P9,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P9\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P9,P9,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P9\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P9,P9,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P9\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P9,P9,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P9\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,7,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,8,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,9,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P1,P1,CLOCKWISE_CIRCLE,10,CLOCKWISE_CIRCLE\P1\CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P10,P10,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P10\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P10,P10,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P10\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P10,P10,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P10\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P10,P10,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P10\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P11,P11,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P11\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P11,P11,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P11\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P11,P11,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P11\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P11,P11,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P11\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P12,P12,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P12\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P12,P12,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P12\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P13,P13,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P13\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P13,P13,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P13\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P13,P13,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P13\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P13,P13,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P13\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P14,P14,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P14\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P14,P14,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P14\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P14,P14,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P14\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P14,P14,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P14\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P14,P14,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P14\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P14,P14,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P14\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P15,P15,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P15\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P15,P15,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P15\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P15,P15,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P15\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P15,P15,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P15\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P16,P16,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P16\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P16,P16,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P16\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P16,P16,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P16\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P16,P16,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P16\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P16,P16,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P16\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,7,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,8,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,9,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P2,P2,CLOCKWISE_CIRCLE,10,CLOCKWISE_CIRCLE\P2\CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,7,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,8,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,9,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P3,P3,CLOCKWISE_CIRCLE,10,CLOCKWISE_CIRCLE\P3\CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,7,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,8,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,9,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_clean_valid,P4,P4,CLOCKWISE_CIRCLE,10,CLOCKWISE_CIRCLE\P4\CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_clean_valid,P5,P5,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P5\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P5,P5,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P5\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P5,P5,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P5\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P5,P5,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P5\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P6,P6,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P6\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P6,P6,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P6\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P6,P6,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P6\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P6,P6,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P6\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P7,P7,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P7\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P7,P7,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P7\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P7,P7,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P7\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P7,P7,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P7\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P7,P7,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P7\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P7,P7,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P7\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P8,P8,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P8\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P8,P8,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P8\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P8,P8,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P8\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P8,P8,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P8\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P9,P9,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P9\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_clean_valid,P9,P9,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P9\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_clean_valid,P9,P9,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P9\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_clean_valid,P9,P9,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P9\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_clean_valid,P9,P9,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P9\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_clean_valid,P9,P9,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P9\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,1,PITCH_DOWN\P1\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,2,PITCH_DOWN\P1\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,3,PITCH_DOWN\P1\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,4,PITCH_DOWN\P1\PITCH_DOWN_4.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,5,PITCH_DOWN\P1\PITCH_DOWN_5.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,6,PITCH_DOWN\P1\PITCH_DOWN_6.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,7,PITCH_DOWN\P1\PITCH_DOWN_7.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,8,PITCH_DOWN\P1\PITCH_DOWN_8.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_DOWN,9,PITCH_DOWN\P1\PITCH_DOWN_9.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_DOWN,1,PITCH_DOWN\P10\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_DOWN,2,PITCH_DOWN\P10\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_DOWN,3,PITCH_DOWN\P10\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P11,P11,PITCH_DOWN,1,PITCH_DOWN\P11\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P11,P11,PITCH_DOWN,2,PITCH_DOWN\P11\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P11,P11,PITCH_DOWN,3,PITCH_DOWN\P11\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P12,P12,PITCH_DOWN,1,PITCH_DOWN\P12\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P13,P13,PITCH_DOWN,1,PITCH_DOWN\P13\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P13,P13,PITCH_DOWN,2,PITCH_DOWN\P13\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P13,P13,PITCH_DOWN,3,PITCH_DOWN\P13\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_DOWN,1,PITCH_DOWN\P14\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_DOWN,2,PITCH_DOWN\P14\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_DOWN,3,PITCH_DOWN\P14\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P15,P15,PITCH_DOWN,1,PITCH_DOWN\P15\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P15,P15,PITCH_DOWN,2,PITCH_DOWN\P15\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P16,P16,PITCH_DOWN,1,PITCH_DOWN\P16\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P16,P16,PITCH_DOWN,2,PITCH_DOWN\P16\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P16,P16,PITCH_DOWN,3,PITCH_DOWN\P16\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,1,PITCH_DOWN\P2\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,2,PITCH_DOWN\P2\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,3,PITCH_DOWN\P2\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,4,PITCH_DOWN\P2\PITCH_DOWN_4.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,5,PITCH_DOWN\P2\PITCH_DOWN_5.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,6,PITCH_DOWN\P2\PITCH_DOWN_6.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,7,PITCH_DOWN\P2\PITCH_DOWN_7.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_DOWN,8,PITCH_DOWN\P2\PITCH_DOWN_8.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,1,PITCH_DOWN\P3\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,2,PITCH_DOWN\P3\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,3,PITCH_DOWN\P3\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,4,PITCH_DOWN\P3\PITCH_DOWN_4.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,5,PITCH_DOWN\P3\PITCH_DOWN_5.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,6,PITCH_DOWN\P3\PITCH_DOWN_6.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,7,PITCH_DOWN\P3\PITCH_DOWN_7.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,8,PITCH_DOWN\P3\PITCH_DOWN_8.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_DOWN,9,PITCH_DOWN\P3\PITCH_DOWN_9.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,1,PITCH_DOWN\P4\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,2,PITCH_DOWN\P4\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,3,PITCH_DOWN\P4\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,4,PITCH_DOWN\P4\PITCH_DOWN_4.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,5,PITCH_DOWN\P4\PITCH_DOWN_5.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,6,PITCH_DOWN\P4\PITCH_DOWN_6.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,7,PITCH_DOWN\P4\PITCH_DOWN_7.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_DOWN,8,PITCH_DOWN\P4\PITCH_DOWN_8.csv
+ml_gesture_data_clean_valid,P5,P5,PITCH_DOWN,1,PITCH_DOWN\P5\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P5,P5,PITCH_DOWN,2,PITCH_DOWN\P5\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P5,P5,PITCH_DOWN,3,PITCH_DOWN\P5\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_DOWN,1,PITCH_DOWN\P6\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_DOWN,2,PITCH_DOWN\P6\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_DOWN,3,PITCH_DOWN\P6\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_DOWN,4,PITCH_DOWN\P6\PITCH_DOWN_4.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_DOWN,1,PITCH_DOWN\P7\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_DOWN,2,PITCH_DOWN\P7\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_DOWN,3,PITCH_DOWN\P7\PITCH_DOWN_3.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_DOWN,4,PITCH_DOWN\P7\PITCH_DOWN_4.csv
+ml_gesture_data_clean_valid,P8,P8,PITCH_DOWN,1,PITCH_DOWN\P8\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P8,P8,PITCH_DOWN,2,PITCH_DOWN\P8\PITCH_DOWN_2.csv
+ml_gesture_data_clean_valid,P9,P9,PITCH_DOWN,1,PITCH_DOWN\P9\PITCH_DOWN_1.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,1,PITCH_UP\P1\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,2,PITCH_UP\P1\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,3,PITCH_UP\P1\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,4,PITCH_UP\P1\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,5,PITCH_UP\P1\PITCH_UP_5.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,6,PITCH_UP\P1\PITCH_UP_6.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,7,PITCH_UP\P1\PITCH_UP_7.csv
+ml_gesture_data_clean_valid,P1,P1,PITCH_UP,8,PITCH_UP\P1\PITCH_UP_8.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_UP,1,PITCH_UP\P10\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_UP,2,PITCH_UP\P10\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_UP,3,PITCH_UP\P10\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P10,P10,PITCH_UP,4,PITCH_UP\P10\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P11,P11,PITCH_UP,1,PITCH_UP\P11\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P11,P11,PITCH_UP,2,PITCH_UP\P11\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P11,P11,PITCH_UP,3,PITCH_UP\P11\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P12,P12,PITCH_UP,1,PITCH_UP\P12\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P13,P13,PITCH_UP,1,PITCH_UP\P13\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_UP,1,PITCH_UP\P14\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_UP,2,PITCH_UP\P14\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_UP,3,PITCH_UP\P14\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_UP,4,PITCH_UP\P14\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P14,P14,PITCH_UP,5,PITCH_UP\P14\PITCH_UP_5.csv
+ml_gesture_data_clean_valid,P15,P15,PITCH_UP,1,PITCH_UP\P15\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P15,P15,PITCH_UP,2,PITCH_UP\P15\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P15,P15,PITCH_UP,3,PITCH_UP\P15\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P16,P16,PITCH_UP,1,PITCH_UP\P16\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P16,P16,PITCH_UP,2,PITCH_UP\P16\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P16,P16,PITCH_UP,3,PITCH_UP\P16\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,1,PITCH_UP\P2\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,2,PITCH_UP\P2\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,3,PITCH_UP\P2\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,4,PITCH_UP\P2\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,5,PITCH_UP\P2\PITCH_UP_5.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,6,PITCH_UP\P2\PITCH_UP_6.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,7,PITCH_UP\P2\PITCH_UP_7.csv
+ml_gesture_data_clean_valid,P2,P2,PITCH_UP,8,PITCH_UP\P2\PITCH_UP_8.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,1,PITCH_UP\P3\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,2,PITCH_UP\P3\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,3,PITCH_UP\P3\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,4,PITCH_UP\P3\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,5,PITCH_UP\P3\PITCH_UP_5.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,6,PITCH_UP\P3\PITCH_UP_6.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,7,PITCH_UP\P3\PITCH_UP_7.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,8,PITCH_UP\P3\PITCH_UP_8.csv
+ml_gesture_data_clean_valid,P3,P3,PITCH_UP,9,PITCH_UP\P3\PITCH_UP_9.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,1,PITCH_UP\P4\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,2,PITCH_UP\P4\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,3,PITCH_UP\P4\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,4,PITCH_UP\P4\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,5,PITCH_UP\P4\PITCH_UP_5.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,6,PITCH_UP\P4\PITCH_UP_6.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,7,PITCH_UP\P4\PITCH_UP_7.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,8,PITCH_UP\P4\PITCH_UP_8.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,9,PITCH_UP\P4\PITCH_UP_9.csv
+ml_gesture_data_clean_valid,P4,P4,PITCH_UP,10,PITCH_UP\P4\PITCH_UP_10.csv
+ml_gesture_data_clean_valid,P5,P5,PITCH_UP,1,PITCH_UP\P5\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P5,P5,PITCH_UP,2,PITCH_UP\P5\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_UP,1,PITCH_UP\P6\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_UP,2,PITCH_UP\P6\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_UP,3,PITCH_UP\P6\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P6,P6,PITCH_UP,4,PITCH_UP\P6\PITCH_UP_4.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_UP,1,PITCH_UP\P7\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_UP,2,PITCH_UP\P7\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P7,P7,PITCH_UP,3,PITCH_UP\P7\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P8,P8,PITCH_UP,1,PITCH_UP\P8\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P8,P8,PITCH_UP,2,PITCH_UP\P8\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P8,P8,PITCH_UP,3,PITCH_UP\P8\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P9,P9,PITCH_UP,1,PITCH_UP\P9\PITCH_UP_1.csv
+ml_gesture_data_clean_valid,P9,P9,PITCH_UP,2,PITCH_UP\P9\PITCH_UP_2.csv
+ml_gesture_data_clean_valid,P9,P9,PITCH_UP,3,PITCH_UP\P9\PITCH_UP_3.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,1,RESTING\P1\RESTING_1.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,2,RESTING\P1\RESTING_2.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,3,RESTING\P1\RESTING_3.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,4,RESTING\P1\RESTING_4.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,5,RESTING\P1\RESTING_5.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,6,RESTING\P1\RESTING_6.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,7,RESTING\P1\RESTING_7.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,8,RESTING\P1\RESTING_8.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,9,RESTING\P1\RESTING_9.csv
+ml_gesture_data_clean_valid,P1,P1,RESTING,10,RESTING\P1\RESTING_10.csv
+ml_gesture_data_clean_valid,P10,P10,RESTING,1,RESTING\P10\RESTING_1.csv
+ml_gesture_data_clean_valid,P10,P10,RESTING,2,RESTING\P10\RESTING_2.csv
+ml_gesture_data_clean_valid,P10,P10,RESTING,3,RESTING\P10\RESTING_3.csv
+ml_gesture_data_clean_valid,P10,P10,RESTING,4,RESTING\P10\RESTING_4.csv
+ml_gesture_data_clean_valid,P11,P11,RESTING,1,RESTING\P11\RESTING_1.csv
+ml_gesture_data_clean_valid,P11,P11,RESTING,2,RESTING\P11\RESTING_2.csv
+ml_gesture_data_clean_valid,P11,P11,RESTING,3,RESTING\P11\RESTING_3.csv
+ml_gesture_data_clean_valid,P11,P11,RESTING,4,RESTING\P11\RESTING_4.csv
+ml_gesture_data_clean_valid,P12,P12,RESTING,1,RESTING\P12\RESTING_1.csv
+ml_gesture_data_clean_valid,P12,P12,RESTING,2,RESTING\P12\RESTING_2.csv
+ml_gesture_data_clean_valid,P13,P13,RESTING,1,RESTING\P13\RESTING_1.csv
+ml_gesture_data_clean_valid,P13,P13,RESTING,2,RESTING\P13\RESTING_2.csv
+ml_gesture_data_clean_valid,P13,P13,RESTING,3,RESTING\P13\RESTING_3.csv
+ml_gesture_data_clean_valid,P13,P13,RESTING,4,RESTING\P13\RESTING_4.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,1,RESTING\P14\RESTING_1.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,2,RESTING\P14\RESTING_2.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,3,RESTING\P14\RESTING_3.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,4,RESTING\P14\RESTING_4.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,5,RESTING\P14\RESTING_5.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,6,RESTING\P14\RESTING_6.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,7,RESTING\P14\RESTING_7.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,8,RESTING\P14\RESTING_8.csv
+ml_gesture_data_clean_valid,P14,P14,RESTING,9,RESTING\P14\RESTING_9.csv
+ml_gesture_data_clean_valid,P15,P15,RESTING,1,RESTING\P15\RESTING_1.csv
+ml_gesture_data_clean_valid,P15,P15,RESTING,2,RESTING\P15\RESTING_2.csv
+ml_gesture_data_clean_valid,P15,P15,RESTING,3,RESTING\P15\RESTING_3.csv
+ml_gesture_data_clean_valid,P15,P15,RESTING,4,RESTING\P15\RESTING_4.csv
+ml_gesture_data_clean_valid,P16,P16,RESTING,1,RESTING\P16\RESTING_1.csv
+ml_gesture_data_clean_valid,P16,P16,RESTING,2,RESTING\P16\RESTING_2.csv
+ml_gesture_data_clean_valid,P16,P16,RESTING,3,RESTING\P16\RESTING_3.csv
+ml_gesture_data_clean_valid,P16,P16,RESTING,4,RESTING\P16\RESTING_4.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,1,RESTING\P2\RESTING_1.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,2,RESTING\P2\RESTING_2.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,3,RESTING\P2\RESTING_3.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,4,RESTING\P2\RESTING_4.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,5,RESTING\P2\RESTING_5.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,6,RESTING\P2\RESTING_6.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,7,RESTING\P2\RESTING_7.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,8,RESTING\P2\RESTING_8.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,9,RESTING\P2\RESTING_9.csv
+ml_gesture_data_clean_valid,P2,P2,RESTING,10,RESTING\P2\RESTING_10.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,1,RESTING\P3\RESTING_1.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,2,RESTING\P3\RESTING_2.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,3,RESTING\P3\RESTING_3.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,4,RESTING\P3\RESTING_4.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,5,RESTING\P3\RESTING_5.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,6,RESTING\P3\RESTING_6.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,7,RESTING\P3\RESTING_7.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,8,RESTING\P3\RESTING_8.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,9,RESTING\P3\RESTING_9.csv
+ml_gesture_data_clean_valid,P3,P3,RESTING,10,RESTING\P3\RESTING_10.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,1,RESTING\P4\RESTING_1.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,2,RESTING\P4\RESTING_2.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,3,RESTING\P4\RESTING_3.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,4,RESTING\P4\RESTING_4.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,5,RESTING\P4\RESTING_5.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,6,RESTING\P4\RESTING_6.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,7,RESTING\P4\RESTING_7.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,8,RESTING\P4\RESTING_8.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,9,RESTING\P4\RESTING_9.csv
+ml_gesture_data_clean_valid,P4,P4,RESTING,10,RESTING\P4\RESTING_10.csv
+ml_gesture_data_clean_valid,P5,P5,RESTING,1,RESTING\P5\RESTING_1.csv
+ml_gesture_data_clean_valid,P5,P5,RESTING,2,RESTING\P5\RESTING_2.csv
+ml_gesture_data_clean_valid,P5,P5,RESTING,3,RESTING\P5\RESTING_3.csv
+ml_gesture_data_clean_valid,P5,P5,RESTING,4,RESTING\P5\RESTING_4.csv
+ml_gesture_data_clean_valid,P6,P6,RESTING,1,RESTING\P6\RESTING_1.csv
+ml_gesture_data_clean_valid,P6,P6,RESTING,2,RESTING\P6\RESTING_2.csv
+ml_gesture_data_clean_valid,P6,P6,RESTING,3,RESTING\P6\RESTING_3.csv
+ml_gesture_data_clean_valid,P6,P6,RESTING,4,RESTING\P6\RESTING_4.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,1,RESTING\P7\RESTING_1.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,2,RESTING\P7\RESTING_2.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,3,RESTING\P7\RESTING_3.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,4,RESTING\P7\RESTING_4.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,5,RESTING\P7\RESTING_5.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,6,RESTING\P7\RESTING_6.csv
+ml_gesture_data_clean_valid,P7,P7,RESTING,7,RESTING\P7\RESTING_7.csv
+ml_gesture_data_clean_valid,P8,P8,RESTING,1,RESTING\P8\RESTING_1.csv
+ml_gesture_data_clean_valid,P8,P8,RESTING,2,RESTING\P8\RESTING_2.csv
+ml_gesture_data_clean_valid,P8,P8,RESTING,3,RESTING\P8\RESTING_3.csv
+ml_gesture_data_clean_valid,P8,P8,RESTING,4,RESTING\P8\RESTING_4.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,1,RESTING\P9\RESTING_1.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,2,RESTING\P9\RESTING_2.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,3,RESTING\P9\RESTING_3.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,4,RESTING\P9\RESTING_4.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,5,RESTING\P9\RESTING_5.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,6,RESTING\P9\RESTING_6.csv
+ml_gesture_data_clean_valid,P9,P9,RESTING,7,RESTING\P9\RESTING_7.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,1,RIGHT_TICK\P1\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,2,RIGHT_TICK\P1\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,3,RIGHT_TICK\P1\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,4,RIGHT_TICK\P1\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,5,RIGHT_TICK\P1\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,6,RIGHT_TICK\P1\RIGHT_TICK_6.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,7,RIGHT_TICK\P1\RIGHT_TICK_7.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,8,RIGHT_TICK\P1\RIGHT_TICK_8.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,9,RIGHT_TICK\P1\RIGHT_TICK_9.csv
+ml_gesture_data_clean_valid,P1,P1,RIGHT_TICK,10,RIGHT_TICK\P1\RIGHT_TICK_10.csv
+ml_gesture_data_clean_valid,P10,P10,RIGHT_TICK,1,RIGHT_TICK\P10\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P10,P10,RIGHT_TICK,2,RIGHT_TICK\P10\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P10,P10,RIGHT_TICK,3,RIGHT_TICK\P10\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P10,P10,RIGHT_TICK,4,RIGHT_TICK\P10\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P11,P11,RIGHT_TICK,1,RIGHT_TICK\P11\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P11,P11,RIGHT_TICK,2,RIGHT_TICK\P11\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P11,P11,RIGHT_TICK,3,RIGHT_TICK\P11\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P11,P11,RIGHT_TICK,4,RIGHT_TICK\P11\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P12,P12,RIGHT_TICK,1,RIGHT_TICK\P12\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P12,P12,RIGHT_TICK,2,RIGHT_TICK\P12\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P13,P13,RIGHT_TICK,1,RIGHT_TICK\P13\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P13,P13,RIGHT_TICK,2,RIGHT_TICK\P13\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P13,P13,RIGHT_TICK,3,RIGHT_TICK\P13\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P13,P13,RIGHT_TICK,4,RIGHT_TICK\P13\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P14,P14,RIGHT_TICK,1,RIGHT_TICK\P14\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P14,P14,RIGHT_TICK,2,RIGHT_TICK\P14\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P14,P14,RIGHT_TICK,3,RIGHT_TICK\P14\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P14,P14,RIGHT_TICK,4,RIGHT_TICK\P14\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P14,P14,RIGHT_TICK,5,RIGHT_TICK\P14\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P15,P15,RIGHT_TICK,1,RIGHT_TICK\P15\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P15,P15,RIGHT_TICK,2,RIGHT_TICK\P15\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P15,P15,RIGHT_TICK,3,RIGHT_TICK\P15\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P15,P15,RIGHT_TICK,4,RIGHT_TICK\P15\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P16,P16,RIGHT_TICK,1,RIGHT_TICK\P16\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P16,P16,RIGHT_TICK,2,RIGHT_TICK\P16\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P16,P16,RIGHT_TICK,3,RIGHT_TICK\P16\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,1,RIGHT_TICK\P2\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,2,RIGHT_TICK\P2\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,3,RIGHT_TICK\P2\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,4,RIGHT_TICK\P2\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,5,RIGHT_TICK\P2\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,6,RIGHT_TICK\P2\RIGHT_TICK_6.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,7,RIGHT_TICK\P2\RIGHT_TICK_7.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,8,RIGHT_TICK\P2\RIGHT_TICK_8.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,9,RIGHT_TICK\P2\RIGHT_TICK_9.csv
+ml_gesture_data_clean_valid,P2,P2,RIGHT_TICK,10,RIGHT_TICK\P2\RIGHT_TICK_10.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,1,RIGHT_TICK\P3\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,2,RIGHT_TICK\P3\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,3,RIGHT_TICK\P3\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,4,RIGHT_TICK\P3\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,5,RIGHT_TICK\P3\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,6,RIGHT_TICK\P3\RIGHT_TICK_6.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,7,RIGHT_TICK\P3\RIGHT_TICK_7.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,8,RIGHT_TICK\P3\RIGHT_TICK_8.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,9,RIGHT_TICK\P3\RIGHT_TICK_9.csv
+ml_gesture_data_clean_valid,P3,P3,RIGHT_TICK,10,RIGHT_TICK\P3\RIGHT_TICK_10.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,1,RIGHT_TICK\P4\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,2,RIGHT_TICK\P4\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,3,RIGHT_TICK\P4\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,4,RIGHT_TICK\P4\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,5,RIGHT_TICK\P4\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,6,RIGHT_TICK\P4\RIGHT_TICK_6.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,7,RIGHT_TICK\P4\RIGHT_TICK_7.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,8,RIGHT_TICK\P4\RIGHT_TICK_8.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,9,RIGHT_TICK\P4\RIGHT_TICK_9.csv
+ml_gesture_data_clean_valid,P4,P4,RIGHT_TICK,10,RIGHT_TICK\P4\RIGHT_TICK_10.csv
+ml_gesture_data_clean_valid,P5,P5,RIGHT_TICK,1,RIGHT_TICK\P5\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P5,P5,RIGHT_TICK,2,RIGHT_TICK\P5\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P5,P5,RIGHT_TICK,3,RIGHT_TICK\P5\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P5,P5,RIGHT_TICK,4,RIGHT_TICK\P5\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P6,P6,RIGHT_TICK,1,RIGHT_TICK\P6\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P6,P6,RIGHT_TICK,2,RIGHT_TICK\P6\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P6,P6,RIGHT_TICK,3,RIGHT_TICK\P6\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P6,P6,RIGHT_TICK,4,RIGHT_TICK\P6\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P7,P7,RIGHT_TICK,1,RIGHT_TICK\P7\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P7,P7,RIGHT_TICK,2,RIGHT_TICK\P7\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P7,P7,RIGHT_TICK,3,RIGHT_TICK\P7\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P7,P7,RIGHT_TICK,4,RIGHT_TICK\P7\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P7,P7,RIGHT_TICK,5,RIGHT_TICK\P7\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P7,P7,RIGHT_TICK,6,RIGHT_TICK\P7\RIGHT_TICK_6.csv
+ml_gesture_data_clean_valid,P8,P8,RIGHT_TICK,1,RIGHT_TICK\P8\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P8,P8,RIGHT_TICK,2,RIGHT_TICK\P8\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P8,P8,RIGHT_TICK,3,RIGHT_TICK\P8\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P8,P8,RIGHT_TICK,4,RIGHT_TICK\P8\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P9,P9,RIGHT_TICK,1,RIGHT_TICK\P9\RIGHT_TICK_1.csv
+ml_gesture_data_clean_valid,P9,P9,RIGHT_TICK,2,RIGHT_TICK\P9\RIGHT_TICK_2.csv
+ml_gesture_data_clean_valid,P9,P9,RIGHT_TICK,3,RIGHT_TICK\P9\RIGHT_TICK_3.csv
+ml_gesture_data_clean_valid,P9,P9,RIGHT_TICK,4,RIGHT_TICK\P9\RIGHT_TICK_4.csv
+ml_gesture_data_clean_valid,P9,P9,RIGHT_TICK,5,RIGHT_TICK\P9\RIGHT_TICK_5.csv
+ml_gesture_data_clean_valid,P9,P9,RIGHT_TICK,6,RIGHT_TICK\P9\RIGHT_TICK_6.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,1,YAW_LEFT\P1\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,2,YAW_LEFT\P1\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,3,YAW_LEFT\P1\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,4,YAW_LEFT\P1\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,5,YAW_LEFT\P1\YAW_LEFT_5.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,6,YAW_LEFT\P1\YAW_LEFT_6.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,7,YAW_LEFT\P1\YAW_LEFT_7.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_LEFT,8,YAW_LEFT\P1\YAW_LEFT_8.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_LEFT,1,YAW_LEFT\P10\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_LEFT,2,YAW_LEFT\P10\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_LEFT,3,YAW_LEFT\P10\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_LEFT,4,YAW_LEFT\P10\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_LEFT,1,YAW_LEFT\P11\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_LEFT,2,YAW_LEFT\P11\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_LEFT,3,YAW_LEFT\P11\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_LEFT,4,YAW_LEFT\P11\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P12,P12,YAW_LEFT,1,YAW_LEFT\P12\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P12,P12,YAW_LEFT,2,YAW_LEFT\P12\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P13,P13,YAW_LEFT,1,YAW_LEFT\P13\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P13,P13,YAW_LEFT,2,YAW_LEFT\P13\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_LEFT,1,YAW_LEFT\P14\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_LEFT,2,YAW_LEFT\P14\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_LEFT,3,YAW_LEFT\P14\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_LEFT,4,YAW_LEFT\P14\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_LEFT,5,YAW_LEFT\P14\YAW_LEFT_5.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_LEFT,6,YAW_LEFT\P14\YAW_LEFT_6.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_LEFT,1,YAW_LEFT\P15\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_LEFT,2,YAW_LEFT\P15\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_LEFT,3,YAW_LEFT\P15\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_LEFT,4,YAW_LEFT\P15\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_LEFT,1,YAW_LEFT\P16\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_LEFT,2,YAW_LEFT\P16\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_LEFT,3,YAW_LEFT\P16\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_LEFT,4,YAW_LEFT\P16\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_LEFT,1,YAW_LEFT\P2\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_LEFT,2,YAW_LEFT\P2\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_LEFT,3,YAW_LEFT\P2\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_LEFT,4,YAW_LEFT\P2\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_LEFT,5,YAW_LEFT\P2\YAW_LEFT_5.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,1,YAW_LEFT\P3\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,2,YAW_LEFT\P3\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,3,YAW_LEFT\P3\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,4,YAW_LEFT\P3\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,5,YAW_LEFT\P3\YAW_LEFT_5.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,6,YAW_LEFT\P3\YAW_LEFT_6.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_LEFT,7,YAW_LEFT\P3\YAW_LEFT_7.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,1,YAW_LEFT\P4\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,2,YAW_LEFT\P4\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,3,YAW_LEFT\P4\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,4,YAW_LEFT\P4\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,5,YAW_LEFT\P4\YAW_LEFT_5.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,6,YAW_LEFT\P4\YAW_LEFT_6.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,7,YAW_LEFT\P4\YAW_LEFT_7.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,8,YAW_LEFT\P4\YAW_LEFT_8.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_LEFT,9,YAW_LEFT\P4\YAW_LEFT_9.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_LEFT,1,YAW_LEFT\P5\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_LEFT,2,YAW_LEFT\P5\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_LEFT,3,YAW_LEFT\P5\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_LEFT,4,YAW_LEFT\P5\YAW_LEFT_4.csv
+ml_gesture_data_clean_valid,P6,P6,YAW_LEFT,1,YAW_LEFT\P6\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P7,P7,YAW_LEFT,1,YAW_LEFT\P7\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P8,P8,YAW_LEFT,1,YAW_LEFT\P8\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P8,P8,YAW_LEFT,2,YAW_LEFT\P8\YAW_LEFT_2.csv
+ml_gesture_data_clean_valid,P8,P8,YAW_LEFT,3,YAW_LEFT\P8\YAW_LEFT_3.csv
+ml_gesture_data_clean_valid,P9,P9,YAW_LEFT,1,YAW_LEFT\P9\YAW_LEFT_1.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,1,YAW_RIGHT\P1\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,2,YAW_RIGHT\P1\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,3,YAW_RIGHT\P1\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,4,YAW_RIGHT\P1\YAW_RIGHT_4.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,5,YAW_RIGHT\P1\YAW_RIGHT_5.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,6,YAW_RIGHT\P1\YAW_RIGHT_6.csv
+ml_gesture_data_clean_valid,P1,P1,YAW_RIGHT,7,YAW_RIGHT\P1\YAW_RIGHT_7.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_RIGHT,1,YAW_RIGHT\P10\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_RIGHT,2,YAW_RIGHT\P10\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_RIGHT,3,YAW_RIGHT\P10\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P10,P10,YAW_RIGHT,4,YAW_RIGHT\P10\YAW_RIGHT_4.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_RIGHT,1,YAW_RIGHT\P11\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_RIGHT,2,YAW_RIGHT\P11\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P11,P11,YAW_RIGHT,3,YAW_RIGHT\P11\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P12,P12,YAW_RIGHT,1,YAW_RIGHT\P12\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P12,P12,YAW_RIGHT,2,YAW_RIGHT\P12\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P13,P13,YAW_RIGHT,1,YAW_RIGHT\P13\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P13,P13,YAW_RIGHT,2,YAW_RIGHT\P13\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_RIGHT,1,YAW_RIGHT\P14\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_RIGHT,2,YAW_RIGHT\P14\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_RIGHT,3,YAW_RIGHT\P14\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_RIGHT,4,YAW_RIGHT\P14\YAW_RIGHT_4.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_RIGHT,5,YAW_RIGHT\P14\YAW_RIGHT_5.csv
+ml_gesture_data_clean_valid,P14,P14,YAW_RIGHT,6,YAW_RIGHT\P14\YAW_RIGHT_6.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_RIGHT,1,YAW_RIGHT\P15\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_RIGHT,2,YAW_RIGHT\P15\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P15,P15,YAW_RIGHT,3,YAW_RIGHT\P15\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_RIGHT,1,YAW_RIGHT\P16\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_RIGHT,2,YAW_RIGHT\P16\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P16,P16,YAW_RIGHT,3,YAW_RIGHT\P16\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,1,YAW_RIGHT\P2\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,2,YAW_RIGHT\P2\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,3,YAW_RIGHT\P2\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,4,YAW_RIGHT\P2\YAW_RIGHT_4.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,5,YAW_RIGHT\P2\YAW_RIGHT_5.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,6,YAW_RIGHT\P2\YAW_RIGHT_6.csv
+ml_gesture_data_clean_valid,P2,P2,YAW_RIGHT,7,YAW_RIGHT\P2\YAW_RIGHT_7.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_RIGHT,1,YAW_RIGHT\P3\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_RIGHT,2,YAW_RIGHT\P3\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P3,P3,YAW_RIGHT,3,YAW_RIGHT\P3\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_RIGHT,1,YAW_RIGHT\P4\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_RIGHT,2,YAW_RIGHT\P4\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_RIGHT,3,YAW_RIGHT\P4\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_RIGHT,4,YAW_RIGHT\P4\YAW_RIGHT_4.csv
+ml_gesture_data_clean_valid,P4,P4,YAW_RIGHT,5,YAW_RIGHT\P4\YAW_RIGHT_5.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_RIGHT,1,YAW_RIGHT\P5\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_RIGHT,2,YAW_RIGHT\P5\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P5,P5,YAW_RIGHT,3,YAW_RIGHT\P5\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P6,P6,YAW_RIGHT,1,YAW_RIGHT\P6\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P6,P6,YAW_RIGHT,2,YAW_RIGHT\P6\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P7,P7,YAW_RIGHT,1,YAW_RIGHT\P7\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P7,P7,YAW_RIGHT,2,YAW_RIGHT\P7\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P7,P7,YAW_RIGHT,3,YAW_RIGHT\P7\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P8,P8,YAW_RIGHT,1,YAW_RIGHT\P8\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P8,P8,YAW_RIGHT,2,YAW_RIGHT\P8\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P9,P9,YAW_RIGHT,1,YAW_RIGHT\P9\YAW_RIGHT_1.csv
+ml_gesture_data_clean_valid,P9,P9,YAW_RIGHT,2,YAW_RIGHT\P9\YAW_RIGHT_2.csv
+ml_gesture_data_clean_valid,P9,P9,YAW_RIGHT,3,YAW_RIGHT\P9\YAW_RIGHT_3.csv
+ml_gesture_data_clean_valid,P1,P1,Z,1,Z\P1\Z_1.csv
+ml_gesture_data_clean_valid,P1,P1,Z,2,Z\P1\Z_2.csv
+ml_gesture_data_clean_valid,P1,P1,Z,3,Z\P1\Z_3.csv
+ml_gesture_data_clean_valid,P1,P1,Z,4,Z\P1\Z_4.csv
+ml_gesture_data_clean_valid,P1,P1,Z,5,Z\P1\Z_5.csv
+ml_gesture_data_clean_valid,P1,P1,Z,6,Z\P1\Z_6.csv
+ml_gesture_data_clean_valid,P1,P1,Z,7,Z\P1\Z_7.csv
+ml_gesture_data_clean_valid,P1,P1,Z,8,Z\P1\Z_8.csv
+ml_gesture_data_clean_valid,P1,P1,Z,9,Z\P1\Z_9.csv
+ml_gesture_data_clean_valid,P1,P1,Z,10,Z\P1\Z_10.csv
+ml_gesture_data_clean_valid,P10,P10,Z,1,Z\P10\Z_1.csv
+ml_gesture_data_clean_valid,P10,P10,Z,2,Z\P10\Z_2.csv
+ml_gesture_data_clean_valid,P10,P10,Z,3,Z\P10\Z_3.csv
+ml_gesture_data_clean_valid,P10,P10,Z,4,Z\P10\Z_4.csv
+ml_gesture_data_clean_valid,P11,P11,Z,1,Z\P11\Z_1.csv
+ml_gesture_data_clean_valid,P11,P11,Z,2,Z\P11\Z_2.csv
+ml_gesture_data_clean_valid,P11,P11,Z,3,Z\P11\Z_3.csv
+ml_gesture_data_clean_valid,P11,P11,Z,4,Z\P11\Z_4.csv
+ml_gesture_data_clean_valid,P12,P12,Z,1,Z\P12\Z_1.csv
+ml_gesture_data_clean_valid,P12,P12,Z,2,Z\P12\Z_2.csv
+ml_gesture_data_clean_valid,P13,P13,Z,1,Z\P13\Z_1.csv
+ml_gesture_data_clean_valid,P13,P13,Z,2,Z\P13\Z_2.csv
+ml_gesture_data_clean_valid,P13,P13,Z,3,Z\P13\Z_3.csv
+ml_gesture_data_clean_valid,P13,P13,Z,4,Z\P13\Z_4.csv
+ml_gesture_data_clean_valid,P14,P14,Z,1,Z\P14\Z_1.csv
+ml_gesture_data_clean_valid,P14,P14,Z,2,Z\P14\Z_2.csv
+ml_gesture_data_clean_valid,P14,P14,Z,3,Z\P14\Z_3.csv
+ml_gesture_data_clean_valid,P14,P14,Z,4,Z\P14\Z_4.csv
+ml_gesture_data_clean_valid,P14,P14,Z,5,Z\P14\Z_5.csv
+ml_gesture_data_clean_valid,P14,P14,Z,6,Z\P14\Z_6.csv
+ml_gesture_data_clean_valid,P15,P15,Z,1,Z\P15\Z_1.csv
+ml_gesture_data_clean_valid,P15,P15,Z,2,Z\P15\Z_2.csv
+ml_gesture_data_clean_valid,P15,P15,Z,3,Z\P15\Z_3.csv
+ml_gesture_data_clean_valid,P15,P15,Z,4,Z\P15\Z_4.csv
+ml_gesture_data_clean_valid,P16,P16,Z,1,Z\P16\Z_1.csv
+ml_gesture_data_clean_valid,P2,P2,Z,1,Z\P2\Z_1.csv
+ml_gesture_data_clean_valid,P2,P2,Z,2,Z\P2\Z_2.csv
+ml_gesture_data_clean_valid,P2,P2,Z,3,Z\P2\Z_3.csv
+ml_gesture_data_clean_valid,P2,P2,Z,4,Z\P2\Z_4.csv
+ml_gesture_data_clean_valid,P2,P2,Z,5,Z\P2\Z_5.csv
+ml_gesture_data_clean_valid,P2,P2,Z,6,Z\P2\Z_6.csv
+ml_gesture_data_clean_valid,P2,P2,Z,7,Z\P2\Z_7.csv
+ml_gesture_data_clean_valid,P2,P2,Z,8,Z\P2\Z_8.csv
+ml_gesture_data_clean_valid,P2,P2,Z,9,Z\P2\Z_9.csv
+ml_gesture_data_clean_valid,P2,P2,Z,10,Z\P2\Z_10.csv
+ml_gesture_data_clean_valid,P3,P3,Z,1,Z\P3\Z_1.csv
+ml_gesture_data_clean_valid,P3,P3,Z,2,Z\P3\Z_2.csv
+ml_gesture_data_clean_valid,P3,P3,Z,3,Z\P3\Z_3.csv
+ml_gesture_data_clean_valid,P3,P3,Z,4,Z\P3\Z_4.csv
+ml_gesture_data_clean_valid,P3,P3,Z,5,Z\P3\Z_5.csv
+ml_gesture_data_clean_valid,P3,P3,Z,6,Z\P3\Z_6.csv
+ml_gesture_data_clean_valid,P3,P3,Z,7,Z\P3\Z_7.csv
+ml_gesture_data_clean_valid,P3,P3,Z,8,Z\P3\Z_8.csv
+ml_gesture_data_clean_valid,P3,P3,Z,9,Z\P3\Z_9.csv
+ml_gesture_data_clean_valid,P3,P3,Z,10,Z\P3\Z_10.csv
+ml_gesture_data_clean_valid,P4,P4,Z,1,Z\P4\Z_1.csv
+ml_gesture_data_clean_valid,P4,P4,Z,2,Z\P4\Z_2.csv
+ml_gesture_data_clean_valid,P4,P4,Z,3,Z\P4\Z_3.csv
+ml_gesture_data_clean_valid,P4,P4,Z,4,Z\P4\Z_4.csv
+ml_gesture_data_clean_valid,P4,P4,Z,5,Z\P4\Z_5.csv
+ml_gesture_data_clean_valid,P4,P4,Z,6,Z\P4\Z_6.csv
+ml_gesture_data_clean_valid,P4,P4,Z,7,Z\P4\Z_7.csv
+ml_gesture_data_clean_valid,P4,P4,Z,8,Z\P4\Z_8.csv
+ml_gesture_data_clean_valid,P4,P4,Z,9,Z\P4\Z_9.csv
+ml_gesture_data_clean_valid,P4,P4,Z,10,Z\P4\Z_10.csv
+ml_gesture_data_clean_valid,P5,P5,Z,1,Z\P5\Z_1.csv
+ml_gesture_data_clean_valid,P5,P5,Z,2,Z\P5\Z_2.csv
+ml_gesture_data_clean_valid,P5,P5,Z,3,Z\P5\Z_3.csv
+ml_gesture_data_clean_valid,P5,P5,Z,4,Z\P5\Z_4.csv
+ml_gesture_data_clean_valid,P6,P6,Z,1,Z\P6\Z_1.csv
+ml_gesture_data_clean_valid,P6,P6,Z,2,Z\P6\Z_2.csv
+ml_gesture_data_clean_valid,P7,P7,Z,1,Z\P7\Z_1.csv
+ml_gesture_data_clean_valid,P7,P7,Z,2,Z\P7\Z_2.csv
+ml_gesture_data_clean_valid,P7,P7,Z,3,Z\P7\Z_3.csv
+ml_gesture_data_clean_valid,P7,P7,Z,4,Z\P7\Z_4.csv
+ml_gesture_data_clean_valid,P7,P7,Z,5,Z\P7\Z_5.csv
+ml_gesture_data_clean_valid,P7,P7,Z,6,Z\P7\Z_6.csv
+ml_gesture_data_clean_valid,P8,P8,Z,1,Z\P8\Z_1.csv
+ml_gesture_data_clean_valid,P8,P8,Z,2,Z\P8\Z_2.csv
+ml_gesture_data_clean_valid,P8,P8,Z,3,Z\P8\Z_3.csv
+ml_gesture_data_clean_valid,P8,P8,Z,4,Z\P8\Z_4.csv
+ml_gesture_data_clean_valid,P9,P9,Z,1,Z\P9\Z_1.csv
+ml_gesture_data_clean_valid,P9,P9,Z,2,Z\P9\Z_2.csv
+ml_gesture_data_clean_valid,P9,P9,Z,3,Z\P9\Z_3.csv
+ml_gesture_data_clean_valid,P9,P9,Z,4,Z\P9\Z_4.csv
+ml_gesture_data_2,P1,P17,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P17\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P1,P17,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P17\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P1,P17,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P17\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P1,P17,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P17\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P2,P18,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P18\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P2,P18,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P18\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P2,P18,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P18\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P2,P18,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P18\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,7,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,8,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,9,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_2,P3,P19,ANTI_CLOCKWISE_CIRCLE,10,ANTI_CLOCKWISE_CIRCLE\P19\ANTI_CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_2,P4,P20,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P20\ANTI_CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P4,P20,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P20\ANTI_CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P4,P20,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P20\ANTI_CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P4,P20,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P20\ANTI_CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P1,P17,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P17\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P1,P17,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P17\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P1,P17,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P17\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P1,P17,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P17\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P2,P18,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P18\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P2,P18,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P18\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P2,P18,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P18\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P2,P18,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P18\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_5.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,6,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_6.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,7,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_7.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,8,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_8.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,9,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_9.csv
+ml_gesture_data_2,P3,P19,CLOCKWISE_CIRCLE,10,CLOCKWISE_CIRCLE\P19\CLOCKWISE_CIRCLE_10.csv
+ml_gesture_data_2,P4,P20,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P20\CLOCKWISE_CIRCLE_1.csv
+ml_gesture_data_2,P4,P20,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P20\CLOCKWISE_CIRCLE_2.csv
+ml_gesture_data_2,P4,P20,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P20\CLOCKWISE_CIRCLE_3.csv
+ml_gesture_data_2,P4,P20,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P20\CLOCKWISE_CIRCLE_4.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,1,PITCH_DOWN\P17\PITCH_DOWN_1.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,2,PITCH_DOWN\P17\PITCH_DOWN_2.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,3,PITCH_DOWN\P17\PITCH_DOWN_3.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,4,PITCH_DOWN\P17\PITCH_DOWN_4.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,5,PITCH_DOWN\P17\PITCH_DOWN_5.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,6,PITCH_DOWN\P17\PITCH_DOWN_6.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,7,PITCH_DOWN\P17\PITCH_DOWN_7.csv
+ml_gesture_data_2,P1,P17,PITCH_DOWN,8,PITCH_DOWN\P17\PITCH_DOWN_8.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,1,PITCH_DOWN\P18\PITCH_DOWN_1.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,2,PITCH_DOWN\P18\PITCH_DOWN_2.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,3,PITCH_DOWN\P18\PITCH_DOWN_3.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,4,PITCH_DOWN\P18\PITCH_DOWN_4.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,5,PITCH_DOWN\P18\PITCH_DOWN_5.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,6,PITCH_DOWN\P18\PITCH_DOWN_6.csv
+ml_gesture_data_2,P2,P18,PITCH_DOWN,7,PITCH_DOWN\P18\PITCH_DOWN_7.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,1,PITCH_DOWN\P19\PITCH_DOWN_1.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,2,PITCH_DOWN\P19\PITCH_DOWN_2.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,3,PITCH_DOWN\P19\PITCH_DOWN_3.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,4,PITCH_DOWN\P19\PITCH_DOWN_4.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,5,PITCH_DOWN\P19\PITCH_DOWN_5.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,6,PITCH_DOWN\P19\PITCH_DOWN_6.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,7,PITCH_DOWN\P19\PITCH_DOWN_7.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,8,PITCH_DOWN\P19\PITCH_DOWN_8.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,9,PITCH_DOWN\P19\PITCH_DOWN_9.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,10,PITCH_DOWN\P19\PITCH_DOWN_10.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,11,PITCH_DOWN\P19\PITCH_DOWN_11.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,12,PITCH_DOWN\P19\PITCH_DOWN_12.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,13,PITCH_DOWN\P19\PITCH_DOWN_13.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,14,PITCH_DOWN\P19\PITCH_DOWN_14.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,15,PITCH_DOWN\P19\PITCH_DOWN_15.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,16,PITCH_DOWN\P19\PITCH_DOWN_16.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,17,PITCH_DOWN\P19\PITCH_DOWN_17.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,18,PITCH_DOWN\P19\PITCH_DOWN_18.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,19,PITCH_DOWN\P19\PITCH_DOWN_19.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,20,PITCH_DOWN\P19\PITCH_DOWN_20.csv
+ml_gesture_data_2,P3,P19,PITCH_DOWN,21,PITCH_DOWN\P19\PITCH_DOWN_21.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,1,PITCH_DOWN\P20\PITCH_DOWN_1.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,2,PITCH_DOWN\P20\PITCH_DOWN_2.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,3,PITCH_DOWN\P20\PITCH_DOWN_3.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,4,PITCH_DOWN\P20\PITCH_DOWN_4.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,5,PITCH_DOWN\P20\PITCH_DOWN_5.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,6,PITCH_DOWN\P20\PITCH_DOWN_6.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,7,PITCH_DOWN\P20\PITCH_DOWN_7.csv
+ml_gesture_data_2,P4,P20,PITCH_DOWN,8,PITCH_DOWN\P20\PITCH_DOWN_8.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,1,PITCH_UP\P17\PITCH_UP_1.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,2,PITCH_UP\P17\PITCH_UP_2.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,3,PITCH_UP\P17\PITCH_UP_3.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,4,PITCH_UP\P17\PITCH_UP_4.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,5,PITCH_UP\P17\PITCH_UP_5.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,6,PITCH_UP\P17\PITCH_UP_6.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,7,PITCH_UP\P17\PITCH_UP_7.csv
+ml_gesture_data_2,P1,P17,PITCH_UP,8,PITCH_UP\P17\PITCH_UP_8.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,1,PITCH_UP\P18\PITCH_UP_1.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,2,PITCH_UP\P18\PITCH_UP_2.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,3,PITCH_UP\P18\PITCH_UP_3.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,4,PITCH_UP\P18\PITCH_UP_4.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,5,PITCH_UP\P18\PITCH_UP_5.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,6,PITCH_UP\P18\PITCH_UP_6.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,7,PITCH_UP\P18\PITCH_UP_7.csv
+ml_gesture_data_2,P2,P18,PITCH_UP,8,PITCH_UP\P18\PITCH_UP_8.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,1,PITCH_UP\P19\PITCH_UP_1.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,2,PITCH_UP\P19\PITCH_UP_2.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,3,PITCH_UP\P19\PITCH_UP_3.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,4,PITCH_UP\P19\PITCH_UP_4.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,5,PITCH_UP\P19\PITCH_UP_5.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,6,PITCH_UP\P19\PITCH_UP_6.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,7,PITCH_UP\P19\PITCH_UP_7.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,8,PITCH_UP\P19\PITCH_UP_8.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,9,PITCH_UP\P19\PITCH_UP_9.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,10,PITCH_UP\P19\PITCH_UP_10.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,11,PITCH_UP\P19\PITCH_UP_11.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,12,PITCH_UP\P19\PITCH_UP_12.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,13,PITCH_UP\P19\PITCH_UP_13.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,14,PITCH_UP\P19\PITCH_UP_14.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,15,PITCH_UP\P19\PITCH_UP_15.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,16,PITCH_UP\P19\PITCH_UP_16.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,17,PITCH_UP\P19\PITCH_UP_17.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,18,PITCH_UP\P19\PITCH_UP_18.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,19,PITCH_UP\P19\PITCH_UP_19.csv
+ml_gesture_data_2,P3,P19,PITCH_UP,20,PITCH_UP\P19\PITCH_UP_20.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,1,PITCH_UP\P20\PITCH_UP_1.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,2,PITCH_UP\P20\PITCH_UP_2.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,3,PITCH_UP\P20\PITCH_UP_3.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,4,PITCH_UP\P20\PITCH_UP_4.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,5,PITCH_UP\P20\PITCH_UP_5.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,6,PITCH_UP\P20\PITCH_UP_6.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,7,PITCH_UP\P20\PITCH_UP_7.csv
+ml_gesture_data_2,P4,P20,PITCH_UP,8,PITCH_UP\P20\PITCH_UP_8.csv
+ml_gesture_data_2,P1,P17,RESTING,1,RESTING\P17\RESTING_1.csv
+ml_gesture_data_2,P1,P17,RESTING,2,RESTING\P17\RESTING_2.csv
+ml_gesture_data_2,P1,P17,RESTING,3,RESTING\P17\RESTING_3.csv
+ml_gesture_data_2,P1,P17,RESTING,4,RESTING\P17\RESTING_4.csv
+ml_gesture_data_2,P2,P18,RESTING,1,RESTING\P18\RESTING_1.csv
+ml_gesture_data_2,P2,P18,RESTING,2,RESTING\P18\RESTING_2.csv
+ml_gesture_data_2,P2,P18,RESTING,3,RESTING\P18\RESTING_3.csv
+ml_gesture_data_2,P2,P18,RESTING,4,RESTING\P18\RESTING_4.csv
+ml_gesture_data_2,P3,P19,RESTING,1,RESTING\P19\RESTING_1.csv
+ml_gesture_data_2,P3,P19,RESTING,2,RESTING\P19\RESTING_2.csv
+ml_gesture_data_2,P3,P19,RESTING,3,RESTING\P19\RESTING_3.csv
+ml_gesture_data_2,P3,P19,RESTING,4,RESTING\P19\RESTING_4.csv
+ml_gesture_data_2,P3,P19,RESTING,5,RESTING\P19\RESTING_5.csv
+ml_gesture_data_2,P3,P19,RESTING,6,RESTING\P19\RESTING_6.csv
+ml_gesture_data_2,P3,P19,RESTING,7,RESTING\P19\RESTING_7.csv
+ml_gesture_data_2,P3,P19,RESTING,8,RESTING\P19\RESTING_8.csv
+ml_gesture_data_2,P3,P19,RESTING,9,RESTING\P19\RESTING_9.csv
+ml_gesture_data_2,P4,P20,RESTING,1,RESTING\P20\RESTING_1.csv
+ml_gesture_data_2,P4,P20,RESTING,2,RESTING\P20\RESTING_2.csv
+ml_gesture_data_2,P4,P20,RESTING,3,RESTING\P20\RESTING_3.csv
+ml_gesture_data_2,P4,P20,RESTING,4,RESTING\P20\RESTING_4.csv
+ml_gesture_data_2,P1,P17,RIGHT_TICK,1,RIGHT_TICK\P17\RIGHT_TICK_1.csv
+ml_gesture_data_2,P1,P17,RIGHT_TICK,2,RIGHT_TICK\P17\RIGHT_TICK_2.csv
+ml_gesture_data_2,P1,P17,RIGHT_TICK,3,RIGHT_TICK\P17\RIGHT_TICK_3.csv
+ml_gesture_data_2,P1,P17,RIGHT_TICK,4,RIGHT_TICK\P17\RIGHT_TICK_4.csv
+ml_gesture_data_2,P2,P18,RIGHT_TICK,1,RIGHT_TICK\P18\RIGHT_TICK_1.csv
+ml_gesture_data_2,P2,P18,RIGHT_TICK,2,RIGHT_TICK\P18\RIGHT_TICK_2.csv
+ml_gesture_data_2,P2,P18,RIGHT_TICK,3,RIGHT_TICK\P18\RIGHT_TICK_3.csv
+ml_gesture_data_2,P2,P18,RIGHT_TICK,4,RIGHT_TICK\P18\RIGHT_TICK_4.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,1,RIGHT_TICK\P19\RIGHT_TICK_1.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,2,RIGHT_TICK\P19\RIGHT_TICK_2.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,3,RIGHT_TICK\P19\RIGHT_TICK_3.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,4,RIGHT_TICK\P19\RIGHT_TICK_4.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,5,RIGHT_TICK\P19\RIGHT_TICK_5.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,6,RIGHT_TICK\P19\RIGHT_TICK_6.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,7,RIGHT_TICK\P19\RIGHT_TICK_7.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,8,RIGHT_TICK\P19\RIGHT_TICK_8.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,9,RIGHT_TICK\P19\RIGHT_TICK_9.csv
+ml_gesture_data_2,P3,P19,RIGHT_TICK,10,RIGHT_TICK\P19\RIGHT_TICK_10.csv
+ml_gesture_data_2,P4,P20,RIGHT_TICK,1,RIGHT_TICK\P20\RIGHT_TICK_1.csv
+ml_gesture_data_2,P4,P20,RIGHT_TICK,2,RIGHT_TICK\P20\RIGHT_TICK_2.csv
+ml_gesture_data_2,P4,P20,RIGHT_TICK,3,RIGHT_TICK\P20\RIGHT_TICK_3.csv
+ml_gesture_data_2,P4,P20,RIGHT_TICK,4,RIGHT_TICK\P20\RIGHT_TICK_4.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,1,YAW_LEFT\P17\YAW_LEFT_1.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,2,YAW_LEFT\P17\YAW_LEFT_2.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,3,YAW_LEFT\P17\YAW_LEFT_3.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,4,YAW_LEFT\P17\YAW_LEFT_4.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,5,YAW_LEFT\P17\YAW_LEFT_5.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,6,YAW_LEFT\P17\YAW_LEFT_6.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,7,YAW_LEFT\P17\YAW_LEFT_7.csv
+ml_gesture_data_2,P1,P17,YAW_LEFT,8,YAW_LEFT\P17\YAW_LEFT_8.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,1,YAW_LEFT\P18\YAW_LEFT_1.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,2,YAW_LEFT\P18\YAW_LEFT_2.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,3,YAW_LEFT\P18\YAW_LEFT_3.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,4,YAW_LEFT\P18\YAW_LEFT_4.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,5,YAW_LEFT\P18\YAW_LEFT_5.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,6,YAW_LEFT\P18\YAW_LEFT_6.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,7,YAW_LEFT\P18\YAW_LEFT_7.csv
+ml_gesture_data_2,P2,P18,YAW_LEFT,8,YAW_LEFT\P18\YAW_LEFT_8.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,1,YAW_LEFT\P19\YAW_LEFT_1.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,2,YAW_LEFT\P19\YAW_LEFT_2.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,3,YAW_LEFT\P19\YAW_LEFT_3.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,4,YAW_LEFT\P19\YAW_LEFT_4.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,5,YAW_LEFT\P19\YAW_LEFT_5.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,6,YAW_LEFT\P19\YAW_LEFT_6.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,7,YAW_LEFT\P19\YAW_LEFT_7.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,8,YAW_LEFT\P19\YAW_LEFT_8.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,9,YAW_LEFT\P19\YAW_LEFT_9.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,10,YAW_LEFT\P19\YAW_LEFT_10.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,11,YAW_LEFT\P19\YAW_LEFT_11.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,12,YAW_LEFT\P19\YAW_LEFT_12.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,13,YAW_LEFT\P19\YAW_LEFT_13.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,14,YAW_LEFT\P19\YAW_LEFT_14.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,15,YAW_LEFT\P19\YAW_LEFT_15.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,16,YAW_LEFT\P19\YAW_LEFT_16.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,17,YAW_LEFT\P19\YAW_LEFT_17.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,18,YAW_LEFT\P19\YAW_LEFT_18.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,19,YAW_LEFT\P19\YAW_LEFT_19.csv
+ml_gesture_data_2,P3,P19,YAW_LEFT,20,YAW_LEFT\P19\YAW_LEFT_20.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,1,YAW_LEFT\P20\YAW_LEFT_1.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,2,YAW_LEFT\P20\YAW_LEFT_2.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,3,YAW_LEFT\P20\YAW_LEFT_3.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,4,YAW_LEFT\P20\YAW_LEFT_4.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,5,YAW_LEFT\P20\YAW_LEFT_5.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,6,YAW_LEFT\P20\YAW_LEFT_6.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,7,YAW_LEFT\P20\YAW_LEFT_7.csv
+ml_gesture_data_2,P4,P20,YAW_LEFT,8,YAW_LEFT\P20\YAW_LEFT_8.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,1,YAW_RIGHT\P17\YAW_RIGHT_1.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,2,YAW_RIGHT\P17\YAW_RIGHT_2.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,3,YAW_RIGHT\P17\YAW_RIGHT_3.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,4,YAW_RIGHT\P17\YAW_RIGHT_4.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,5,YAW_RIGHT\P17\YAW_RIGHT_5.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,6,YAW_RIGHT\P17\YAW_RIGHT_6.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,7,YAW_RIGHT\P17\YAW_RIGHT_7.csv
+ml_gesture_data_2,P1,P17,YAW_RIGHT,8,YAW_RIGHT\P17\YAW_RIGHT_8.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,1,YAW_RIGHT\P18\YAW_RIGHT_1.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,2,YAW_RIGHT\P18\YAW_RIGHT_2.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,3,YAW_RIGHT\P18\YAW_RIGHT_3.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,4,YAW_RIGHT\P18\YAW_RIGHT_4.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,5,YAW_RIGHT\P18\YAW_RIGHT_5.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,6,YAW_RIGHT\P18\YAW_RIGHT_6.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,7,YAW_RIGHT\P18\YAW_RIGHT_7.csv
+ml_gesture_data_2,P2,P18,YAW_RIGHT,8,YAW_RIGHT\P18\YAW_RIGHT_8.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,1,YAW_RIGHT\P19\YAW_RIGHT_1.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,2,YAW_RIGHT\P19\YAW_RIGHT_2.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,3,YAW_RIGHT\P19\YAW_RIGHT_3.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,4,YAW_RIGHT\P19\YAW_RIGHT_4.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,5,YAW_RIGHT\P19\YAW_RIGHT_5.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,6,YAW_RIGHT\P19\YAW_RIGHT_6.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,7,YAW_RIGHT\P19\YAW_RIGHT_7.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,8,YAW_RIGHT\P19\YAW_RIGHT_8.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,9,YAW_RIGHT\P19\YAW_RIGHT_9.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,10,YAW_RIGHT\P19\YAW_RIGHT_10.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,11,YAW_RIGHT\P19\YAW_RIGHT_11.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,12,YAW_RIGHT\P19\YAW_RIGHT_12.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,13,YAW_RIGHT\P19\YAW_RIGHT_13.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,14,YAW_RIGHT\P19\YAW_RIGHT_14.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,15,YAW_RIGHT\P19\YAW_RIGHT_15.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,16,YAW_RIGHT\P19\YAW_RIGHT_16.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,17,YAW_RIGHT\P19\YAW_RIGHT_17.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,18,YAW_RIGHT\P19\YAW_RIGHT_18.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,19,YAW_RIGHT\P19\YAW_RIGHT_19.csv
+ml_gesture_data_2,P3,P19,YAW_RIGHT,20,YAW_RIGHT\P19\YAW_RIGHT_20.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,1,YAW_RIGHT\P20\YAW_RIGHT_1.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,2,YAW_RIGHT\P20\YAW_RIGHT_2.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,3,YAW_RIGHT\P20\YAW_RIGHT_3.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,4,YAW_RIGHT\P20\YAW_RIGHT_4.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,5,YAW_RIGHT\P20\YAW_RIGHT_5.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,6,YAW_RIGHT\P20\YAW_RIGHT_6.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,7,YAW_RIGHT\P20\YAW_RIGHT_7.csv
+ml_gesture_data_2,P4,P20,YAW_RIGHT,8,YAW_RIGHT\P20\YAW_RIGHT_8.csv
+ml_gesture_data_2,P1,P17,Z,1,Z\P17\Z_1.csv
+ml_gesture_data_2,P1,P17,Z,2,Z\P17\Z_2.csv
+ml_gesture_data_2,P1,P17,Z,3,Z\P17\Z_3.csv
+ml_gesture_data_2,P1,P17,Z,4,Z\P17\Z_4.csv
+ml_gesture_data_2,P2,P18,Z,1,Z\P18\Z_1.csv
+ml_gesture_data_2,P2,P18,Z,2,Z\P18\Z_2.csv
+ml_gesture_data_2,P2,P18,Z,3,Z\P18\Z_3.csv
+ml_gesture_data_2,P2,P18,Z,4,Z\P18\Z_4.csv
+ml_gesture_data_2,P3,P19,Z,1,Z\P19\Z_1.csv
+ml_gesture_data_2,P3,P19,Z,2,Z\P19\Z_2.csv
+ml_gesture_data_2,P3,P19,Z,3,Z\P19\Z_3.csv
+ml_gesture_data_2,P3,P19,Z,4,Z\P19\Z_4.csv
+ml_gesture_data_2,P3,P19,Z,5,Z\P19\Z_5.csv
+ml_gesture_data_2,P3,P19,Z,6,Z\P19\Z_6.csv
+ml_gesture_data_2,P3,P19,Z,7,Z\P19\Z_7.csv
+ml_gesture_data_2,P3,P19,Z,8,Z\P19\Z_8.csv
+ml_gesture_data_2,P3,P19,Z,9,Z\P19\Z_9.csv
+ml_gesture_data_2,P3,P19,Z,10,Z\P19\Z_10.csv
+ml_gesture_data_2,P4,P20,Z,1,Z\P20\Z_1.csv
+ml_gesture_data_2,P4,P20,Z,2,Z\P20\Z_2.csv
+ml_gesture_data_2,P4,P20,Z,3,Z\P20\Z_3.csv
+ml_gesture_data_2,P4,P20,Z,4,Z\P20\Z_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P21\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P21\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P21\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P21\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P21\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P21\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P21\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P21\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P21\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P21\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_DOWN,1,PITCH_DOWN\P21\PITCH_DOWN_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_DOWN,2,PITCH_DOWN\P21\PITCH_DOWN_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_DOWN,3,PITCH_DOWN\P21\PITCH_DOWN_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_DOWN,4,PITCH_DOWN\P21\PITCH_DOWN_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_DOWN,5,PITCH_DOWN\P21\PITCH_DOWN_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,1,PITCH_UP\P21\PITCH_UP_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,2,PITCH_UP\P21\PITCH_UP_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,3,PITCH_UP\P21\PITCH_UP_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,4,PITCH_UP\P21\PITCH_UP_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,5,PITCH_UP\P21\PITCH_UP_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,6,PITCH_UP\P21\PITCH_UP_6.csv
+New_folder_clean_valid,Aripra Biswas,P21,PITCH_UP,7,PITCH_UP\P21\PITCH_UP_7.csv
+New_folder_clean_valid,Aripra Biswas,P21,RESTING,1,RESTING\P21\RESTING_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,RESTING,2,RESTING\P21\RESTING_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,RESTING,3,RESTING\P21\RESTING_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,RESTING,4,RESTING\P21\RESTING_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,RESTING,5,RESTING\P21\RESTING_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,RIGHT_TICK,1,RIGHT_TICK\P21\RIGHT_TICK_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,RIGHT_TICK,2,RIGHT_TICK\P21\RIGHT_TICK_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,RIGHT_TICK,3,RIGHT_TICK\P21\RIGHT_TICK_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_LEFT,1,YAW_LEFT\P21\YAW_LEFT_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_LEFT,2,YAW_LEFT\P21\YAW_LEFT_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_LEFT,3,YAW_LEFT\P21\YAW_LEFT_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_LEFT,4,YAW_LEFT\P21\YAW_LEFT_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_LEFT,5,YAW_LEFT\P21\YAW_LEFT_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_RIGHT,1,YAW_RIGHT\P21\YAW_RIGHT_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_RIGHT,2,YAW_RIGHT\P21\YAW_RIGHT_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_RIGHT,3,YAW_RIGHT\P21\YAW_RIGHT_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_RIGHT,4,YAW_RIGHT\P21\YAW_RIGHT_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,YAW_RIGHT,5,YAW_RIGHT\P21\YAW_RIGHT_5.csv
+New_folder_clean_valid,Aripra Biswas,P21,Z,1,Z\P21\Z_1.csv
+New_folder_clean_valid,Aripra Biswas,P21,Z,2,Z\P21\Z_2.csv
+New_folder_clean_valid,Aripra Biswas,P21,Z,3,Z\P21\Z_3.csv
+New_folder_clean_valid,Aripra Biswas,P21,Z,4,Z\P21\Z_4.csv
+New_folder_clean_valid,Aripra Biswas,P21,Z,5,Z\P21\Z_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P22\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P22\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P22\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P22\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P22\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,ANTI_CLOCKWISE_CIRCLE,6,ANTI_CLOCKWISE_CIRCLE\P22\ANTI_CLOCKWISE_CIRCLE_6.csv
+New_folder_clean_valid,Bibekananda Mal,P22,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P22\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P22\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P22\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P22\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P22\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,1,PITCH_DOWN\P22\PITCH_DOWN_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,2,PITCH_DOWN\P22\PITCH_DOWN_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,3,PITCH_DOWN\P22\PITCH_DOWN_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,4,PITCH_DOWN\P22\PITCH_DOWN_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,5,PITCH_DOWN\P22\PITCH_DOWN_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,6,PITCH_DOWN\P22\PITCH_DOWN_6.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_DOWN,7,PITCH_DOWN\P22\PITCH_DOWN_7.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_UP,1,PITCH_UP\P22\PITCH_UP_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_UP,2,PITCH_UP\P22\PITCH_UP_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_UP,3,PITCH_UP\P22\PITCH_UP_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_UP,4,PITCH_UP\P22\PITCH_UP_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_UP,5,PITCH_UP\P22\PITCH_UP_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,PITCH_UP,6,PITCH_UP\P22\PITCH_UP_6.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RESTING,1,RESTING\P22\RESTING_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RESTING,2,RESTING\P22\RESTING_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RESTING,3,RESTING\P22\RESTING_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RESTING,4,RESTING\P22\RESTING_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RESTING,5,RESTING\P22\RESTING_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RIGHT_TICK,1,RIGHT_TICK\P22\RIGHT_TICK_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RIGHT_TICK,2,RIGHT_TICK\P22\RIGHT_TICK_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RIGHT_TICK,3,RIGHT_TICK\P22\RIGHT_TICK_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RIGHT_TICK,4,RIGHT_TICK\P22\RIGHT_TICK_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,RIGHT_TICK,5,RIGHT_TICK\P22\RIGHT_TICK_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_LEFT,1,YAW_LEFT\P22\YAW_LEFT_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_LEFT,2,YAW_LEFT\P22\YAW_LEFT_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_LEFT,3,YAW_LEFT\P22\YAW_LEFT_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_LEFT,4,YAW_LEFT\P22\YAW_LEFT_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_LEFT,5,YAW_LEFT\P22\YAW_LEFT_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_LEFT,6,YAW_LEFT\P22\YAW_LEFT_6.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_RIGHT,1,YAW_RIGHT\P22\YAW_RIGHT_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_RIGHT,2,YAW_RIGHT\P22\YAW_RIGHT_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_RIGHT,3,YAW_RIGHT\P22\YAW_RIGHT_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,YAW_RIGHT,4,YAW_RIGHT\P22\YAW_RIGHT_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,Z,1,Z\P22\Z_1.csv
+New_folder_clean_valid,Bibekananda Mal,P22,Z,2,Z\P22\Z_2.csv
+New_folder_clean_valid,Bibekananda Mal,P22,Z,3,Z\P22\Z_3.csv
+New_folder_clean_valid,Bibekananda Mal,P22,Z,4,Z\P22\Z_4.csv
+New_folder_clean_valid,Bibekananda Mal,P22,Z,5,Z\P22\Z_5.csv
+New_folder_clean_valid,Bibekananda Mal,P22,Z,6,Z\P22\Z_6.csv
+New_folder_clean_valid,Brahamanand Jha,P23,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P23\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P23\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P23\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P23\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P23\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P23\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P23\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P23\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P23\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P23\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_DOWN,1,PITCH_DOWN\P23\PITCH_DOWN_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_DOWN,2,PITCH_DOWN\P23\PITCH_DOWN_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_DOWN,3,PITCH_DOWN\P23\PITCH_DOWN_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_DOWN,4,PITCH_DOWN\P23\PITCH_DOWN_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_DOWN,5,PITCH_DOWN\P23\PITCH_DOWN_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_DOWN,6,PITCH_DOWN\P23\PITCH_DOWN_6.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,1,PITCH_UP\P23\PITCH_UP_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,2,PITCH_UP\P23\PITCH_UP_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,3,PITCH_UP\P23\PITCH_UP_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,4,PITCH_UP\P23\PITCH_UP_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,5,PITCH_UP\P23\PITCH_UP_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,6,PITCH_UP\P23\PITCH_UP_6.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,7,PITCH_UP\P23\PITCH_UP_7.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,8,PITCH_UP\P23\PITCH_UP_8.csv
+New_folder_clean_valid,Brahamanand Jha,P23,PITCH_UP,9,PITCH_UP\P23\PITCH_UP_9.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RESTING,1,RESTING\P23\RESTING_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RESTING,2,RESTING\P23\RESTING_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RESTING,3,RESTING\P23\RESTING_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RESTING,4,RESTING\P23\RESTING_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RESTING,5,RESTING\P23\RESTING_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RIGHT_TICK,1,RIGHT_TICK\P23\RIGHT_TICK_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RIGHT_TICK,2,RIGHT_TICK\P23\RIGHT_TICK_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RIGHT_TICK,3,RIGHT_TICK\P23\RIGHT_TICK_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RIGHT_TICK,4,RIGHT_TICK\P23\RIGHT_TICK_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,RIGHT_TICK,5,RIGHT_TICK\P23\RIGHT_TICK_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_LEFT,1,YAW_LEFT\P23\YAW_LEFT_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_LEFT,2,YAW_LEFT\P23\YAW_LEFT_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_LEFT,3,YAW_LEFT\P23\YAW_LEFT_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_LEFT,4,YAW_LEFT\P23\YAW_LEFT_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_LEFT,5,YAW_LEFT\P23\YAW_LEFT_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_LEFT,6,YAW_LEFT\P23\YAW_LEFT_6.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,1,YAW_RIGHT\P23\YAW_RIGHT_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,2,YAW_RIGHT\P23\YAW_RIGHT_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,3,YAW_RIGHT\P23\YAW_RIGHT_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,4,YAW_RIGHT\P23\YAW_RIGHT_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,5,YAW_RIGHT\P23\YAW_RIGHT_5.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,6,YAW_RIGHT\P23\YAW_RIGHT_6.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,7,YAW_RIGHT\P23\YAW_RIGHT_7.csv
+New_folder_clean_valid,Brahamanand Jha,P23,YAW_RIGHT,8,YAW_RIGHT\P23\YAW_RIGHT_8.csv
+New_folder_clean_valid,Brahamanand Jha,P23,Z,1,Z\P23\Z_1.csv
+New_folder_clean_valid,Brahamanand Jha,P23,Z,2,Z\P23\Z_2.csv
+New_folder_clean_valid,Brahamanand Jha,P23,Z,3,Z\P23\Z_3.csv
+New_folder_clean_valid,Brahamanand Jha,P23,Z,4,Z\P23\Z_4.csv
+New_folder_clean_valid,Brahamanand Jha,P23,Z,5,Z\P23\Z_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P24\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P24\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P24\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P24\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P24\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P24\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P24\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P24\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P24\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P24\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_DOWN,1,PITCH_DOWN\P24\PITCH_DOWN_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_DOWN,2,PITCH_DOWN\P24\PITCH_DOWN_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_DOWN,3,PITCH_DOWN\P24\PITCH_DOWN_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_DOWN,4,PITCH_DOWN\P24\PITCH_DOWN_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_DOWN,5,PITCH_DOWN\P24\PITCH_DOWN_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_DOWN,6,PITCH_DOWN\P24\PITCH_DOWN_6.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_UP,1,PITCH_UP\P24\PITCH_UP_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_UP,2,PITCH_UP\P24\PITCH_UP_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_UP,3,PITCH_UP\P24\PITCH_UP_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_UP,4,PITCH_UP\P24\PITCH_UP_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_UP,5,PITCH_UP\P24\PITCH_UP_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,PITCH_UP,6,PITCH_UP\P24\PITCH_UP_6.csv
+New_folder_clean_valid,Bristi Mondal,P24,RESTING,1,RESTING\P24\RESTING_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,RESTING,2,RESTING\P24\RESTING_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,RESTING,3,RESTING\P24\RESTING_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,RESTING,4,RESTING\P24\RESTING_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,RESTING,5,RESTING\P24\RESTING_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,RIGHT_TICK,1,RIGHT_TICK\P24\RIGHT_TICK_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,RIGHT_TICK,2,RIGHT_TICK\P24\RIGHT_TICK_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,RIGHT_TICK,3,RIGHT_TICK\P24\RIGHT_TICK_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,RIGHT_TICK,4,RIGHT_TICK\P24\RIGHT_TICK_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,RIGHT_TICK,5,RIGHT_TICK\P24\RIGHT_TICK_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,1,YAW_LEFT\P24\YAW_LEFT_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,2,YAW_LEFT\P24\YAW_LEFT_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,3,YAW_LEFT\P24\YAW_LEFT_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,4,YAW_LEFT\P24\YAW_LEFT_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,5,YAW_LEFT\P24\YAW_LEFT_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,6,YAW_LEFT\P24\YAW_LEFT_6.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,7,YAW_LEFT\P24\YAW_LEFT_7.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_LEFT,8,YAW_LEFT\P24\YAW_LEFT_8.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,1,YAW_RIGHT\P24\YAW_RIGHT_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,2,YAW_RIGHT\P24\YAW_RIGHT_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,3,YAW_RIGHT\P24\YAW_RIGHT_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,4,YAW_RIGHT\P24\YAW_RIGHT_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,5,YAW_RIGHT\P24\YAW_RIGHT_5.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,6,YAW_RIGHT\P24\YAW_RIGHT_6.csv
+New_folder_clean_valid,Bristi Mondal,P24,YAW_RIGHT,7,YAW_RIGHT\P24\YAW_RIGHT_7.csv
+New_folder_clean_valid,Bristi Mondal,P24,Z,1,Z\P24\Z_1.csv
+New_folder_clean_valid,Bristi Mondal,P24,Z,2,Z\P24\Z_2.csv
+New_folder_clean_valid,Bristi Mondal,P24,Z,3,Z\P24\Z_3.csv
+New_folder_clean_valid,Bristi Mondal,P24,Z,4,Z\P24\Z_4.csv
+New_folder_clean_valid,Bristi Mondal,P24,Z,5,Z\P24\Z_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P25\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P25\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P25\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P25\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P25\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P25\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P25\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P25\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P25\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P25\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_DOWN,1,PITCH_DOWN\P25\PITCH_DOWN_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_DOWN,2,PITCH_DOWN\P25\PITCH_DOWN_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_DOWN,3,PITCH_DOWN\P25\PITCH_DOWN_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_DOWN,4,PITCH_DOWN\P25\PITCH_DOWN_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_DOWN,5,PITCH_DOWN\P25\PITCH_DOWN_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_DOWN,6,PITCH_DOWN\P25\PITCH_DOWN_6.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_UP,1,PITCH_UP\P25\PITCH_UP_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_UP,2,PITCH_UP\P25\PITCH_UP_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_UP,3,PITCH_UP\P25\PITCH_UP_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,PITCH_UP,4,PITCH_UP\P25\PITCH_UP_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RESTING,1,RESTING\P25\RESTING_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RESTING,2,RESTING\P25\RESTING_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RESTING,3,RESTING\P25\RESTING_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RESTING,4,RESTING\P25\RESTING_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RESTING,5,RESTING\P25\RESTING_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RIGHT_TICK,1,RIGHT_TICK\P25\RIGHT_TICK_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RIGHT_TICK,2,RIGHT_TICK\P25\RIGHT_TICK_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RIGHT_TICK,3,RIGHT_TICK\P25\RIGHT_TICK_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RIGHT_TICK,4,RIGHT_TICK\P25\RIGHT_TICK_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,RIGHT_TICK,5,RIGHT_TICK\P25\RIGHT_TICK_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,1,YAW_LEFT\P25\YAW_LEFT_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,2,YAW_LEFT\P25\YAW_LEFT_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,3,YAW_LEFT\P25\YAW_LEFT_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,4,YAW_LEFT\P25\YAW_LEFT_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,5,YAW_LEFT\P25\YAW_LEFT_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,6,YAW_LEFT\P25\YAW_LEFT_6.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_LEFT,7,YAW_LEFT\P25\YAW_LEFT_7.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_RIGHT,1,YAW_RIGHT\P25\YAW_RIGHT_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_RIGHT,2,YAW_RIGHT\P25\YAW_RIGHT_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_RIGHT,3,YAW_RIGHT\P25\YAW_RIGHT_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_RIGHT,4,YAW_RIGHT\P25\YAW_RIGHT_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_RIGHT,5,YAW_RIGHT\P25\YAW_RIGHT_5.csv
+New_folder_clean_valid,Debajoyati Bera,P25,YAW_RIGHT,6,YAW_RIGHT\P25\YAW_RIGHT_6.csv
+New_folder_clean_valid,Debajoyati Bera,P25,Z,1,Z\P25\Z_1.csv
+New_folder_clean_valid,Debajoyati Bera,P25,Z,2,Z\P25\Z_2.csv
+New_folder_clean_valid,Debajoyati Bera,P25,Z,3,Z\P25\Z_3.csv
+New_folder_clean_valid,Debajoyati Bera,P25,Z,4,Z\P25\Z_4.csv
+New_folder_clean_valid,Debajoyati Bera,P25,Z,5,Z\P25\Z_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P26\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P26\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P26\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P26\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P26\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P26\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P26\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P26\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P26\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P26\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,1,PITCH_DOWN\P26\PITCH_DOWN_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,2,PITCH_DOWN\P26\PITCH_DOWN_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,3,PITCH_DOWN\P26\PITCH_DOWN_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,4,PITCH_DOWN\P26\PITCH_DOWN_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,5,PITCH_DOWN\P26\PITCH_DOWN_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,6,PITCH_DOWN\P26\PITCH_DOWN_6.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,7,PITCH_DOWN\P26\PITCH_DOWN_7.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,8,PITCH_DOWN\P26\PITCH_DOWN_8.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,9,PITCH_DOWN\P26\PITCH_DOWN_9.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,10,PITCH_DOWN\P26\PITCH_DOWN_10.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_DOWN,11,PITCH_DOWN\P26\PITCH_DOWN_11.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,1,PITCH_UP\P26\PITCH_UP_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,2,PITCH_UP\P26\PITCH_UP_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,3,PITCH_UP\P26\PITCH_UP_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,4,PITCH_UP\P26\PITCH_UP_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,5,PITCH_UP\P26\PITCH_UP_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,6,PITCH_UP\P26\PITCH_UP_6.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,PITCH_UP,7,PITCH_UP\P26\PITCH_UP_7.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RESTING,1,RESTING\P26\RESTING_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RESTING,2,RESTING\P26\RESTING_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RESTING,3,RESTING\P26\RESTING_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RESTING,4,RESTING\P26\RESTING_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RESTING,5,RESTING\P26\RESTING_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RIGHT_TICK,1,RIGHT_TICK\P26\RIGHT_TICK_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,RIGHT_TICK,2,RIGHT_TICK\P26\RIGHT_TICK_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,1,YAW_LEFT\P26\YAW_LEFT_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,2,YAW_LEFT\P26\YAW_LEFT_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,3,YAW_LEFT\P26\YAW_LEFT_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,4,YAW_LEFT\P26\YAW_LEFT_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,5,YAW_LEFT\P26\YAW_LEFT_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,6,YAW_LEFT\P26\YAW_LEFT_6.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_LEFT,7,YAW_LEFT\P26\YAW_LEFT_7.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_RIGHT,1,YAW_RIGHT\P26\YAW_RIGHT_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_RIGHT,2,YAW_RIGHT\P26\YAW_RIGHT_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_RIGHT,3,YAW_RIGHT\P26\YAW_RIGHT_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_RIGHT,4,YAW_RIGHT\P26\YAW_RIGHT_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,YAW_RIGHT,5,YAW_RIGHT\P26\YAW_RIGHT_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,Z,1,Z\P26\Z_1.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,Z,2,Z\P26\Z_2.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,Z,3,Z\P26\Z_3.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,Z,4,Z\P26\Z_4.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,Z,5,Z\P26\Z_5.csv
+New_folder_clean_valid,Rahul Paul Choudhury,P26,Z,6,Z\P26\Z_6.csv
+New_folder_clean_valid,Saswati Ghosh,P27,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P27\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P27\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P27\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Saswati Ghosh,P27,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P27\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Saswati Ghosh,P27,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P27\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Saswati Ghosh,P27,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P27\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P27\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P27\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Saswati Ghosh,P27,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P27\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Saswati Ghosh,P27,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P27\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,1,PITCH_DOWN\P27\PITCH_DOWN_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,2,PITCH_DOWN\P27\PITCH_DOWN_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,3,PITCH_DOWN\P27\PITCH_DOWN_3.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,4,PITCH_DOWN\P27\PITCH_DOWN_4.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,5,PITCH_DOWN\P27\PITCH_DOWN_5.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,6,PITCH_DOWN\P27\PITCH_DOWN_6.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,7,PITCH_DOWN\P27\PITCH_DOWN_7.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_DOWN,8,PITCH_DOWN\P27\PITCH_DOWN_8.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_UP,1,PITCH_UP\P27\PITCH_UP_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_UP,2,PITCH_UP\P27\PITCH_UP_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_UP,3,PITCH_UP\P27\PITCH_UP_3.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_UP,4,PITCH_UP\P27\PITCH_UP_4.csv
+New_folder_clean_valid,Saswati Ghosh,P27,PITCH_UP,5,PITCH_UP\P27\PITCH_UP_5.csv
+New_folder_clean_valid,Saswati Ghosh,P27,RESTING,1,RESTING\P27\RESTING_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,RESTING,2,RESTING\P27\RESTING_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,RIGHT_TICK,1,RIGHT_TICK\P27\RIGHT_TICK_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,RIGHT_TICK,2,RIGHT_TICK\P27\RIGHT_TICK_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_LEFT,1,YAW_LEFT\P27\YAW_LEFT_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_LEFT,2,YAW_LEFT\P27\YAW_LEFT_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_LEFT,3,YAW_LEFT\P27\YAW_LEFT_3.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_LEFT,4,YAW_LEFT\P27\YAW_LEFT_4.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_RIGHT,1,YAW_RIGHT\P27\YAW_RIGHT_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_RIGHT,2,YAW_RIGHT\P27\YAW_RIGHT_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_RIGHT,3,YAW_RIGHT\P27\YAW_RIGHT_3.csv
+New_folder_clean_valid,Saswati Ghosh,P27,YAW_RIGHT,4,YAW_RIGHT\P27\YAW_RIGHT_4.csv
+New_folder_clean_valid,Saswati Ghosh,P27,Z,1,Z\P27\Z_1.csv
+New_folder_clean_valid,Saswati Ghosh,P27,Z,2,Z\P27\Z_2.csv
+New_folder_clean_valid,Saswati Ghosh,P27,Z,3,Z\P27\Z_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P28\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P28\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P28\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P28\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P28\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P28\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P28\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P28\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P28\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P28\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_DOWN,1,PITCH_DOWN\P28\PITCH_DOWN_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_DOWN,2,PITCH_DOWN\P28\PITCH_DOWN_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_DOWN,3,PITCH_DOWN\P28\PITCH_DOWN_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_DOWN,4,PITCH_DOWN\P28\PITCH_DOWN_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_DOWN,5,PITCH_DOWN\P28\PITCH_DOWN_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_DOWN,6,PITCH_DOWN\P28\PITCH_DOWN_6.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,1,PITCH_UP\P28\PITCH_UP_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,2,PITCH_UP\P28\PITCH_UP_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,3,PITCH_UP\P28\PITCH_UP_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,4,PITCH_UP\P28\PITCH_UP_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,5,PITCH_UP\P28\PITCH_UP_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,6,PITCH_UP\P28\PITCH_UP_6.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,PITCH_UP,7,PITCH_UP\P28\PITCH_UP_7.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RESTING,1,RESTING\P28\RESTING_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RESTING,2,RESTING\P28\RESTING_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RESTING,3,RESTING\P28\RESTING_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RESTING,4,RESTING\P28\RESTING_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RESTING,5,RESTING\P28\RESTING_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RIGHT_TICK,1,RIGHT_TICK\P28\RIGHT_TICK_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RIGHT_TICK,2,RIGHT_TICK\P28\RIGHT_TICK_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RIGHT_TICK,3,RIGHT_TICK\P28\RIGHT_TICK_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RIGHT_TICK,4,RIGHT_TICK\P28\RIGHT_TICK_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,RIGHT_TICK,5,RIGHT_TICK\P28\RIGHT_TICK_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,1,YAW_LEFT\P28\YAW_LEFT_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,2,YAW_LEFT\P28\YAW_LEFT_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,3,YAW_LEFT\P28\YAW_LEFT_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,4,YAW_LEFT\P28\YAW_LEFT_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,5,YAW_LEFT\P28\YAW_LEFT_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,6,YAW_LEFT\P28\YAW_LEFT_6.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,7,YAW_LEFT\P28\YAW_LEFT_7.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,8,YAW_LEFT\P28\YAW_LEFT_8.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_LEFT,9,YAW_LEFT\P28\YAW_LEFT_9.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,1,YAW_RIGHT\P28\YAW_RIGHT_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,2,YAW_RIGHT\P28\YAW_RIGHT_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,3,YAW_RIGHT\P28\YAW_RIGHT_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,4,YAW_RIGHT\P28\YAW_RIGHT_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,5,YAW_RIGHT\P28\YAW_RIGHT_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,6,YAW_RIGHT\P28\YAW_RIGHT_6.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,7,YAW_RIGHT\P28\YAW_RIGHT_7.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,8,YAW_RIGHT\P28\YAW_RIGHT_8.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,YAW_RIGHT,9,YAW_RIGHT\P28\YAW_RIGHT_9.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,Z,1,Z\P28\Z_1.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,Z,2,Z\P28\Z_2.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,Z,3,Z\P28\Z_3.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,Z,4,Z\P28\Z_4.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,Z,5,Z\P28\Z_5.csv
+New_folder_clean_valid,Sayan Kumar Nayak,P28,Z,6,Z\P28\Z_6.csv
+New_folder_clean_valid,Somnath Das,P29,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P29\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Somnath Das,P29,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P29\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Somnath Das,P29,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P29\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Somnath Das,P29,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P29\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Somnath Das,P29,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P29\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Somnath Das,P29,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P29\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Somnath Das,P29,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P29\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Somnath Das,P29,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P29\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Somnath Das,P29,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P29\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Somnath Das,P29,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P29\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,1,PITCH_DOWN\P29\PITCH_DOWN_1.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,2,PITCH_DOWN\P29\PITCH_DOWN_2.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,3,PITCH_DOWN\P29\PITCH_DOWN_3.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,4,PITCH_DOWN\P29\PITCH_DOWN_4.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,5,PITCH_DOWN\P29\PITCH_DOWN_5.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,6,PITCH_DOWN\P29\PITCH_DOWN_6.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_DOWN,7,PITCH_DOWN\P29\PITCH_DOWN_7.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_UP,1,PITCH_UP\P29\PITCH_UP_1.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_UP,2,PITCH_UP\P29\PITCH_UP_2.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_UP,3,PITCH_UP\P29\PITCH_UP_3.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_UP,4,PITCH_UP\P29\PITCH_UP_4.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_UP,5,PITCH_UP\P29\PITCH_UP_5.csv
+New_folder_clean_valid,Somnath Das,P29,PITCH_UP,6,PITCH_UP\P29\PITCH_UP_6.csv
+New_folder_clean_valid,Somnath Das,P29,RESTING,1,RESTING\P29\RESTING_1.csv
+New_folder_clean_valid,Somnath Das,P29,RESTING,2,RESTING\P29\RESTING_2.csv
+New_folder_clean_valid,Somnath Das,P29,RESTING,3,RESTING\P29\RESTING_3.csv
+New_folder_clean_valid,Somnath Das,P29,RESTING,4,RESTING\P29\RESTING_4.csv
+New_folder_clean_valid,Somnath Das,P29,RESTING,5,RESTING\P29\RESTING_5.csv
+New_folder_clean_valid,Somnath Das,P29,RIGHT_TICK,1,RIGHT_TICK\P29\RIGHT_TICK_1.csv
+New_folder_clean_valid,Somnath Das,P29,RIGHT_TICK,2,RIGHT_TICK\P29\RIGHT_TICK_2.csv
+New_folder_clean_valid,Somnath Das,P29,RIGHT_TICK,3,RIGHT_TICK\P29\RIGHT_TICK_3.csv
+New_folder_clean_valid,Somnath Das,P29,RIGHT_TICK,4,RIGHT_TICK\P29\RIGHT_TICK_4.csv
+New_folder_clean_valid,Somnath Das,P29,RIGHT_TICK,5,RIGHT_TICK\P29\RIGHT_TICK_5.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_LEFT,1,YAW_LEFT\P29\YAW_LEFT_1.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_LEFT,2,YAW_LEFT\P29\YAW_LEFT_2.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_LEFT,3,YAW_LEFT\P29\YAW_LEFT_3.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_LEFT,4,YAW_LEFT\P29\YAW_LEFT_4.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,1,YAW_RIGHT\P29\YAW_RIGHT_1.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,2,YAW_RIGHT\P29\YAW_RIGHT_2.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,3,YAW_RIGHT\P29\YAW_RIGHT_3.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,4,YAW_RIGHT\P29\YAW_RIGHT_4.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,5,YAW_RIGHT\P29\YAW_RIGHT_5.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,6,YAW_RIGHT\P29\YAW_RIGHT_6.csv
+New_folder_clean_valid,Somnath Das,P29,YAW_RIGHT,7,YAW_RIGHT\P29\YAW_RIGHT_7.csv
+New_folder_clean_valid,Somnath Das,P29,Z,1,Z\P29\Z_1.csv
+New_folder_clean_valid,Somnath Das,P29,Z,2,Z\P29\Z_2.csv
+New_folder_clean_valid,Somnath Das,P29,Z,3,Z\P29\Z_3.csv
+New_folder_clean_valid,Somnath Das,P29,Z,4,Z\P29\Z_4.csv
+New_folder_clean_valid,Somnath Das,P29,Z,5,Z\P29\Z_5.csv
+New_folder_clean_valid,Souvik Adak,P30,ANTI_CLOCKWISE_CIRCLE,1,ANTI_CLOCKWISE_CIRCLE\P30\ANTI_CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Souvik Adak,P30,ANTI_CLOCKWISE_CIRCLE,2,ANTI_CLOCKWISE_CIRCLE\P30\ANTI_CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Souvik Adak,P30,ANTI_CLOCKWISE_CIRCLE,3,ANTI_CLOCKWISE_CIRCLE\P30\ANTI_CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Souvik Adak,P30,ANTI_CLOCKWISE_CIRCLE,4,ANTI_CLOCKWISE_CIRCLE\P30\ANTI_CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Souvik Adak,P30,ANTI_CLOCKWISE_CIRCLE,5,ANTI_CLOCKWISE_CIRCLE\P30\ANTI_CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Souvik Adak,P30,CLOCKWISE_CIRCLE,1,CLOCKWISE_CIRCLE\P30\CLOCKWISE_CIRCLE_1.csv
+New_folder_clean_valid,Souvik Adak,P30,CLOCKWISE_CIRCLE,2,CLOCKWISE_CIRCLE\P30\CLOCKWISE_CIRCLE_2.csv
+New_folder_clean_valid,Souvik Adak,P30,CLOCKWISE_CIRCLE,3,CLOCKWISE_CIRCLE\P30\CLOCKWISE_CIRCLE_3.csv
+New_folder_clean_valid,Souvik Adak,P30,CLOCKWISE_CIRCLE,4,CLOCKWISE_CIRCLE\P30\CLOCKWISE_CIRCLE_4.csv
+New_folder_clean_valid,Souvik Adak,P30,CLOCKWISE_CIRCLE,5,CLOCKWISE_CIRCLE\P30\CLOCKWISE_CIRCLE_5.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_DOWN,1,PITCH_DOWN\P30\PITCH_DOWN_1.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_DOWN,2,PITCH_DOWN\P30\PITCH_DOWN_2.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_DOWN,3,PITCH_DOWN\P30\PITCH_DOWN_3.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_DOWN,4,PITCH_DOWN\P30\PITCH_DOWN_4.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_DOWN,5,PITCH_DOWN\P30\PITCH_DOWN_5.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_UP,1,PITCH_UP\P30\PITCH_UP_1.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_UP,2,PITCH_UP\P30\PITCH_UP_2.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_UP,3,PITCH_UP\P30\PITCH_UP_3.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_UP,4,PITCH_UP\P30\PITCH_UP_4.csv
+New_folder_clean_valid,Souvik Adak,P30,PITCH_UP,5,PITCH_UP\P30\PITCH_UP_5.csv
+New_folder_clean_valid,Souvik Adak,P30,RESTING,1,RESTING\P30\RESTING_1.csv
+New_folder_clean_valid,Souvik Adak,P30,RESTING,2,RESTING\P30\RESTING_2.csv
+New_folder_clean_valid,Souvik Adak,P30,RESTING,3,RESTING\P30\RESTING_3.csv
+New_folder_clean_valid,Souvik Adak,P30,RESTING,4,RESTING\P30\RESTING_4.csv
+New_folder_clean_valid,Souvik Adak,P30,RESTING,5,RESTING\P30\RESTING_5.csv
+New_folder_clean_valid,Souvik Adak,P30,RIGHT_TICK,1,RIGHT_TICK\P30\RIGHT_TICK_1.csv
+New_folder_clean_valid,Souvik Adak,P30,RIGHT_TICK,2,RIGHT_TICK\P30\RIGHT_TICK_2.csv
+New_folder_clean_valid,Souvik Adak,P30,RIGHT_TICK,3,RIGHT_TICK\P30\RIGHT_TICK_3.csv
+New_folder_clean_valid,Souvik Adak,P30,RIGHT_TICK,4,RIGHT_TICK\P30\RIGHT_TICK_4.csv
+New_folder_clean_valid,Souvik Adak,P30,RIGHT_TICK,5,RIGHT_TICK\P30\RIGHT_TICK_5.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_LEFT,1,YAW_LEFT\P30\YAW_LEFT_1.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_LEFT,2,YAW_LEFT\P30\YAW_LEFT_2.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_LEFT,3,YAW_LEFT\P30\YAW_LEFT_3.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_LEFT,4,YAW_LEFT\P30\YAW_LEFT_4.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_RIGHT,1,YAW_RIGHT\P30\YAW_RIGHT_1.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_RIGHT,2,YAW_RIGHT\P30\YAW_RIGHT_2.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_RIGHT,3,YAW_RIGHT\P30\YAW_RIGHT_3.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_RIGHT,4,YAW_RIGHT\P30\YAW_RIGHT_4.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_RIGHT,5,YAW_RIGHT\P30\YAW_RIGHT_5.csv
+New_folder_clean_valid,Souvik Adak,P30,YAW_RIGHT,6,YAW_RIGHT\P30\YAW_RIGHT_6.csv
+New_folder_clean_valid,Souvik Adak,P30,Z,1,Z\P30\Z_1.csv
+New_folder_clean_valid,Souvik Adak,P30,Z,2,Z\P30\Z_2.csv
+New_folder_clean_valid,Souvik Adak,P30,Z,3,Z\P30\Z_3.csv
+New_folder_clean_valid,Souvik Adak,P30,Z,4,Z\P30\Z_4.csv
+New_folder_clean_valid,Souvik Adak,P30,Z,5,Z\P30\Z_5.csv

@@ -1,0 +1,726 @@
+{
+  "summary": [
+    {
+      "Shots (K)": 0,
+      "Model Configuration": "XGB_Only",
+      "Mean Accuracy (%)": 92.6,
+      "Std (%)": 9.49,
+      "Min (%)": 75.0,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 212
+    },
+    {
+      "Shots (K)": 0,
+      "Model Configuration": "Proto_Only",
+      "Mean Accuracy (%)": 13.73,
+      "Std (%)": 1.0,
+      "Min (%)": 12.5,
+      "Max (%)": 15.38,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 212
+    },
+    {
+      "Shots (K)": 0,
+      "Model Configuration": "Fixed_5050",
+      "Mean Accuracy (%)": 92.6,
+      "Std (%)": 9.49,
+      "Min (%)": 75.0,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 212
+    },
+    {
+      "Shots (K)": 0,
+      "Model Configuration": "Gated_Fusion",
+      "Mean Accuracy (%)": 92.6,
+      "Std (%)": 9.49,
+      "Min (%)": 75.0,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 212
+    },
+    {
+      "Shots (K)": 1,
+      "Model Configuration": "XGB_Only",
+      "Mean Accuracy (%)": 91.82,
+      "Std (%)": 9.68,
+      "Min (%)": 75.0,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 172
+    },
+    {
+      "Shots (K)": 1,
+      "Model Configuration": "Proto_Only",
+      "Mean Accuracy (%)": 79.69,
+      "Std (%)": 3.61,
+      "Min (%)": 73.91,
+      "Max (%)": 83.33,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 172
+    },
+    {
+      "Shots (K)": 1,
+      "Model Configuration": "Fixed_5050",
+      "Mean Accuracy (%)": 96.62,
+      "Std (%)": 4.68,
+      "Min (%)": 87.5,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 172
+    },
+    {
+      "Shots (K)": 1,
+      "Model Configuration": "Gated_Fusion",
+      "Mean Accuracy (%)": 97.29,
+      "Std (%)": 2.74,
+      "Min (%)": 93.75,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 172
+    },
+    {
+      "Shots (K)": 2,
+      "Model Configuration": "XGB_Only",
+      "Mean Accuracy (%)": 94.26,
+      "Std (%)": 9.74,
+      "Min (%)": 75.0,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 132
+    },
+    {
+      "Shots (K)": 2,
+      "Model Configuration": "Proto_Only",
+      "Mean Accuracy (%)": 76.46,
+      "Std (%)": 7.44,
+      "Min (%)": 66.67,
+      "Max (%)": 87.5,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 132
+    },
+    {
+      "Shots (K)": 2,
+      "Model Configuration": "Fixed_5050",
+      "Mean Accuracy (%)": 97.69,
+      "Std (%)": 3.01,
+      "Min (%)": 92.59,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 132
+    },
+    {
+      "Shots (K)": 2,
+      "Model Configuration": "Gated_Fusion",
+      "Mean Accuracy (%)": 96.68,
+      "Std (%)": 5.79,
+      "Min (%)": 85.19,
+      "Max (%)": 100.0,
+      "Subjects Evaluated": 5,
+      "Total Test Trials": 132
+    }
+  ],
+  "detailed_by_subject": [
+    {
+      "shot": 0,
+      "subject": "P1",
+      "model": "XGB_Only",
+      "num_test_trials": 72,
+      "correct_count": 72,
+      "accuracy": 1.0,
+      "ci_95_low": 0.9493488274035422,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 0,
+      "subject": "P1",
+      "model": "Proto_Only",
+      "num_test_trials": 72,
+      "correct_count": 10,
+      "accuracy": 0.1388888888888889,
+      "ci_95_low": 0.0772273077029898,
+      "ci_95_high": 0.23713187250556306
+    },
+    {
+      "shot": 0,
+      "subject": "P1",
+      "model": "Fixed_5050",
+      "num_test_trials": 72,
+      "correct_count": 72,
+      "accuracy": 1.0,
+      "ci_95_low": 0.9493488274035422,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 0,
+      "subject": "P1",
+      "model": "Gated_Fusion",
+      "num_test_trials": 72,
+      "correct_count": 72,
+      "accuracy": 1.0,
+      "ci_95_low": 0.9493488274035422,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 0,
+      "subject": "P10",
+      "model": "XGB_Only",
+      "num_test_trials": 31,
+      "correct_count": 28,
+      "accuracy": 0.9032258064516129,
+      "ci_95_low": 0.7510006155660716,
+      "ci_95_high": 0.9665353558368026
+    },
+    {
+      "shot": 0,
+      "subject": "P10",
+      "model": "Proto_Only",
+      "num_test_trials": 31,
+      "correct_count": 4,
+      "accuracy": 0.12903225806451613,
+      "ci_95_low": 0.0513428437462915,
+      "ci_95_high": 0.28852406256306423
+    },
+    {
+      "shot": 0,
+      "subject": "P10",
+      "model": "Fixed_5050",
+      "num_test_trials": 31,
+      "correct_count": 28,
+      "accuracy": 0.9032258064516129,
+      "ci_95_low": 0.7510006155660716,
+      "ci_95_high": 0.9665353558368026
+    },
+    {
+      "shot": 0,
+      "subject": "P10",
+      "model": "Gated_Fusion",
+      "num_test_trials": 31,
+      "correct_count": 28,
+      "accuracy": 0.9032258064516129,
+      "ci_95_low": 0.7510006155660716,
+      "ci_95_high": 0.9665353558368026
+    },
+    {
+      "shot": 0,
+      "subject": "P14",
+      "model": "XGB_Only",
+      "num_test_trials": 43,
+      "correct_count": 42,
+      "accuracy": 0.9767441860465116,
+      "ci_95_low": 0.8794100655939282,
+      "ci_95_high": 0.9958829127256663
+    },
+    {
+      "shot": 0,
+      "subject": "P14",
+      "model": "Proto_Only",
+      "num_test_trials": 43,
+      "correct_count": 6,
+      "accuracy": 0.13953488372093023,
+      "ci_95_low": 0.06555723427964878,
+      "ci_95_high": 0.2726358796738286
+    },
+    {
+      "shot": 0,
+      "subject": "P14",
+      "model": "Fixed_5050",
+      "num_test_trials": 43,
+      "correct_count": 42,
+      "accuracy": 0.9767441860465116,
+      "ci_95_low": 0.8794100655939282,
+      "ci_95_high": 0.9958829127256663
+    },
+    {
+      "shot": 0,
+      "subject": "P14",
+      "model": "Gated_Fusion",
+      "num_test_trials": 43,
+      "correct_count": 42,
+      "accuracy": 0.9767441860465116,
+      "ci_95_low": 0.8794100655939282,
+      "ci_95_high": 0.9958829127256663
+    },
+    {
+      "shot": 0,
+      "subject": "P8",
+      "model": "XGB_Only",
+      "num_test_trials": 26,
+      "correct_count": 26,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8712710781407846,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 0,
+      "subject": "P8",
+      "model": "Proto_Only",
+      "num_test_trials": 26,
+      "correct_count": 4,
+      "accuracy": 0.15384615384615385,
+      "ci_95_low": 0.06150033723578355,
+      "ci_95_high": 0.3353119932821348
+    },
+    {
+      "shot": 0,
+      "subject": "P8",
+      "model": "Fixed_5050",
+      "num_test_trials": 26,
+      "correct_count": 26,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8712710781407846,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 0,
+      "subject": "P8",
+      "model": "Gated_Fusion",
+      "num_test_trials": 26,
+      "correct_count": 26,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8712710781407846,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 0,
+      "subject": "Aryan_A45",
+      "model": "XGB_Only",
+      "num_test_trials": 40,
+      "correct_count": 30,
+      "accuracy": 0.75,
+      "ci_95_low": 0.5980603857923198,
+      "ci_95_high": 0.8581288136090369
+    },
+    {
+      "shot": 0,
+      "subject": "Aryan_A45",
+      "model": "Proto_Only",
+      "num_test_trials": 40,
+      "correct_count": 5,
+      "accuracy": 0.125,
+      "ci_95_low": 0.05459500250945403,
+      "ci_95_high": 0.261121198388511
+    },
+    {
+      "shot": 0,
+      "subject": "Aryan_A45",
+      "model": "Fixed_5050",
+      "num_test_trials": 40,
+      "correct_count": 30,
+      "accuracy": 0.75,
+      "ci_95_low": 0.5980603857923198,
+      "ci_95_high": 0.8581288136090369
+    },
+    {
+      "shot": 0,
+      "subject": "Aryan_A45",
+      "model": "Gated_Fusion",
+      "num_test_trials": 40,
+      "correct_count": 30,
+      "accuracy": 0.75,
+      "ci_95_low": 0.5980603857923198,
+      "ci_95_high": 0.8581288136090369
+    },
+    {
+      "shot": 1,
+      "subject": "P1",
+      "model": "XGB_Only",
+      "num_test_trials": 64,
+      "correct_count": 64,
+      "accuracy": 1.0,
+      "ci_95_low": 0.9433759402071946,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 1,
+      "subject": "P1",
+      "model": "Proto_Only",
+      "num_test_trials": 64,
+      "correct_count": 53,
+      "accuracy": 0.828125,
+      "ci_95_low": 0.7178678837734179,
+      "ci_95_high": 0.9012225769875536
+    },
+    {
+      "shot": 1,
+      "subject": "P1",
+      "model": "Fixed_5050",
+      "num_test_trials": 64,
+      "correct_count": 63,
+      "accuracy": 0.984375,
+      "ci_95_low": 0.9166589839990573,
+      "ci_95_high": 0.9972364580766626
+    },
+    {
+      "shot": 1,
+      "subject": "P1",
+      "model": "Gated_Fusion",
+      "num_test_trials": 64,
+      "correct_count": 63,
+      "accuracy": 0.984375,
+      "ci_95_low": 0.9166589839990573,
+      "ci_95_high": 0.9972364580766626
+    },
+    {
+      "shot": 1,
+      "subject": "P10",
+      "model": "XGB_Only",
+      "num_test_trials": 23,
+      "correct_count": 20,
+      "accuracy": 0.8695652173913043,
+      "ci_95_low": 0.6787251772990404,
+      "ci_95_high": 0.9546234090636876
+    },
+    {
+      "shot": 1,
+      "subject": "P10",
+      "model": "Proto_Only",
+      "num_test_trials": 23,
+      "correct_count": 17,
+      "accuracy": 0.7391304347826086,
+      "ci_95_low": 0.5352999516257462,
+      "ci_95_high": 0.8745138395501365
+    },
+    {
+      "shot": 1,
+      "subject": "P10",
+      "model": "Fixed_5050",
+      "num_test_trials": 23,
+      "correct_count": 23,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8568833815495732,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 1,
+      "subject": "P10",
+      "model": "Gated_Fusion",
+      "num_test_trials": 23,
+      "correct_count": 23,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8568833815495732,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 1,
+      "subject": "P14",
+      "model": "XGB_Only",
+      "num_test_trials": 35,
+      "correct_count": 34,
+      "accuracy": 0.9714285714285714,
+      "ci_95_low": 0.854669127663863,
+      "ci_95_high": 0.9949385081445558
+    },
+    {
+      "shot": 1,
+      "subject": "P14",
+      "model": "Proto_Only",
+      "num_test_trials": 35,
+      "correct_count": 27,
+      "accuracy": 0.7714285714285715,
+      "ci_95_low": 0.6098268310800976,
+      "ci_95_high": 0.879341201658083
+    },
+    {
+      "shot": 1,
+      "subject": "P14",
+      "model": "Fixed_5050",
+      "num_test_trials": 35,
+      "correct_count": 34,
+      "accuracy": 0.9714285714285714,
+      "ci_95_low": 0.854669127663863,
+      "ci_95_high": 0.9949385081445558
+    },
+    {
+      "shot": 1,
+      "subject": "P14",
+      "model": "Gated_Fusion",
+      "num_test_trials": 35,
+      "correct_count": 33,
+      "accuracy": 0.9428571428571428,
+      "ci_95_low": 0.8139294257983507,
+      "ci_95_high": 0.9841868381428912
+    },
+    {
+      "shot": 1,
+      "subject": "P8",
+      "model": "XGB_Only",
+      "num_test_trials": 18,
+      "correct_count": 18,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8241207763533424,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 1,
+      "subject": "P8",
+      "model": "Proto_Only",
+      "num_test_trials": 18,
+      "correct_count": 15,
+      "accuracy": 0.8333333333333334,
+      "ci_95_low": 0.6077796189608428,
+      "ci_95_high": 0.9416342319413855
+    },
+    {
+      "shot": 1,
+      "subject": "P8",
+      "model": "Fixed_5050",
+      "num_test_trials": 18,
+      "correct_count": 18,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8241207763533424,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 1,
+      "subject": "P8",
+      "model": "Gated_Fusion",
+      "num_test_trials": 18,
+      "correct_count": 18,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8241207763533424,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 1,
+      "subject": "Aryan_A45",
+      "model": "XGB_Only",
+      "num_test_trials": 32,
+      "correct_count": 24,
+      "accuracy": 0.75,
+      "ci_95_low": 0.5789344100575552,
+      "ci_95_high": 0.8674759908149094
+    },
+    {
+      "shot": 1,
+      "subject": "Aryan_A45",
+      "model": "Proto_Only",
+      "num_test_trials": 32,
+      "correct_count": 26,
+      "accuracy": 0.8125,
+      "ci_95_low": 0.6469084479862404,
+      "ci_95_high": 0.9111045531043405
+    },
+    {
+      "shot": 1,
+      "subject": "Aryan_A45",
+      "model": "Fixed_5050",
+      "num_test_trials": 32,
+      "correct_count": 28,
+      "accuracy": 0.875,
+      "ci_95_low": 0.7193169451834978,
+      "ci_95_high": 0.9502986561251993
+    },
+    {
+      "shot": 1,
+      "subject": "Aryan_A45",
+      "model": "Gated_Fusion",
+      "num_test_trials": 32,
+      "correct_count": 30,
+      "accuracy": 0.9375,
+      "ci_95_low": 0.7985287685584541,
+      "ci_95_high": 0.982689432968359
+    },
+    {
+      "shot": 2,
+      "subject": "P1",
+      "model": "XGB_Only",
+      "num_test_trials": 56,
+      "correct_count": 56,
+      "accuracy": 1.0,
+      "ci_95_low": 0.9358060632812366,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 2,
+      "subject": "P1",
+      "model": "Proto_Only",
+      "num_test_trials": 56,
+      "correct_count": 45,
+      "accuracy": 0.8035714285714286,
+      "ci_95_low": 0.681553923735416,
+      "ci_95_high": 0.8866140432567634
+    },
+    {
+      "shot": 2,
+      "subject": "P1",
+      "model": "Fixed_5050",
+      "num_test_trials": 56,
+      "correct_count": 56,
+      "accuracy": 1.0,
+      "ci_95_low": 0.9358060632812366,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 2,
+      "subject": "P1",
+      "model": "Gated_Fusion",
+      "num_test_trials": 56,
+      "correct_count": 55,
+      "accuracy": 0.9821428571428571,
+      "ci_95_low": 0.9055436285060243,
+      "ci_95_high": 0.9968407896580255
+    },
+    {
+      "shot": 2,
+      "subject": "P10",
+      "model": "XGB_Only",
+      "num_test_trials": 15,
+      "correct_count": 15,
+      "accuracy": 1.0,
+      "ci_95_low": 0.7961166989641514,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 2,
+      "subject": "P10",
+      "model": "Proto_Only",
+      "num_test_trials": 15,
+      "correct_count": 10,
+      "accuracy": 0.6666666666666666,
+      "ci_95_low": 0.41713547738519774,
+      "ci_95_high": 0.8482367556028527
+    },
+    {
+      "shot": 2,
+      "subject": "P10",
+      "model": "Fixed_5050",
+      "num_test_trials": 15,
+      "correct_count": 15,
+      "accuracy": 1.0,
+      "ci_95_low": 0.7961166989641514,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 2,
+      "subject": "P10",
+      "model": "Gated_Fusion",
+      "num_test_trials": 15,
+      "correct_count": 15,
+      "accuracy": 1.0,
+      "ci_95_low": 0.7961166989641514,
+      "ci_95_high": 1.0
+    },
+    {
+      "shot": 2,
+      "subject": "P14",
+      "model": "XGB_Only",
+      "num_test_trials": 27,
+      "correct_count": 26,
+      "accuracy": 0.9629629629629629,
+      "ci_95_low": 0.8171653406642415,
+      "ci_95_high": 0.9934318540192149
+    },
+    {
+      "shot": 2,
+      "subject": "P14",
+      "model": "Proto_Only",
+      "num_test_trials": 27,
+      "correct_count": 21,
+      "accuracy": 0.7777777777777778,
+      "ci_95_low": 0.5924307113336742,
+      "ci_95_high": 0.8939276054763996
+    },
+    {
+      "shot": 2,
+      "subject": "P14",
+      "model": "Fixed_5050",
+      "num_test_trials": 27,
+      "correct_count": 25,
+      "accuracy": 0.9259259259259259,
+      "ci_95_low": 0.7663040731697686,
+      "ci_95_high": 0.9794453459390114
+    },
+    {
+      "shot": 2,
+      "subject": "P14",
+      "model": "Gated_Fusion",
+      "num_test_trials": 27,
+      "correct_count": 23,
+      "accuracy": 0.8518518518518519,
+      "ci_95_low": 0.6752131457218702,
+      "ci_95_high": 0.9408407222375565
+    },
+    {
+      "shot": 2,
+      "subject": "P8",
+      "model": "XGB_Only",
+      "num_test_trials": 10,
+      "correct_count": 10,
+      "accuracy": 1.0,
+      "ci_95_low": 0.7224672001371106,
+      "ci_95_high": 0.9999999999999999
+    },
+    {
+      "shot": 2,
+      "subject": "P8",
+      "model": "Proto_Only",
+      "num_test_trials": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "ci_95_low": 0.3967781474611453,
+      "ci_95_high": 0.8922087325936988
+    },
+    {
+      "shot": 2,
+      "subject": "P8",
+      "model": "Fixed_5050",
+      "num_test_trials": 10,
+      "correct_count": 10,
+      "accuracy": 1.0,
+      "ci_95_low": 0.7224672001371106,
+      "ci_95_high": 0.9999999999999999
+    },
+    {
+      "shot": 2,
+      "subject": "P8",
+      "model": "Gated_Fusion",
+      "num_test_trials": 10,
+      "correct_count": 10,
+      "accuracy": 1.0,
+      "ci_95_low": 0.7224672001371106,
+      "ci_95_high": 0.9999999999999999
+    },
+    {
+      "shot": 2,
+      "subject": "Aryan_A45",
+      "model": "XGB_Only",
+      "num_test_trials": 24,
+      "correct_count": 18,
+      "accuracy": 0.75,
+      "ci_95_low": 0.55100555994846,
+      "ci_95_high": 0.8800063377140499
+    },
+    {
+      "shot": 2,
+      "subject": "Aryan_A45",
+      "model": "Proto_Only",
+      "num_test_trials": 24,
+      "correct_count": 21,
+      "accuracy": 0.875,
+      "ci_95_low": 0.6899611872949993,
+      "ci_95_high": 0.9565566591987655
+    },
+    {
+      "shot": 2,
+      "subject": "Aryan_A45",
+      "model": "Fixed_5050",
+      "num_test_trials": 24,
+      "correct_count": 23,
+      "accuracy": 0.9583333333333334,
+      "ci_95_low": 0.7975819352134406,
+      "ci_95_high": 0.9926065438344941
+    },
+    {
+      "shot": 2,
+      "subject": "Aryan_A45",
+      "model": "Gated_Fusion",
+      "num_test_trials": 24,
+      "correct_count": 24,
+      "accuracy": 1.0,
+      "ci_95_low": 0.8620237953250198,
+      "ci_95_high": 1.0
+    }
+  ]
+}

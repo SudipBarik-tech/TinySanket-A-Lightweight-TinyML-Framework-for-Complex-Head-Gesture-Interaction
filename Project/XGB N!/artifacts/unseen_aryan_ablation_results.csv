@@ -1,0 +1,6 @@
+Model,Configuration,Num Features,Unseen Accuracy,Weighted F1,Macro F1,Cohen Kappa,CW/CCW Confusions,Yaw L/R Confusions,Pitch Up/Down Confusions
+M0,Fixed 1.0-s Window + All 62 Physical Descriptors,62,0.9,0.8923298923298922,0.8923298923298923,0.8857142857142857,0,0,0
+M1,Variable-Length FSM + All 62 Physical Descriptors (Full trials),62,0.875,0.8556998556998557,0.8556998556998556,0.8571428571428572,0,4,0
+M2,M1 + Multi-Scale Augmentation (62 Physical Descriptors),62,0.75,0.6666666666666666,0.6666666666666666,0.7142857142857143,0,5,5
+M3,"Layer 2 IGTC Descriptors Only (65 Features, Multi-Scale)",65,0.475,0.4239243943191312,0.42392439431913115,0.4,5,0,2
+M4,"Full TCA-GBM (M2 + All Intra-Gesture Phase History / IGTC, 127 Feats)",127,0.75,0.6666666666666666,0.6666666666666666,0.7142857142857143,0,5,5
