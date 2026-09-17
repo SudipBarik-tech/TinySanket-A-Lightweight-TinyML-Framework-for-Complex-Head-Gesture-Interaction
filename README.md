@@ -238,7 +238,7 @@ Transformers and CNNs require huge amounts of memory (often 10 MB to 100 MB) and
 
 ## 📜 10. Research & Target Venue
 
-* **Target Conference**: **COMSNETS 2027** (AIoT & Wearable Computing Track)
+* **Target Conference**: **COMSNETS 2027** 
 * **Lead Researcher**: Sudip Barik ([@SudipBarik-tech](https://github.com/SudipBarik-tech))
 * **Paper Topic**: *Temporal Context-Augmented Gradient Boosting for Resource-Constrained Head Gesture Recognition.*
 
