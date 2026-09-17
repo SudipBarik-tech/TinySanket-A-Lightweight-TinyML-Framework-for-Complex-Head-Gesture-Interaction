@@ -1,247 +1,247 @@
-﻿# 🧢 HAT: Lightweight TinyML Framework for Intelligent Wearable Interaction
-### *(Simple, Beginner-Friendly Guide with Tables, Visuals & Step-by-Step Instructions)*
+﻿# 🧢 TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction
+### *(An Intuitive, Beginner-Friendly Guide with Real Hardware Visuals, Architecture Diagrams & Step-by-Step Instructions)*
 
 [![Target: COMSNETS 2027](https://img.shields.io/badge/Target-COMSNETS%202027-blue.svg)](https://comsnets.org/)
 [![Hardware: ESP32-S3 + BNO085](https://img.shields.io/badge/Hardware-ESP32--S3%20%2B%20BNO085-green.svg)]()
 [![Model: TCA-GBM](https://img.shields.io/badge/Model-TCA--GBM-orange.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
 
+> **"Sanket" (संकेत / সংকেত)** means **"Sign"** or **"Gesture"** in Sanskrit, Hindi, and Bengali.  
+> **TinySanket** brings together **TinyML** (Tiny Machine Learning) and **Sanket** (Head Gestures) to allow hands-free wearable computing for everyone.
+
+---
+
+## 📸 Real Hardware Prototype
+
+The entire TinySanket system is built using compact, low-cost electronic components mounted neatly onto a standard baseball cap:
+
+![TinySanket Hardware Prototype Module and Cap-Mounted System](assets/hardware_prototype.jpg)
+
+### 🔍 Hardware Breakdown:
+* **ESP32-S3 Zero**: Ultra-compact 32-bit dual-core microcontroller running the embedded TinyML C code and Bluetooth Low Energy (BLE).
+* **BNO085 9-DoF Sensor**: High-precision orientation and inertial measurement unit tracking 3D motion 100 times every second.
+* **TP4056 Charging Module**: Built-in USB Type-C battery charger and power regulator.
+* **Lithium Battery**: Lightweight rechargeable LiPo cell providing several hours of continuous hands-free operation.
+* **Power Slide Switch**: Simple on/off toggle.
+
 ---
 
 ## 📊 Quick System Snapshot at a Glance
 
-Before diving deep, here is a quick summary table of what the system does and its key specifications:
-
 | Feature / Metric | Specification | Simple Explanation (What it means for you) |
 |---|---|---|
-| **Primary Device** | **ESP32-S3** (Dual-Core LX7 @ 240 MHz) | A tiny, coin-sized microchip costing around ₹600 with built-in Bluetooth and Wi-Fi. |
-| **Motion Sensor** | **BNO085** 9-Axis IMU (100 Hz) | Tracks head rotation, tilt, and speed 100 times every single second. |
-| **AI Classifier** | **TCA-GBM** (Gradient Boosted Trees) | Smart decision-tree model that understands gesture sequences without needing heavy neural networks. |
-| **Model Size in Flash** | **78.7 KB** (Single-Precision C code) | Super light! Fits easily even on ultra-low-memory microcontrollers (< 250 KB limit). |
-| **Decision Speed** | **< 5 Milliseconds** | Faster than the blink of an eye. Zero lag between your head movement and computer response. |
-| **Bluetooth Latency** | **7.5 ms Connection Interval** | High-speed, real-time wireless data streaming to mobile phone or PC. |
-| **Test Accuracy** | **95.93% (Holdout) / 98.87% (Full)** | Highly reliable recognition with virtually zero false triggers on resting or normal head shakes. |
-| **Number of Gestures** | **8 Active Gestures + 1 Rest State** | Nods, head turns, circles, tick mark, and Z-stroke. |
+| **System Name** | **TinySanket** | Lightweight TinyML framework for head-gesture human-computer interaction. |
+| **Primary Microchip** | **ESP32-S3 Zero** (240 MHz) | Coin-sized, affordable microchip with hardware floating-point acceleration. |
+| **Motion Sensor** | **BNO085** 9-Axis IMU (100 Hz) | Tracks head rotation, tilt, and speed 100 times every second. |
+| **AI Classifier** | **TCA-GBM** (Temporal Context XGBoost) | Smart decision-tree model that understands gesture sequences without heavy deep networks. |
+| **Model Flash Size** | **78.7 KB** (Single-Precision C code) | Ultra-lightweight! Fits inside virtually any low-cost microcontroller (< 250 KB limit). |
+| **Decision Latency** | **< 5 Milliseconds** | Instantaneous. Faster than a human blink (zero lag between motion and action). |
+| **Bluetooth Speed** | **7.5 ms BLE Connection Interval** | High-frequency wireless streaming to mobile phones, laptops, and tablets. |
+| **Test Accuracy** | **95.93% (Holdout) / 98.87% (Full)** | High recognition accuracy with near-zero false alarms during natural talking or resting. |
+| **Active Gestures** | **8 Active Gestures + 1 Rest State** | Nods, head turns, circles, tick marks, and Z-strokes. |
 
 ---
 
-## 💡 1. What is this project in simple words?
+## 💡 1. What is TinySanket in Simple Words?
 
-Imagine you are wearing an ordinary cap, helmet, or pair of smart glasses. Inside the cap, there is a tiny motion sensor and a small battery-powered microchip.
+Imagine wearing a smart cap or glasses. Inside the cap, a tiny motion sensor measures how your head turns or tilts. 
 
-Whenever you move your head — for example:
-* **Nodding down twice** to answer an incoming phone call,
-* **Turning your head right** to turn an electric wheelchair,
-* **Drawing a checkmark (tick) in the air** to say "Done!",
-* Or **drawing a 'Z' shape** to send an emergency SOS signal —
+Whenever you make an intentional movement:
+* **Nodding downwards twice** to answer an incoming phone call,
+* **Turning your head right twice** to steer an electric wheelchair,
+* **Drawing a checkmark (tick) in the air** to confirm a task or checklist,
+* Or **drawing a 'Z' shape** with your head to trigger an emergency SOS alert —
 
-The tiny microchip instantly recognizes your exact gesture and sends a wireless Bluetooth command to your phone, PC, or smart home device!
+**TinySanket** understands your movement immediately and sends a Bluetooth command to your smartphone, laptop, wheelchair controller, or smart TV.
 
-### 🌟 What is "TinyML" and why is it special?
-* Normally, Artificial Intelligence (AI) requires big gaming computers or sends your private video/sensor data to cloud servers over the internet.
-* **TinyML (Tiny Machine Learning)** means running AI **directly inside a ₹600 tiny microchip**.
-* **100% Private**: Your motion data never leaves your wearable device.
-* **Works Everywhere**: Does not need internet, Wi-Fi router, or mobile data.
-* **Low Battery Drain**: Can easily run on a small smartwatch battery for many hours.
+### 🌟 Why "TinyML"?
+* Traditional AI requires heavy servers or sends your private video and sensor data across the internet to the cloud.
+* **TinyML runs 100% on the tiny ₹600 chip inside the cap**:
+  1. **Zero Internet Needed**: Works seamlessly in rural areas, basements, or outdoor trails.
+  2. **Complete Privacy**: Your personal movement data never leaves your device.
+  3. **Instant Response**: Reacts in under 5 milliseconds with negligible battery drain.
 
 ---
 
-## ❓ 2. Why did we build this? (Real-Life Indian & Global Use Cases)
+## ❓ 2. Who is TinySanket For? (Real-Life Applications)
 
-| Use Case | Who is it for? | How does it help? |
+| Application Domain | Target Users | How TinySanket Helps |
 |---|---|---|
-| **♿ Hands-Free Wheelchair & PC Control** | Paralyzed individuals, ALS patients, amputees | Allows users who cannot move their arms to operate an electric wheelchair, move a computer mouse, or type on a screen with gentle head movements. |
-| **🥽 Smart Glasses & Wireless Earbuds** | Everyday commuters, bikers, runners | When both your hands are busy riding a scooter, holding bags on the Metro, or jogging, you can switch music or take calls without touching your phone. |
-| **🏥 Doctors & Surgeons in Operation Theatres** | Medical professionals | In sterile operation rooms, surgeons cannot touch screens or keyboards. With simple head nods, they can zoom into X-rays and MRI scans hands-free. |
-| **🏭 Dusty Factories & Heavy Industry** | Factory workers, technicians | Workers wearing thick safety gloves or holding heavy tools can confirm checklists or acknowledge alarms with head gestures. |
+| **♿ Assistive Accessibility** | Paralyzed individuals, ALS patients, amputees | Enables individuals who cannot use their hands to steer an electric wheelchair, control a computer mouse, or type on virtual keyboards using subtle head gestures. |
+| **🥽 Smart Glasses & Wearables** | Commuters, cyclists, runners | When carrying grocery bags, riding a bike, or crowded on the Metro, skip music tracks or accept phone calls without reaching into your pocket. |
+| **🏥 Healthcare & Surgery** | Surgeons and sterile operating room staff | Doctors can navigate through MRI scans, CT scans, and patient medical charts hands-free without breaking sterile antiseptic protocols. |
+| **🏭 Industrial & Hazardous Work** | Factory technicians, miners, construction workers | Workers wearing heavy gloves or carrying tools can easily acknowledge machinery alarms or sign off inspections. |
 
 ---
 
-## 🧩 3. How Does It Work? (The 3-Layer Brain Architecture)
+## 🧩 3. System Architecture & How It Works
 
-In real life, human heads don't move like robots. We shake our heads while talking, we tilt our heads while listening, and we pause in the middle of motions.
+Human head motion is messy: people tilt their heads while listening, twitch slightly while walking, and pause between strokes. 
 
-To make sure there are **zero false alarms**, HAT uses a smart **3-Layer Architecture**:
+To solve this, TinySanket uses a modular **End-to-End Pipeline**:
 
-```
-┌────────────────────────────────────────────────────────────────────────┐
-│  LAYER 1: GESTURE BOUNDARY WATCHDOG (Kinematic FSM)                     │
-│  - Continuously monitors head angular velocity and quaternion angles.   │
-│  - Detects when a real intentional gesture begins and ends.            │
-│  - Ignores involuntary head tremors, chewing, or normal talking pauses.│
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│  LAYER 2: MOVEMENT BREAKDOWN ENGINE (Intra-Gesture Phase Detector)     │
-│  - Decomposes continuous movement into ordered motion primitives:      │
-│    (e.g., For 'Z': Yaw Right ➔ Pause ➔ Diagonal Left ➔ Yaw Right)      │
-│  - Extracts 127 physical, angular velocity, and phase features.        │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│  LAYER 3: EMBEDDED AI CLASSIFIER (TCA-GBM / Top-59 XGBoost)             │
-│  - Selects the Top 59 most informative features.                       │
-│  - Evaluates gradient boosted trees in single-precision C in < 5 ms.   │
-│  - Applies a strict 65% confidence gate to reject uncertain twitches.  │
-└────────────────────────────────────────────────────────────────────────┘
-```
+![TinySanket System Architecture](assets/system_architecture.png)
+
+### The 4 Stages:
+1. **Input Signal**: High-frequency 100 Hz 9-DoF IMU data (accelerometer, gyroscope, and rotation quaternions).
+2. **Preprocessing**: Low-pass noise filtering and gravity normalization.
+3. **Gesture Phase State Machine**: Kinematic boundary watchdog that knows exactly when you start and finish moving, ignoring random head wobbles.
+4. **TCA-GBM Model**: Combines hand-crafted kinematic descriptors with Intra-Gesture Phase Dynamics (IGPD) and classifies with an optimized XGBoost engine.
 
 ---
 
-## 🎮 4. Supported Head Gestures & Their Real-World Controls
+## 🧠 4. Detailed Machine Learning Pipeline & Test-Time Adaptation (TTA)
 
-The system classifies 8 distinct gestures and 1 rest posture:
+When a gesture is performed, TinySanket extracts **127 multi-scale features** (62 physical descriptors + 65 intra-gesture phase descriptors):
 
-| Icon | Gesture Name | How to Perform the Movement | Intuitive Everyday Feeling | Example Application Action |
+![TinySanket Detailed ML Pipeline and Test-Time Adaptation](assets/ml_pipeline.jpg)
+
+### Smart Confidence Gating & TTA:
+* **Confidence Gate ($\tau \ge 65\%$)**: If the AI model is at least 65% confident, the gesture triggers immediately.
+* **Test-Time Adaptation (TTA)**: If a new user moves differently and confidence falls below $\tau$, the system cross-references against a local **User Prototype Database** to boost confidence without needing heavy retraining!
+
+---
+
+## 🎮 5. Complete Head Gesture Visual Guide
+
+Below is the complete visual reference showing how each head movement is performed:
+
+![Complete Head Gesture Visual Illustrations](assets/gesture_illustrations.png)
+
+### Supported Gesture Action Mapping:
+
+| Icon | Gesture Name | How to Perform | Intuitive Feeling | Example Real-Life Control |
 |:---:|---|---|---|---|
-| ↺ | **ANTI_CLOCKWISE_CIRCLE** | Roll your head smoothly in a counter-clockwise circle | Circular roll to the left | Rewind Video / Volume Down / Previous Song |
-| 🔄 | **CLOCKWISE_CIRCLE** | Roll your head smoothly in a clockwise circle | Circular roll to the right | Fast-Forward / Volume Up / Next Song |
-| 👇 | **PITCH_DOWN** | Nod your head downwards twice | Saying "Yes, I agree" firmly | Confirm / Select / Click OK / Accept Item |
-| 👆 | **PITCH_UP** | Tilt your head upwards twice | Looking up at the ceiling twice | Scroll Up / Back to Home Screen / Cancel |
-| ✅ | **RIGHT_TICK** | Quick dip down, then sharp flick up to the right | Drawing a checkmark (tick) in the air | Task Completed / Answer Call / Mark Done |
-| 👈 | **YAW_LEFT** | Turn your head to the left twice | Looking over left shoulder twice | Previous Page / Turn Wheelchair Left |
-| 👉 | **YAW_RIGHT** | Turn your head to the right twice | Looking over right shoulder twice | Next Page / Turn Wheelchair Right |
-| ⚡ | **Z** | Move head right, slant diagonally down-left, move right | Tracing the letter 'Z' with your nose | Emergency SOS Alert / Wake Word / Custom Macro |
-| 💤 | **REST / NEUTRAL** | Keep head steady in natural comfortable posture | Relaxed straight gaze | Idle state (Prevents accidental inputs) |
+| ↺ | **ANTI_CLOCKWISE_CIRCLE** | Smooth circular roll to the left | Rolling head counter-clockwise | Rewind Video / Previous Track / Volume Down |
+| 🔄 | **CLOCKWISE_CIRCLE** | Smooth circular roll to the right | Rolling head clockwise | Fast-Forward / Next Track / Volume Up |
+| 👇 | **PITCH_DOWN** | Nod downwards twice | Saying "Yes" firmly | Select / Confirm / Click OK / Accept Call |
+| 👆 | **PITCH_UP** | Tilt head upwards twice | Looking up at the ceiling | Scroll Up / Back to Home Screen / Cancel |
+| ✅ | **RIGHT_TICK** | Dip down, then sharp flick up-right | Drawing a checkmark in the air | Mark Task Done / Acknowledge Alarm |
+| 👈 | **YAW_LEFT** | Turn head left twice | Looking over left shoulder | Previous Page / Turn Wheelchair Left |
+| 👉 | **YAW_RIGHT** | Turn head right twice | Looking over right shoulder | Next Page / Turn Wheelchair Right |
+| ⚡ | **Z** | Right, diagonal down-left, right | Tracing the letter 'Z' with nose | Emergency SOS Signal / Custom Macro |
+| 💤 | **REST / NEUTRAL** | Keep head still in natural posture | Relaxed straight gaze | Idle state (Prevents accidental clicks) |
 
 ---
 
-## 📈 5. Experimental Results & Visual Performance
+## 📈 6. Experimental Results & Verification
 
-### 1. Scientific Ablation Study (How Each Component Boosts Accuracy)
-We performed rigorous experiments across multiple configurations to prove that every piece of our system is necessary:
+### 1. Scientific Ablation Study
+We benchmarked 5 distinct model configurations to prove that each layer is essential:
 
 | Model ID | Configuration Name | Features | Test Accuracy | Weighted F1 | Confusions Avoided |
 |:---:|---|:---:|:---:|:---:|---|
-| **M0** | Fixed 1.0-second Time Window | 62 | 88.95% | 0.889 | High errors on long gestures (circles & Z) |
-| **M1** | Variable-Length FSM Segmentation | 62 | 97.67% | 0.977 | Perfectly captures natural gesture durations |
+| **M0** | Fixed 1.0-second Time Window | 62 | 88.95% | 0.889 | High errors on long multi-stroke gestures (circles & Z) |
+| **M1** | Variable-Length FSM Segmentation | 62 | 97.67% | 0.977 | Accurately segments variable-speed gestures |
 | **M2** | FSM + Multi-Scale Augmentation | 62 | 94.77% | 0.946 | Robust to fast and slow user head speeds |
 | **M3** | Phase Sequence Descriptors Only | 65 | 80.23% | 0.810 | Proves that physical kinematics are also required |
-| **M4 (Full)** | **Full TCA-GBM (Fused Kinematics + Phase)** | **127 (Top 59)** | **95.93%** | **0.959** | **Best overall generalization on unseen people!** |
+| **M4 (Full)** | **Full TCA-GBM (Kinematics + Phase Dynamics)** | **127 (Top 59)** | **95.93%** | **0.959** | **Best overall generalization on unseen people!** |
 
-### 2. Confusion Matrices for All Ablations (M0 to M4)
-The grid below shows the exact classification accuracy across all 8 gestures for each model version:
+### 2. Confusion Matrices Across All Models
+Performance comparison across all 8 gestures for M0 through M4:
 
 ![Confusion Matrices of All Ablation Models](assets/confusion_matrices.png)
 
 ---
 
-### 3. Which Features Matter the Most to the AI?
-The feature importance analysis reveals that directional integrals, angular velocity ranges, and phase durations are the most critical signals for separating complex gestures:
+### 3. Which Features Matter the Most?
+Ranking the most informative features in the 127-feature pool:
 
 ![Feature Importance](assets/feature_importance.png)
 
 ---
 
 ### 4. Verified Numerical Parity: Python vs Embedded C Code
-To make sure the model behaves identically on the ESP32-S3 microcontroller as it does on a computer, we verified the predictions across hundreds of samples. The numerical discrepancy is strictly **less than 0.0001 (< 1e-4)**:
+Predictions of the compiled single-precision C model on the ESP32-S3 match Python 32-bit float output with an error strictly **less than 0.0001 (< 1e-4)**:
 
 ![C vs Python Parity Verification](assets/c_deployment_parity.png)
 
 ---
 
-### 5. Subject Generalization (Working on Different People P1–P30)
-The model was tested across 30 different human participants of different heights, genders, and head movement speeds:
+### 5. Multi-User Generalization (Tested on 30 People P1–P30)
+Evaluated across 30 diverse human subjects of different ages, genders, and movement speeds:
 
 ![Subject Generalization Across 30 Participants](assets/subject_generalization.png)
 
 ---
 
-## 🛠️ 6. Hardware List & Approximate Budget
+## 🛠️ 7. Hardware List & Budget
 
-Everything needed to replicate this project is low-cost and readily available from electronics hobby stores (like Robu.in, Amazon, or Adafruit):
-
-| Hardware Component | Description / Spec | Purpose in HAT | Approx Cost (INR) | Approx Cost (USD) |
+| Component | Description / Specification | Purpose | Approx Cost (INR) | Approx Cost (USD) |
 |---|---|---|:---:|:---:|
-| **ESP32-S3 Board** | Dual-core Xtensa 32-bit @ 240 MHz, 512KB SRAM, BLE 5.0 | The brain that runs the TinyML AI model | ₹600 – ₹850 | $7 – $10 |
-| **BNO085 IMU Sensor** | 9-DoF orientation sensor with onboard sensor fusion | Measures 3D head movement @ 100 Hz | ₹1,400 – ₹1,900 | $17 – $23 |
-| **Jumper Wires** | 4 Female-to-Female wires (I2C: SDA, SCL, 3.3V, GND) | Connects sensor to ESP32 board | ₹40 | $0.50 |
-| **Battery / USB** | 3.7V 500mAh LiPo battery or standard USB cable | Powers the wearable cap / headset | ₹200 – ₹350 | $2.50 – $4 |
-| **Headwear / Cap** | Any normal baseball cap, headband, or glasses frame | Mounts the hardware comfortably | ₹150 – ₹250 | $2 – $3 |
+| **ESP32-S3 Zero** | Dual-core 32-bit Xtensa @ 240 MHz, BLE 5.0 | TinyML execution brain | ₹600 – ₹850 | $7 – $10 |
+| **BNO085 IMU Sensor** | 9-Axis sensor with onboard sensor fusion | 3D motion tracking @ 100 Hz | ₹1,400 – ₹1,900 | $17 – $23 |
+| **Charging Board** | TP4056 USB Type-C module with battery protection | Power management & charging | ₹50 – ₹80 | $0.60 – $1.00 |
+| **LiPo Battery** | 3.7V 300–500mAh Lithium-Polymer cell | Lightweight power source | ₹200 – ₹350 | $2.50 – $4.00 |
+| **Cap / Mount** | Standard baseball cap or 3D printed clip | Wearable head mounting | ₹150 – ₹250 | $2.00 – $3.00 |
 | **Total Estimated Budget** | | | **~ ₹2,400 – ₹3,400** | **~ $28 – $40** |
 
 ---
 
-## 📁 7. Repository Directory Map
+## 📁 8. Repository Structure
 
-| Folder / File Path | What is Inside? | Who Should Look Here? |
+| Directory / File | Contents | Target Audience |
 |---|---|---|
-| [`Dataset/`](Dataset/) | Raw and clean IMU CSV files recorded from 30 participants (P1 to P30) | Researchers and data scientists wanting to study head kinematics |
-| [`Project/XGB N!/`](Project/XGB%20N!/) | Core training script (`hat-xgboost-v2-tca-gbm.py`), ablation tests, and plots | Anyone wanting to train models or examine evaluation metrics |
-| [`Project/XGB N!/hat_tca_gbm_deploy/`](Project/XGB%20N!/hat_tca_gbm_deploy/) | Ready-to-use ESP32-S3 C firmware, header files, and real-time GUI display | Embedded developers and makers ready to flash the device |
-| [`Project/XGB N!/hat_tca_gbm_deploy/gesture_display_tca.py`](Project/XGB%20N!/hat_tca_gbm_deploy/gesture_display_tca.py) | High-speed 60 FPS visualizer GUI connecting over Bluetooth Low Energy (BLE) | Anyone wanting to see real-time head gesture recognition on PC |
-| [`Project/threshold_emulation/`](Project/threshold_emulation/) | Baseline threshold benchmarks showing why basic non-AI rules fail | Comparative benchmarking researchers |
-| [`assets/`](assets/) | High-resolution plots and diagram assets used in documentation | Documentation readers |
+| [`Dataset/`](Dataset/) | Cleaned & raw IMU CSV datasets from 30 participants (P1 to P30) | Kinematics researchers & data analysts |
+| [`Project/XGB N!/`](Project/XGB%20N!/) | Core training pipeline (`hat-xgboost-v2-tca-gbm.py`), ablations, and plots | ML engineers training or tweaking models |
+| [`Project/XGB N!/hat_tca_gbm_deploy/`](Project/XGB%20N!/hat_tca_gbm_deploy/) | Ready-to-flash ESP32-S3 Arduino sketch and C code (`xgb_model_K59.c`) | Embedded developers flashing hardware |
+| [`Project/XGB N!/hat_tca_gbm_deploy/gesture_display_tca.py`](Project/XGB%20N!/hat_tca_gbm_deploy/gesture_display_tca.py) | 60 FPS real-time Bluetooth visualizer screen | Anyone wanting to test live head motion on a PC |
+| [`Project/threshold_emulation/`](Project/threshold_emulation/) | Baseline threshold comparison scripts | Benchmarking researchers |
+| [`assets/`](assets/) | Hardware photos, system diagrams, and high-res result plots | Documentation readers |
 
 ---
 
-## 🚀 8. Quick Start Guide (Run It in 3 Simple Steps!)
+## 🚀 9. Quick Start Guide
 
-### Step 1: Run the 60 FPS Real-Time Screen on Your Laptop
-To watch your head movements appear live on your computer screen:
-1. Make sure Python 3.10+ is installed.
-2. Open PowerShell / Terminal in the deployment folder:
-   ```bash
-   cd "Project/XGB N!/hat_tca_gbm_deploy"
-   ```
-3. Install the required libraries:
-   ```bash
-   pip install bleak PyQt6 pyqtgraph numpy
-   ```
-4. Start the visualizer:
-   ```bash
-   python gesture_display_tca.py
-   ```
-5. Click **Scan & Connect BLE**. Move your head, and the screen will show instantaneous gesture recognition cards with confidence score and duration!
+### Step 1: Run the 60 FPS Visualizer GUI on Your Laptop
+```bash
+cd "Project/XGB N!/hat_tca_gbm_deploy"
+pip install bleak PyQt6 pyqtgraph numpy
+python gesture_display_tca.py
+```
+Click **Scan & Connect BLE** to watch live head motions, confidence scores, and FSM states update at 60 frames per second.
 
 ---
 
-### Step 2: Upload the Code to Your ESP32-S3 Board
-1. Download and install [Arduino IDE](https://www.arduino.cc/en/software).
-2. Open the file:
-   `Project/XGB N!/hat_tca_gbm_deploy/firmware/hat_tca_firmware/hat_tca_firmware.ino`
-3. Under **Tools ➔ Board**, choose **ESP32S3 Dev Module**.
-4. Plug in your ESP32-S3 board with a USB cable and click the **Upload** button.
-5. What the onboard LED colors mean:
-   * 🔵 **Solid Blue**: Ready and broadcasting Bluetooth as `HAT-GESTURE-XGB`.
-   * 🟢 **Solid Green**: Connected to your PC/phone, actively classifying head motions at 100 Hz!
+### Step 2: Flash the ESP32-S3 Firmware
+1. Open `Project/XGB N!/hat_tca_gbm_deploy/firmware/hat_tca_firmware/hat_tca_firmware.ino` in Arduino IDE.
+2. Select Board: **ESP32S3 Dev Module**.
+3. Click **Upload (➡️)** via USB.
+4. Onboard LED indicators:
+   * 🔵 **Blue**: Broadcasting Bluetooth as `HAT-GESTURE-XGB`.
+   * 🟢 **Green**: Connected to PC/mobile, actively inferring gestures at 100 Hz.
 
 ---
 
-### Step 3: Train the AI Brain from Scratch (Optional)
-If you want to train the model yourself or experiment with new parameters:
+### Step 3: Train the Model from Scratch (Optional)
 ```bash
 cd "Project/XGB N!"
 python hat-xgboost-v2-tca-gbm.py
 ```
-This script automatically:
-* Loads the P1–P30 multi-subject dataset,
-* Calculates all 127 kinematic and phase features,
-* Performs 5-fold cross-validation,
-* Selects the Top 59 features, and
-* Exports single-precision C files (`xgb_model_K59.c` and `xgb_model_K59.h`) ready for flashing!
+Automatically trains on the P1–P30 dataset, ranks the Top-59 features, and exports optimized C code (`xgb_model_K59.c` and `xgb_model_K59.h`).
 
 ---
 
-## ❓ 9. Frequently Asked Questions (FAQ)
+## ❓ 10. Frequently Asked Questions (FAQ)
 
-#### Q1: Can I test this without buying the ESP32 board?
-**Yes!** You can run the Python scripts, inspect the dataset, train models, and test the parity script (`test_parity.py`) right on your computer.
+#### Q1: Can I try this without buying any hardware?
+**Yes!** You can examine all dataset files in `Dataset/`, run the training script, inspect confusion matrices, and run `test_parity.py` on any PC or laptop.
 
-#### Q2: What if a person has natural involuntary head shaking?
-That is the superpower of **Layer 1 (Gesture Boundary Watchdog)**! It requires a minimum energy threshold and consistent motion before triggering a gesture window, so natural resting head tremors are completely ignored.
+#### Q2: What if someone nods or shakes their head while talking?
+The **Gesture Phase State Machine (Layer 1)** continuously watches head velocity and requires an intentional acceleration burst before opening a gesture window. Casual head twitches and speech movements are rejected.
 
-#### Q3: How is this different from heavy deep learning (like CNN or Transformer)?
-Transformers and CNNs require huge amounts of memory (often 10 MB to 100 MB) and take hundreds of milliseconds to compute on small microchips. Our **TCA-GBM** model uses **under 80 KB of memory** and finishes in **less than 5 milliseconds**, allowing the device to last for days on a small battery.
+#### Q3: Why not use deep neural networks like CNNs or Transformers?
+Transformers and large neural networks require megabytes of memory and take hundreds of milliseconds to compute on microcontrollers. **TCA-GBM** uses **under 80 KB of memory** and completes inference in **under 5 milliseconds**, allowing the wearable to operate for days on a compact battery.
 
 ---
 
-## 📜 10. Research & Target Venue
+## 📜 11. Research & Target Venue
 
-* **Target Conference**: **COMSNETS 2027** (AIoT & Wearable Computing Track)
+* **Project Name**: **TinySanket**
+* **Conference**: **COMSNETS 2027**
 * **Lead Researcher**: Sudip Barik ([@SudipBarik-tech](https://github.com/SudipBarik-tech))
-* **Paper Topic**: *Temporal Context-Augmented Gradient Boosting for Resource-Constrained Head Gesture Recognition.*
+* **Paper Title**: *TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction.*
 
 ---
 
-*⭐ If you find this project helpful for your learning, academic research, or DIY wearable build, please give this repository a star!*
+*⭐ If you find TinySanket helpful for your research, university coursework, or assistive project, please consider starring this repository!*
