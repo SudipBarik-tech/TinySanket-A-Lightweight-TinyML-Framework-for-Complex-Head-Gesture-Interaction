@@ -32,7 +32,7 @@ Imagine you are wearing an ordinary cap, helmet, or pair of smart glasses. Insid
 Whenever you move your head — for example:
 * **Nodding down twice** to answer an incoming phone call,
 * **Turning your head right** to turn an electric wheelchair,
-* **Drawing a checkmark (tick) in the air** to say \"Done!\",
+* **Drawing a checkmark (tick) in the air** to say "Done!",
 * Or **drawing a 'Z' shape** to send an emergency SOS signal —
 
 The tiny microchip instantly recognizes your exact gesture and sends a wireless Bluetooth command to your phone, PC, or smart home device!
@@ -63,7 +63,7 @@ In real life, human heads don't move like robots. We shake our heads while talki
 
 To make sure there are **zero false alarms**, HAT uses a smart **3-Layer Architecture**:
 
-`
+```
 ┌────────────────────────────────────────────────────────────────────────┐
 │  LAYER 1: GESTURE BOUNDARY WATCHDOG (Kinematic FSM)                     │
 │  - Continuously monitors head angular velocity and quaternion angles.   │
@@ -84,7 +84,7 @@ To make sure there are **zero false alarms**, HAT uses a smart **3-Layer Archite
 │  - Evaluates gradient boosted trees in single-precision C in < 5 ms.   │
 │  - Applies a strict 65% confidence gate to reject uncertain twitches.  │
 └────────────────────────────────────────────────────────────────────────┘
-`
+```
 
 ---
 
@@ -96,7 +96,7 @@ The system classifies 8 distinct gestures and 1 rest posture:
 |:---:|---|---|---|---|
 | ↺ | **ANTI_CLOCKWISE_CIRCLE** | Roll your head smoothly in a counter-clockwise circle | Circular roll to the left | Rewind Video / Volume Down / Previous Song |
 | 🔄 | **CLOCKWISE_CIRCLE** | Roll your head smoothly in a clockwise circle | Circular roll to the right | Fast-Forward / Volume Up / Next Song |
-| 👇 | **PITCH_DOWN** | Nod your head downwards twice | Saying \"Yes, I agree\" firmly | Confirm / Select / Click OK / Accept Item |
+| 👇 | **PITCH_DOWN** | Nod your head downwards twice | Saying "Yes, I agree" firmly | Confirm / Select / Click OK / Accept Item |
 | 👆 | **PITCH_UP** | Tilt your head upwards twice | Looking up at the ceiling twice | Scroll Up / Back to Home Screen / Cancel |
 | ✅ | **RIGHT_TICK** | Quick dip down, then sharp flick up to the right | Drawing a checkmark (tick) in the air | Task Completed / Answer Call / Mark Done |
 | 👈 | **YAW_LEFT** | Turn your head to the left twice | Looking over left shoulder twice | Previous Page / Turn Wheelchair Left |
@@ -134,7 +134,7 @@ The feature importance analysis reveals that directional integrals, angular velo
 ---
 
 ### 4. Verified Numerical Parity: Python vs Embedded C Code
-To make sure the model behaves identically on the ESP32-S3 microcontroller as it does on a computer, we verified the predictions across hundreds of samples. The discrepancy is **less than  \times 10^{-4}$ (0.0001)**:
+To make sure the model behaves identically on the ESP32-S3 microcontroller as it does on a computer, we verified the predictions across hundreds of samples. The numerical discrepancy is strictly **less than 0.0001 (< 1e-4)**:
 
 ![C vs Python Parity Verification](assets/c_deployment_parity.png)
 
@@ -153,12 +153,12 @@ Everything needed to replicate this project is low-cost and readily available fr
 
 | Hardware Component | Description / Spec | Purpose in HAT | Approx Cost (INR) | Approx Cost (USD) |
 |---|---|---|:---:|:---:|
-| **ESP32-S3 Board** | Dual-core Xtensa 32-bit @ 240 MHz, 512KB SRAM, BLE 5.0 | The brain that runs the TinyML AI model | ₹600 – ₹850 | \ – \ |
-| **BNO085 IMU Sensor** | 9-DoF orientation sensor with onboard sensor fusion | Measures 3D head movement @ 100 Hz | ₹1,400 – ₹1,900 | \ – \ |
-| **Jumper Wires** | 4 Female-to-Female wires (I2C: SDA, SCL, 3.3V, GND) | Connects sensor to ESP32 board | ₹40 | \.50 |
-| **Battery / USB** | 3.7V 500mAh LiPo battery or standard USB cable | Powers the wearable cap / headset | ₹200 – ₹350 | \.50 – \ |
-| **Headwear / Cap** | Any normal baseball cap, headband, or glasses frame | Mounts the hardware comfortably | ₹150 – ₹250 | \ – \ |
-| **Total Estimated Budget** | | | **~ ₹2,400 – ₹3,400** | **~ \ – \** |
+| **ESP32-S3 Board** | Dual-core Xtensa 32-bit @ 240 MHz, 512KB SRAM, BLE 5.0 | The brain that runs the TinyML AI model | ₹600 – ₹850 | $7 – $10 |
+| **BNO085 IMU Sensor** | 9-DoF orientation sensor with onboard sensor fusion | Measures 3D head movement @ 100 Hz | ₹1,400 – ₹1,900 | $17 – $23 |
+| **Jumper Wires** | 4 Female-to-Female wires (I2C: SDA, SCL, 3.3V, GND) | Connects sensor to ESP32 board | ₹40 | $0.50 |
+| **Battery / USB** | 3.7V 500mAh LiPo battery or standard USB cable | Powers the wearable cap / headset | ₹200 – ₹350 | $2.50 – $4 |
+| **Headwear / Cap** | Any normal baseball cap, headband, or glasses frame | Mounts the hardware comfortably | ₹150 – ₹250 | $2 – $3 |
+| **Total Estimated Budget** | | | **~ ₹2,400 – ₹3,400** | **~ $28 – $40** |
 
 ---
 
@@ -166,12 +166,12 @@ Everything needed to replicate this project is low-cost and readily available fr
 
 | Folder / File Path | What is Inside? | Who Should Look Here? |
 |---|---|---|
-| [Dataset/](file:///d:/COMSNET%202027/Dataset) | Raw and clean IMU CSV files recorded from 30 participants (P1 to P30) | Researchers and data scientists wanting to study head kinematics |
-| [Project/XGB N!/](file:///d:/COMSNET%202027/Project/XGB%20N!) | Core training script (hat-xgboost-v2-tca-gbm.py), ablation tests, and plots | Anyone wanting to train models or examine evaluation metrics |
-| [Project/XGB N!/hat_tca_gbm_deploy/](file:///d:/COMSNET%202027/Project/XGB%20N!/hat_tca_gbm_deploy) | Ready-to-use ESP32-S3 C firmware, header files, and real-time GUI display | Embedded developers and makers ready to flash the device |
-| [Project/XGB N!/hat_tca_gbm_deploy/gesture_display_tca.py](file:///d:/COMSNET%202027/Project/XGB%20N!/hat_tca_gbm_deploy/gesture_display_tca.py) | High-speed 60 FPS visualizer GUI connecting over Bluetooth Low Energy (BLE) | Anyone wanting to see real-time head gesture recognition on PC |
-| [Project/threshold_emulation/](file:///d:/COMSNET%202027/Project/threshold_emulation) | Baseline threshold benchmarks showing why basic non-AI rules fail | Comparative benchmarking researchers |
-| [ssets/](file:///d:/COMSNET%202027/assets) | High-resolution plots and diagram assets used in documentation | Documentation readers |
+| [`Dataset/`](Dataset/) | Raw and clean IMU CSV files recorded from 30 participants (P1 to P30) | Researchers and data scientists wanting to study head kinematics |
+| [`Project/XGB N!/`](Project/XGB%20N!/) | Core training script (`hat-xgboost-v2-tca-gbm.py`), ablation tests, and plots | Anyone wanting to train models or examine evaluation metrics |
+| [`Project/XGB N!/hat_tca_gbm_deploy/`](Project/XGB%20N!/hat_tca_gbm_deploy/) | Ready-to-use ESP32-S3 C firmware, header files, and real-time GUI display | Embedded developers and makers ready to flash the device |
+| [`Project/XGB N!/hat_tca_gbm_deploy/gesture_display_tca.py`](Project/XGB%20N!/hat_tca_gbm_deploy/gesture_display_tca.py) | High-speed 60 FPS visualizer GUI connecting over Bluetooth Low Energy (BLE) | Anyone wanting to see real-time head gesture recognition on PC |
+| [`Project/threshold_emulation/`](Project/threshold_emulation/) | Baseline threshold benchmarks showing why basic non-AI rules fail | Comparative benchmarking researchers |
+| [`assets/`](assets/) | High-resolution plots and diagram assets used in documentation | Documentation readers |
 
 ---
 
@@ -181,17 +181,17 @@ Everything needed to replicate this project is low-cost and readily available fr
 To watch your head movements appear live on your computer screen:
 1. Make sure Python 3.10+ is installed.
 2. Open PowerShell / Terminal in the deployment folder:
-   `ash
+   ```bash
    cd "Project/XGB N!/hat_tca_gbm_deploy"
-   `
+   ```
 3. Install the required libraries:
-   `ash
+   ```bash
    pip install bleak PyQt6 pyqtgraph numpy
-   `
+   ```
 4. Start the visualizer:
-   `ash
+   ```bash
    python gesture_display_tca.py
-   `
+   ```
 5. Click **Scan & Connect BLE**. Move your head, and the screen will show instantaneous gesture recognition cards with confidence score and duration!
 
 ---
@@ -199,34 +199,34 @@ To watch your head movements appear live on your computer screen:
 ### Step 2: Upload the Code to Your ESP32-S3 Board
 1. Download and install [Arduino IDE](https://www.arduino.cc/en/software).
 2. Open the file:
-   Project/XGB N!/hat_tca_gbm_deploy/firmware/hat_tca_firmware/hat_tca_firmware.ino
+   `Project/XGB N!/hat_tca_gbm_deploy/firmware/hat_tca_firmware/hat_tca_firmware.ino`
 3. Under **Tools ➔ Board**, choose **ESP32S3 Dev Module**.
 4. Plug in your ESP32-S3 board with a USB cable and click the **Upload** button.
 5. What the onboard LED colors mean:
-   * 🔵 **Solid Blue**: Ready and broadcasting Bluetooth as HAT-GESTURE-XGB.
+   * 🔵 **Solid Blue**: Ready and broadcasting Bluetooth as `HAT-GESTURE-XGB`.
    * 🟢 **Solid Green**: Connected to your PC/phone, actively classifying head motions at 100 Hz!
 
 ---
 
 ### Step 3: Train the AI Brain from Scratch (Optional)
 If you want to train the model yourself or experiment with new parameters:
-`ash
+```bash
 cd "Project/XGB N!"
 python hat-xgboost-v2-tca-gbm.py
-`
+```
 This script automatically:
 * Loads the P1–P30 multi-subject dataset,
 * Calculates all 127 kinematic and phase features,
 * Performs 5-fold cross-validation,
 * Selects the Top 59 features, and
-* Exports single-precision C files (xgb_model_K59.c and xgb_model_K59.h) ready for flashing!
+* Exports single-precision C files (`xgb_model_K59.c` and `xgb_model_K59.h`) ready for flashing!
 
 ---
 
 ## ❓ 9. Frequently Asked Questions (FAQ)
 
 #### Q1: Can I test this without buying the ESP32 board?
-**Yes!** You can run the Python scripts, inspect the dataset, train models, and test the parity script (	est_parity.py) right on your computer.
+**Yes!** You can run the Python scripts, inspect the dataset, train models, and test the parity script (`test_parity.py`) right on your computer.
 
 #### Q2: What if a person has natural involuntary head shaking?
 That is the superpower of **Layer 1 (Gesture Boundary Watchdog)**! It requires a minimum energy threshold and consistent motion before triggering a gesture window, so natural resting head tremors are completely ignored.
