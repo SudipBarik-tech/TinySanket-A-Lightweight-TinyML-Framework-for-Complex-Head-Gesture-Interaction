@@ -235,13 +235,11 @@ Transformers and large neural networks require megabytes of memory and take hund
 
 ---
 
-## 📜 11. Research & Target Venue
+## 📜 11. Research & Target Venue ([@SudipBarik-tech](https://github.com/SudipBarik-tech))
 
 * **Project Name**: **TinySanket**
 * **Conference**: **COMSNETS 2027**
-* **Lead Researcher**: Sudip Barik ([@SudipBarik-tech](https://github.com/SudipBarik-tech))
+* **Authors**: 
 * **Paper Title**: *TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction.*
 
 ---
-
-*⭐ If you find TinySanket helpful for your research, university coursework, or assistive project, please consider starring this repository!*
