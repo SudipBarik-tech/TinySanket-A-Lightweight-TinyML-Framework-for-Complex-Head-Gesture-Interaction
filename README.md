@@ -44,7 +44,7 @@ The entire TinySanket system is built using compact, low-cost electronic compone
 
 ## 💡 1. What is TinySanket in Simple Words?
 
-Imagine wearing a smart cap or glasses. Inside the cap, a tiny motion sensor measures how your head turns or tilts. 
+Imagine wearing a smart cap. Inside the cap, a tiny motion sensor measures how your head turns or tilts. 
 
 Whenever you make an intentional movement:
 * **Nodding downwards twice** to answer an incoming phone call,
