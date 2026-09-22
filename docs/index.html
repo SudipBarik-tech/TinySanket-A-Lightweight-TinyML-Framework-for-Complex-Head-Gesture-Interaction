@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction</title>
+  <meta name="description" content="Official project page for TinySanket — An ultra-lightweight, 100% on-device TinyML framework for complex head-gesture interaction on ESP32-S3 and 9-DoF IMU. Target: COMSNETS 2027.">
+  <meta name="keywords" content="TinyML, Head Gestures, ESP32-S3, Edge AI, Wearable Computing, Assistive Tech, HCI, Machine Learning, XGBoost, Embedded C">
+  <meta name="author" content="Sudip Barik">
+
+  <!-- OpenGraph / Social Cards -->
+  <meta property="og:title" content="TinySanket: Lightweight TinyML Head-Gesture Interaction">
+  <meta property="og:description" content="100% On-device Edge AI running on a ₹600 microchip in < 5ms with 95.93% accuracy across 30 participants.">
+  <meta property="og:image" content="assets/hardware_prototype.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= Navigation ================= -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-brand">
+        <span>🧢 TinySanket</span>
+        <span class="brand-badge">TinyML + HCI</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#simulator">Live Simulator</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#results">Benchmarks</a></li>
+        <li><a href="#hardware">Hardware</a></li>
+        <li><a href="#quickstart">Quick Start</a></li>
+      </ul>
+      <a href="https://github.com/SudipBarik-tech/TinySanket-A-Lightweight-TinyML-Framework-for-Complex-Head-Gesture-Interaction" target="_blank" rel="noopener noreferrer" class="btn-gh">
+        <svg height="18" viewBox="0 0 16 16" width="18" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ================= Hero Section ================= -->
+  <header class="hero" id="overview">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="venue-tag">
+          <span>🎯 Target: COMSNETS 2027</span>
+          <span>•</span>
+          <span>Hands-Free HCI</span>
+        </div>
+        <h1>
+          A Lightweight TinyML Framework for <span class="gradient-text">Complex Head-Gesture Interaction</span>
+        </h1>
+        <p class="lead">
+          Enabling hands-free computing through an ultra-compact cap wearable. Powered by on-device temporal gradient boosting, achieving sub-5ms latency and zero cloud dependency on a coin-sized microchip.
+        </p>
+
+        <div class="origin-badge">
+          💡 <strong>"Sanket" (संकेत / সংকেত)</strong> means <em>"Sign"</em> or <em>"Gesture"</em> in Sanskrit, Hindi, and Bengali. <strong>TinySanket</strong> unites TinyML and head gestures for ubiquitous, private, and zero-latency human-computer interaction.
+        </div>
+
+        <div class="hero-actions">
+          <a href="#simulator" class="btn btn-primary">
+            <span>🎮 Try Live Gesture Simulator</span>
+          </a>
+          <a href="#architecture" class="btn btn-outline">
+            <span>🧩 Explore Architecture</span>
+          </a>
+        </div>
+
+        <div class="hero-tags">
+          <span class="tag-pill">⚡ ESP32-S3 Zero (240 MHz)</span>
+          <span class="tag-pill">🧭 BNO085 9-DoF Sensor (100 Hz)</span>
+          <span class="tag-pill">🌲 TCA-GBM Model (78.7 KB)</span>
+          <span class="tag-pill">🔒 100% Private On-Device</span>
+        </div>
+      </div>
+
+      <div class="hero-card-wrapper">
+        <div class="hardware-card">
+          <img src="assets/hardware_prototype.jpg" alt="TinySanket Cap Wearable Hardware Prototype">
+          <div class="hardware-caption">
+            <div>
+              <div class="hw-title">Cap-Mounted Wearable Prototype</div>
+              <div class="meta-label">ESP32-S3 + BNO085 + LiPo Battery</div>
+            </div>
+            <div class="hw-status">
+              <span class="pulse-dot"></span>
+              <span>100 Hz Live</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= Performance Metrics Strip ================= -->
+  <section class="metrics-strip">
+    <div class="container metrics-grid">
+      <div class="metric-item">
+        <div class="metric-value cyan">&lt; 5 ms</div>
+        <div class="metric-label">Decision Latency</div>
+        <div class="metric-desc">Faster than a human eye blink</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value green">78.7 KB</div>
+        <div class="metric-label">C Model Flash Footprint</div>
+        <div class="metric-desc">Fits low-cost microcontrollers</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value indigo">95.93%</div>
+        <div class="metric-label">Holdout Accuracy</div>
+        <div class="metric-desc">Evaluated across 30 participants</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value purple">100 Hz</div>
+        <div class="metric-label">Sensor Fusion Rate</div>
+        <div class="metric-desc">9-Axis orientation tracking</div>
+      </div>
+      <div class="metric-item">
+        <div class="metric-value green">~ $28</div>
+        <div class="metric-label">Estimated Budget</div>
+        <div class="metric-desc">Accessible commodity components</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Interactive Gesture Simulator ================= -->
+  <section id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Real-Time Demonstration</div>
+        <h2 class="section-title">Interactive Head-Gesture Simulator</h2>
+        <p class="section-desc">
+          Click any gesture below to simulate the wearer's 3D kinematic trajectory, real-time sensor fusion waveforms, finite state machine transitions, and mapped actions.
+        </p>
+      </div>
+
+      <div class="simulator-card">
+        <!-- Selector Box -->
+        <div class="gesture-selector-box">
+          <h3>Select Gesture to Simulate:</h3>
+          <p>Choose from the 8 complex gestures or idle resting posture:</p>
+
+          <div class="gesture-button-grid">
+            <button class="gesture-btn active" data-gesture="anti_clockwise">
+              <span class="g-icon">↺</span>
+              <span class="g-name">Anti-CW Circle</span>
+            </button>
+            <button class="gesture-btn" data-gesture="clockwise">
+              <span class="g-icon">🔄</span>
+              <span class="g-name">CW Circle</span>
+            </button>
+            <button class="gesture-btn" data-gesture="pitch_down">
+              <span class="g-icon">👇</span>
+              <span class="g-name">Pitch Down</span>
+            </button>
+            <button class="gesture-btn" data-gesture="pitch_up">
+              <span class="g-icon">👆</span>
+              <span class="g-name">Pitch Up</span>
+            </button>
+            <button class="gesture-btn" data-gesture="right_tick">
+              <span class="g-icon">✅</span>
+              <span class="g-name">Right Tick</span>
+            </button>
+            <button class="gesture-btn" data-gesture="yaw_left">
+              <span class="g-icon">👈</span>
+              <span class="g-name">Yaw Left</span>
+            </button>
+            <button class="gesture-btn" data-gesture="yaw_right">
+              <span class="g-icon">👉</span>
+              <span class="g-name">Yaw Right</span>
+            </button>
+            <button class="gesture-btn" data-gesture="z_stroke">
+              <span class="g-icon">⚡</span>
+              <span class="g-name">Z-Gesture</span>
+            </button>
+            <button class="gesture-btn" data-gesture="rest_neutral">
+              <span class="g-icon">💤</span>
+              <span class="g-name">Rest / Neutral</span>
+            </button>
+          </div>
+
+          <!-- Metadata Box -->
+          <div class="gesture-meta-panel">
+            <div class="meta-row">
+              <span class="meta-label">Selected Gesture:</span>
+              <span class="meta-value" id="metaGestureName">↺ Anti-Clockwise Circle</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Kinematic Execution:</span>
+              <span class="meta-value" id="metaFeeling">Rolling head counter-clockwise</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Duration:</span>
+              <span class="meta-value" id="metaDuration">1.05 s</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Mapped Action:</span>
+              <span class="meta-value badge-action" id="metaAction">Rewind Video / Prev Track</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Display & Canvas -->
+        <div class="simulator-display">
+          <div class="canvas-container">
+            <canvas id="gestureCanvas"></canvas>
+            <div class="canvas-overlay-status">
+              <span class="pulse-dot"></span>
+              <span>ESP32-S3 VIRTUAL REPLAY</span>
+            </div>
+            <div class="canvas-fps">60 FPS BLE</div>
+          </div>
+
+          <!-- Meters -->
+          <div class="sim-meters">
+            <div class="meter-box">
+              <div class="meter-header">
+                <span class="meter-title">Classification Confidence</span>
+                <span class="meter-val" id="confVal">97.4%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="gate-marker" title="Confidence Gate Threshold (τ ≥ 65%)"></div>
+                <div class="progress-bar-fill" id="confFill" style="width: 97.4%;"></div>
+              </div>
+              <div style="font-size: 0.7rem; color: var(--text-dim); margin-top: 0.35rem; display: flex; justify-content: space-between;">
+                <span>0%</span>
+                <span style="color: #f43f5e;">τ = 65% Gate</span>
+                <span>100%</span>
+              </div>
+            </div>
+
+            <div class="meter-box">
+              <div class="meter-header">
+                <span class="meter-title">FSM Segmentation State</span>
+              </div>
+              <div style="margin-top: 0.3rem;">
+                <span class="fsm-state-badge" id="fsmBadge">TCA_GATE_PASS</span>
+              </div>
+              <div style="font-size: 0.7rem; color: var(--text-dim); margin-top: 0.35rem;">
+                Rejects random head wobble & speech tremors
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Banner -->
+          <div class="trigger-alert-banner" id="actionBanner">
+            <strong>Active Mapping:</strong> Rewind Video / Previous Track / Volume Down
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= End-to-End System & Pipeline ================= -->
+  <section id="architecture">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Core Innovation</div>
+        <h2 class="section-title">End-to-End System Architecture</h2>
+        <p class="section-desc">
+          TinySanket processes continuous 9-DoF IMU kinematics through a modular 4-stage edge intelligence pipeline optimized for low-memory microcontrollers.
+        </p>
+      </div>
+
+      <!-- Step Cards -->
+      <div class="arch-grid">
+        <div class="arch-step-card">
+          <span class="step-num">STAGE 01</span>
+          <h3>100 Hz IMU Stream</h3>
+          <p>Continuous acquisition of 3-axis accelerometer, gyroscope, and rotation quaternions from BNO085 sensor fusion with gravity compensation.</p>
+        </div>
+        <div class="arch-step-card">
+          <span class="step-num">STAGE 02</span>
+          <h3>FSM Segmentation</h3>
+          <p>Gesture Phase State Machine detects intentional motion bursts while filtering out speech tremors, conversational nodding, and baseline walking noise.</p>
+        </div>
+        <div class="arch-step-card">
+          <span class="step-num">STAGE 03</span>
+          <h3>127-Feature Pool</h3>
+          <p>Extracts 62 multi-scale physical kinematics + 65 intra-gesture phase descriptors (IGPD) capturing trajectory curvature and temporal dynamics.</p>
+        </div>
+        <div class="arch-step-card">
+          <span class="step-num">STAGE 04</span>
+          <h3>TCA-GBM + TTA</h3>
+          <p>Decision tree ensemble compiled to zero-dependency C code with test-time adaptation prototype matching when confidence dips below &tau; = 65%.</p>
+        </div>
+      </div>
+
+      <!-- Gallery of Technical Diagrams (Click for Lightbox) -->
+      <div class="diagram-gallery">
+        <div class="diagram-item" data-img="assets/system_architecture.png">
+          <img src="assets/system_architecture.png" alt="TinySanket System Architecture Diagram">
+          <div class="diagram-item-caption">
+            <h4>System Architecture Flow</h4>
+            <span class="expand-icon">🔍 Click to Expand</span>
+          </div>
+        </div>
+
+        <div class="diagram-item" data-img="assets/ml_pipeline.jpg">
+          <img src="assets/ml_pipeline.jpg" alt="Detailed Machine Learning Pipeline and TTA">
+          <div class="diagram-item-caption">
+            <h4>Machine Learning &amp; TTA Pipeline</h4>
+            <span class="expand-icon">🔍 Click to Expand</span>
+          </div>
+        </div>
+
+        <div class="diagram-item" data-img="assets/gesture_illustrations.png">
+          <img src="assets/gesture_illustrations.png" alt="Complete Head Gesture Illustrations">
+          <div class="diagram-item-caption">
+            <h4>Head Gesture Movement Guide</h4>
+            <span class="expand-icon">🔍 Click to Expand</span>
+          </div>
+        </div>
+
+        <div class="diagram-item" data-img="assets/c_deployment_parity.png">
+          <img src="assets/c_deployment_parity.png" alt="Embedded C vs Python Parity Verification">
+          <div class="diagram-item-caption">
+            <h4>Numerical Parity (C Code vs Python)</h4>
+            <span class="expand-icon">🔍 Click to Expand</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Ablation & Benchmarks ================= -->
+  <section id="results">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Rigorous Empirical Evaluation</div>
+        <h2 class="section-title">Ablation Study &amp; Generalization</h2>
+        <p class="section-desc">
+          Benchmarked across 30 diverse human participants (P1–P30) varying in age, gender, and movement speeds to validate model generalization.
+        </p>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="benchmark-table">
+          <thead>
+            <tr>
+              <th>Model ID</th>
+              <th>Configuration Name</th>
+              <th>Features</th>
+              <th>Test Accuracy</th>
+              <th>Weighted F1</th>
+              <th>Confusions Avoided</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>M0</strong></td>
+              <td>Fixed 1.0-second Time Window</td>
+              <td>62</td>
+              <td>88.95%</td>
+              <td>0.889</td>
+              <td>High errors on long multi-stroke gestures (circles &amp; Z)</td>
+              <td><span class="tag-badge">Baseline</span></td>
+            </tr>
+            <tr>
+              <td><strong>M1</strong></td>
+              <td>Variable-Length FSM Segmentation</td>
+              <td>62</td>
+              <td>97.67%</td>
+              <td>0.977</td>
+              <td>Accurately segments variable-speed gestures</td>
+              <td><span class="tag-badge">Ablation</span></td>
+            </tr>
+            <tr>
+              <td><strong>M2</strong></td>
+              <td>FSM + Multi-Scale Augmentation</td>
+              <td>62</td>
+              <td>94.77%</td>
+              <td>0.946</td>
+              <td>Robust to fast and slow user head speeds</td>
+              <td><span class="tag-badge">Ablation</span></td>
+            </tr>
+            <tr>
+              <td><strong>M3</strong></td>
+              <td>Phase Sequence Descriptors Only</td>
+              <td>65</td>
+              <td>80.23%</td>
+              <td>0.810</td>
+              <td>Proves physical kinematics are also required</td>
+              <td><span class="tag-badge">Ablation</span></td>
+            </tr>
+            <tr class="highlight-row">
+              <td><strong>M4 (Full)</strong></td>
+              <td><strong>Full TCA-GBM (Kinematics + Phase Dynamics)</strong></td>
+              <td><strong>127 (Top 59)</strong></td>
+              <td><strong>95.93%</strong></td>
+              <td><strong>0.959</strong></td>
+              <td><strong>Best generalization on unseen participants!</strong></td>
+              <td><span class="tag-badge best">Proposed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="diagram-gallery" style="margin-top: 2rem;">
+        <div class="diagram-item" data-img="assets/confusion_matrices.png">
+          <img src="assets/confusion_matrices.png" alt="Confusion Matrices across Ablation Models">
+          <div class="diagram-item-caption">
+            <h4>Confusion Matrices (M0 – M4)</h4>
+            <span class="expand-icon">🔍 Click to Expand</span>
+          </div>
+        </div>
+
+        <div class="diagram-item" data-img="assets/subject_generalization.png">
+          <img src="assets/subject_generalization.png" alt="Subject Generalization Across 30 Participants">
+          <div class="diagram-item-caption">
+            <h4>Participant Generalization (P1–P30)</h4>
+            <span class="expand-icon">🔍 Click to Expand</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Real-World Application Domains ================= -->
+  <section id="applications">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Ubiquitous Impact</div>
+        <h2 class="section-title">Who is TinySanket For?</h2>
+        <p class="section-desc">
+          Transforming hands-free interaction across accessibility, healthcare, consumer wearables, and industrial safety.
+        </p>
+      </div>
+
+      <div class="usecase-grid">
+        <div class="usecase-card">
+          <div class="usecase-icon">♿</div>
+          <h3>Assistive Accessibility</h3>
+          <p>Enables individuals with paralysis, ALS, or upper-limb amputations to steer electric wheelchairs, navigate computer cursors, and type hands-free.</p>
+        </div>
+
+        <div class="usecase-card">
+          <div class="usecase-icon">🏥</div>
+          <h3>Sterile Healthcare &amp; Surgery</h3>
+          <p>Surgeons and operating room staff can flip through patient MRI/CT scans and electronic health records without breaking aseptic protocols.</p>
+        </div>
+
+        <div class="usecase-card">
+          <div class="usecase-icon">🥽</div>
+          <h3>Smart Glasses &amp; Commuting</h3>
+          <p>When carrying groceries, cycling, or riding crowded transit, skip audio tracks and accept incoming calls without reaching into your pocket.</p>
+        </div>
+
+        <div class="usecase-card">
+          <div class="usecase-icon">🏭</div>
+          <h3>Industrial &amp; Hazardous Work</h3>
+          <p>Factory technicians and hazardous material workers wearing heavy gloves can acknowledge machine alerts and sign off safety checklists effortlessly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Hardware Bill of Materials ================= -->
+  <section id="hardware">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Bill of Materials</div>
+        <h2 class="section-title">Hardware List &amp; Budget</h2>
+        <p class="section-desc">
+          Built with open, off-the-shelf components designed for affordable community replication and wearable deployment.
+        </p>
+      </div>
+
+      <div class="hw-spec-grid">
+        <div class="bom-card">
+          <h3>Component Breakdown</h3>
+          <ul class="bom-list">
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">ESP32-S3 Zero Microcontroller</span>
+                <span class="bom-item-desc">Dual-core 32-bit Xtensa @ 240 MHz, BLE 5.0, hardware FPU</span>
+              </div>
+              <div class="bom-item-price">₹750 ($9)</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">BNO085 9-DoF IMU Sensor</span>
+                <span class="bom-item-desc">High-precision sensor fusion orientation @ 100 Hz</span>
+              </div>
+              <div class="bom-item-price">₹1,650 ($20)</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">TP4056 USB Type-C Charger</span>
+                <span class="bom-item-desc">Power management and 5V LiPo battery protection</span>
+              </div>
+              <div class="bom-item-price">₹65 ($0.80)</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">3.7V 400mAh LiPo Battery</span>
+                <span class="bom-item-desc">Ultra-lightweight cell providing continuous operation</span>
+              </div>
+              <div class="bom-item-price">₹250 ($3)</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">Baseball Cap &amp; Mount Clip</span>
+                <span class="bom-item-desc">Ergonomic head mounting</span>
+              </div>
+              <div class="bom-item-price">₹200 ($2.50)</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">Total Estimated System Cost</span>
+                <span class="bom-item-desc">Complete wearable assembly</span>
+              </div>
+              <div class="bom-item-price">~ ₹2,915 (~ $35)</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bom-card">
+          <h3>Embedded Execution Specs</h3>
+          <ul class="bom-list">
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">Static RAM Consumption</span>
+                <span class="bom-item-desc">Feature buffer + tree traversal stack</span>
+              </div>
+              <div class="bom-item-price">&lt; 80 KB</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">Flash Memory Footprint</span>
+                <span class="bom-item-desc">Compiled single-precision C code</span>
+              </div>
+              <div class="bom-item-price">78.7 KB</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">Inference Latency</span>
+                <span class="bom-item-desc">Tree evaluation on Xtensa core</span>
+              </div>
+              <div class="bom-item-price">&lt; 4.8 ms</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">Numerical Deployment Parity</span>
+                <span class="bom-item-desc">Max absolute error vs Python float32</span>
+              </div>
+              <div class="bom-item-price">&lt; 1e-4</div>
+            </li>
+            <li class="bom-item">
+              <div>
+                <span class="bom-item-name">BLE Connection Interval</span>
+                <span class="bom-item-desc">Low-latency wireless notification</span>
+              </div>
+              <div class="bom-item-price">7.5 ms</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Quick Start Code Tabs ================= -->
+  <section id="quickstart">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Developer Workflow</div>
+        <h2 class="section-title">Quick Start Guide</h2>
+        <p class="section-desc">
+          Test live gestures via the PyQt6 Bluetooth visualizer, flash the Arduino firmware, or train models from scratch.
+        </p>
+      </div>
+
+      <div class="code-box-wrapper">
+        <div class="code-tabs-header">
+          <div class="code-tab-btns">
+            <button class="code-tab-btn active" data-tab="ble_gui">60 FPS Visualizer GUI</button>
+            <button class="code-tab-btn" data-tab="firmware">ESP32-S3 Firmware</button>
+            <button class="code-tab-btn" data-tab="train">Train TCA-GBM</button>
+          </div>
+          <button class="btn-copy" id="copyCodeBtn">
+            <span>Copy Code</span>
+          </button>
+        </div>
+        <div class="code-content">
+          <pre><code id="codeDisplay"># Step 1: Run the 60 FPS Visualizer GUI on Your Laptop
+cd "Project/XGB N!/hat_tca_gbm_deploy"
+pip install bleak PyQt6 pyqtgraph numpy
+python gesture_display_tca.py
+
+# Click "Scan & Connect BLE" to connect to HAT-GESTURE-XGB.
+# Streams live orientations, confidence, and FSM states at 60 FPS!</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Citation & Author Profile ================= -->
+  <section id="citation">
+    <div class="container">
+      <div class="citation-box">
+        <div class="author-meta">
+          <span class="venue-tag">COMSNETS 2027 Research Project</span>
+          <h3>Sudip Barik</h3>
+          <p>
+            Techno International New Town (Kolkata, India). Researcher in TinyML, Embedded Artificial Intelligence, and Human-Computer Interaction.
+          </p>
+          <div class="author-links">
+            <a href="https://github.com/SudipBarik-tech" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <span>GitHub Profile</span>
+            </a>
+            <a href="https://tint.irins.org/profile/581839" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <span>IRINS Academic Profile</span>
+            </a>
+            <a href="mailto:sudipbarik@outlook.com" class="btn btn-primary">
+              <span>Contact Author</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="bibtex-wrapper">
+          <button class="btn-copy bibtex-copy-btn" id="copyBibtexBtn">Copy BibTeX</button>
+          <pre><code id="bibtexCode">@inproceedings{barik2027tinysanket,
+  title     = {TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction},
+  author    = {Barik, Sudip},
+  booktitle = {International Conference on Communication Systems & NETworkS (COMSNETS)},
+  year      = {2027},
+  keywords  = {TinyML, Head Gesture, Wearable HCI, ESP32-S3, Edge Computing}
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <div class="container">
+      <p>
+        <strong>TinySanket</strong> &bull; Released under the <a href="https://opensource.org/licenses/MIT" target="_blank">MIT License</a> &bull; Created by <a href="https://github.com/SudipBarik-tech" target="_blank">Sudip Barik</a>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        Hosted on GitHub Pages &bull; Open Source Wearable Computing &bull; Kolkata, India
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= Lightbox Modal ================= -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <img id="lightboxImg" src="" alt="Enlarged Technical Diagram">
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
