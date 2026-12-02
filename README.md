@@ -1,7 +1,7 @@
 ﻿# 🧢 TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction
 ### *(An Intuitive, Beginner-Friendly Guide with Real Hardware Visuals, Architecture Diagrams & Step-by-Step Instructions)*
 
-[![Target: COMSNETS 2027](https://img.shields.io/badge/Target-COMSNETS%202027-blue.svg)](https://comsnets.org/)
+[![Target: PerCom 2027 WiP](https://img.shields.io/badge/Target-PerCom%202027%20WiP-blue.svg)](https://percom.org/)
 [![Hardware: ESP32-S3 + BNO085](https://img.shields.io/badge/Hardware-ESP32--S3%20%2B%20BNO085-green.svg)]()
 [![Model: TCA-GBM](https://img.shields.io/badge/Model-TCA--GBM-orange.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
@@ -238,7 +238,7 @@ Transformers and large neural networks require megabytes of memory and take hund
 ## 📜 11. Research & Target Venue ([@SudipBarik-tech](https://github.com/SudipBarik-tech))
 
 * **Project Name**: **TinySanket**
-* **Conference**: **COMSNETS 2027**
+* **Target Venue**: **IEEE PerCom 2027 – Work in Progress (WiP)**
 * **Authors**: 
 * **Paper Title**: *TinySanket: A Lightweight TinyML Framework for Complex Head-Gesture Interaction.*
 
